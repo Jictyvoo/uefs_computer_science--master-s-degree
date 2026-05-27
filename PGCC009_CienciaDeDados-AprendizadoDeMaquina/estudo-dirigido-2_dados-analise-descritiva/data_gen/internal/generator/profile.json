@@ -1,0 +1,19 @@
+{
+  "bedroom_weights": [0.15, 0.45, 0.30, 0.08, 0.02],
+  "area": {"base": 10, "per_bedroom": 18, "scale": 0.3, "min": 22, "max": 640},
+  "max_suites": 3,
+  "suite_weights": [0.50, 0.35, 0.12, 0.03],
+  "bathroom_weights": [0.50, 0.35, 0.12, 0.03],
+  "parking_weights": [0.10, 0.70, 0.15, 0.05],
+  "condo": {"center": 7.2, "scale": 0.8, "min": 1, "max": 10000},
+  "amenity_rates": {"pool": 0.20, "gym": 0.20, "court": 0.10},
+  "price_per_sq_meter": {"center": 9.0, "scale": 0.5, "min": 3000, "max": 30000},
+  "min_total_price": 80000,
+  "district_samples": {"min": 10, "span": 191},
+  "hdi": {"floor": 0.69, "span": 0.25, "scale": 0.03, "min": 0.69, "max": 0.94},
+  "life_expectancy": {"center": 77.0, "scale": 2.0, "min": 72.41, "max": 81.95},
+  "income": {"center": 7.0, "scale": 0.5, "min": 522.52, "max": 6721.23},
+  "station_distance": {"center": 7.6, "scale": 0.8, "min": 31, "max": 26101},
+  "latitude": {"origin": -23.40, "span": 0.48},
+  "longitude": {"origin": -46.38, "span": 0.43}
+}

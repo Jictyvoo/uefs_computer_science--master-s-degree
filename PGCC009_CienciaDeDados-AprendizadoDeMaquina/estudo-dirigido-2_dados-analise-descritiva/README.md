@@ -58,6 +58,36 @@ conter valores inconsistentes, pois nenhum tratamento de limpeza foi feito após
 
 ---
 
+## Obtendo os Dados
+
+O arquivo `dados_reduzidos.csv` não está versionado neste repositório. Um gerador sintético está
+disponível em `data_gen/` e produz um dataset com a mesma estrutura do original.
+
+### Gerando o dataset
+
+```bash
+cd data_gen
+go run ./cmd/csv_generator -n 2500 -output ../dados_reduzidos.csv
+```
+
+Compilar o binário para uso repetido:
+
+```bash
+cd data_gen
+go build -o csv_generator ./cmd/csv_generator
+./csv_generator -n 2500 -output ../dados_reduzidos.csv
+```
+
+### Flags
+
+| Flag      | Padrão                | Descrição                      |
+|-----------|-----------------------|--------------------------------|
+| `-n`      | `1000`                | Número de registros a gerar    |
+| `-output` | `dados_reduzidos.csv` | Caminho do arquivo de saída    |
+| `-seed`   | timestamp atual       | Semente para reprodutibilidade |
+
+---
+
 ## Entrega
 
 Notebook executado, com todas as saídas (`analise_descritiva.ipynb`), aberto a partir desta pasta
