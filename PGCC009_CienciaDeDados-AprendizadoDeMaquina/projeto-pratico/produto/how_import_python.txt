@@ -1,0 +1,9 @@
+from ucimlrepo import fetch_ucirepo
+
+phiusiil_phishing_url_website = fetch_ucirepo(id=967)
+
+X = phiusiil_phishing_url_website.data.features
+y = phiusiil_phishing_url_website.data.targets
+
+print(phiusiil_phishing_url_website.metadata)
+print(phiusiil_phishing_url_website.variables)
