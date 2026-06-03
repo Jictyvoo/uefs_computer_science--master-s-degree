@@ -1,0 +1,79 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{enumitem}
+\usepackage{url}
+
+\sloppy
+\setlist[itemize]{itemsep=0pt,topsep=2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+\begin{center}
+    \textbf{Projeto Prático de Ciência de Dados e Aprendizado de Máquina}\\
+    \textbf{Proposta Experimental: Detecção de URLs de Phishing com
+        Aprendizado de Máquina}
+\end{center}
+
+\textbf{Equipe:} João Victor Oliveira Couto (jictyvoo.ecomp@gmail.com) e
+Henrique Leonardo dos Santos Carvalho (HenriqueLeonardo733@gmail.com).
+
+\textbf{Base de dados:}
+\begin{itemize}
+    \item PhiUSIIL Phishing URL Dataset (UCI Machine Learning Repository)%
+          \footnote{\url{https://archive.ics.uci.edu/dataset/967}};
+    \item 235.795 instâncias (57,2\% legítimas, 42,8\% phishing) e 54 atributos:
+          estrutura da URL, domínio, conteúdo HTML e indicadores comportamentais;
+    \item Variável-alvo binária: \texttt{label} (1 = legítima, 0 = phishing).
+\end{itemize}
+
+\textbf{Objetivo:} construir e comparar modelos de classificação para distinguir
+URLs legítimas de phishing, priorizando baixa taxa de falsos negativos
+(phishing não detectado) e identificando o subconjunto de atributos com maior
+poder discriminativo, verificando a vantagem, reportada na literatura, dos
+métodos de \textit{ensemble} sobre classificadores individuais.
+
+\textbf{Metodologia:}
+\begin{itemize}
+    \item Análise exploratória e estatística descritiva: distribuição de classes
+          e atributos, correlações e \textit{outliers};
+    \item Pré-processamento: remoção das colunas de texto bruto
+          (\texttt{FILENAME}, \texttt{URL}, \texttt{Domain}, \texttt{Title}),
+          já representadas por atributos derivados (ex.\ \texttt{URLLength},
+          \texttt{TLD}, \texttt{HasTitle}) e que induziriam memorização de
+          domínios; codificação de categóricos e normalização dos atributos
+          contínuos;
+    \item Tratamento de dados ausentes: instâncias com mais de 30\% dos
+          atributos ausentes são removidas; com até 30\%, imputa-se coluna a
+          coluna (média/mediana/moda por classe); colunas com mais de 50\% de
+          ausência são descartadas;
+    \item Seleção de características: análise de correlação e ganho de
+          informação, evitando o uso indiscriminado das 54 colunas;
+    \item Modelos, com um representante por família: Regressão Logística
+          (linear), Naïve Bayes (probabilístico), Árvore de Decisão
+          (simbólico), $k$-NN (\textit{lazy}) e, em \textit{ensemble}, Random
+          Forest (\textit{bagging}), AdaBoost (\textit{boosting}) e
+          Votação/\textit{Stacking} combinando os individuais; MLP
+          (não-linear) como opcional, conforme o cronograma;
+    \item Protocolo experimental: divisão estratificada treino/teste com
+          validação cruzada $k$-fold estratificada para ajuste de
+          hiperparâmetros.
+\end{itemize}
+
+\textbf{Avaliação e análises:}
+\begin{itemize}
+    \item Matriz de confusão e relatório de classificação (acurácia, precisão,
+          \textit{recall} e F1 por classe, com médias macro e micro);
+    \item Curvas ROC e \textit{Precision-Recall}, com as respectivas AUC, para
+          análise do limiar de confiança (falsos negativos vs.\ falsos
+          positivos);
+    \item Índice Kappa, comparação estatística entre os modelos e análise de
+          erros;
+    \item Top-10 atributos discriminativos (ganho de informação e permutação).
+\end{itemize}
+
+\end{document}
