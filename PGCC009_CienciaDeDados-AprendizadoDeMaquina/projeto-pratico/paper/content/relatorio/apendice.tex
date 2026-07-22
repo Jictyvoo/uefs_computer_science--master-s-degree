@@ -1,0 +1,19 @@
+\appendix
+
+\section{Apêndice: matriz de correlação}
+\label{sec:apendice}
+
+Na Figura~\ref{fig:correlacao} é apresentada a matriz de correlação de Pearson dos principais
+atributos quantitativos, usada na análise exploratória (Seção~\ref{sec:eda}). Destacam-se os
+blocos de alta correlação entre os contadores de conteúdo da página (\texttt{NoOfImage},
+\texttt{NoOfCSS}, \texttt{NoOfJS} e os contadores de referências) e entre os descritores de
+comprimento da URL. Essas redundâncias motivaram a seleção de atributos por dois critérios
+complementares (Seção~\ref{sec:selecao}) e explicam parte dos resultados de importância por
+permutação (Seção~\ref{sec:importancia}).
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=\textwidth]{img/correlacao.png}
+  \caption{Matriz de correlação de Pearson dos atributos quantitativos.}
+  \label{fig:correlacao}
+\end{figure}

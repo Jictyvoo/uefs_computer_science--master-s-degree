@@ -4,20 +4,172 @@
 \subsection{Eficácia geral dos classificadores}
 \label{sec:desempenho-geral}
 
+Na Tabela~\ref{tab:resultados} é apresentado o desempenho dos dez modelos no teste (holdout) e
+nos demais protocolos. Todos superaram 0,99 de acurácia, o que é consistente com a alta
+separabilidade da base: mesmo após a remoção dos atributos que embutiam a resposta
+(Seção~\ref{sec:eda}), os atributos de conteúdo da página continuam muito discriminativos, e o
+artigo original da base reporta cerca de 99,7\% de acurácia \cite{prasad2024phiusiil}. Por isso,
+os modelos são comparados por critérios mais finos: número de falsos negativos, estabilidade
+entre protocolos e consistência estatística. As matrizes de confusão correspondentes são
+apresentadas na Figura~\ref{fig:matrizes-confusao}: a célula de falsos negativos varia de 212
+(Naïve Bayes) a 5 (XGBoost), enquanto as diagonais principais (acertos) são muito próximas em
+todos.
+
+\begin{table}[H]
+  \centering
+  \caption{Desempenho dos dez modelos: acurácia, F1-macro, índice Kappa e erros no teste (FN =
+    phishing não detectado, FP = alarme falso, em 47.159 amostras), média do F1-macro na
+    validação cruzada (5 \textit{folds}) e acurácia média no Bootstrap 0,632.}
+  \label{tab:resultados}
+  \small
+  \begin{tabular}{lcccrrcc}
+    \toprule
+    Modelo              & Acurácia & F1-macro & Kappa  & FN  & FP & CV F1  & Boot 0,632 \\
+    \midrule
+    Regressão Logística & 0,9990   & 0,9989   & 0,9979 & 29  & 20 & 0,9991 & 0,9991     \\
+    Naïve Bayes         & 0,9947   & 0,9945   & 0,9891 & 212 & 40 & 0,9943 & 0,9943     \\
+    Árvore de Decisão   & 0,9988   & 0,9988   & 0,9975 & 25  & 32 & 0,9986 & 0,9965     \\
+    $k$-NN              & 0,9989   & 0,9989   & 0,9978 & 30  & 21 & 0,9986 & 0,9976     \\
+    Random Forest       & 0,9997   & 0,9997   & 0,9995 & 9   & 3  & 0,9997 & 0,9992     \\
+    AdaBoost            & 0,9998   & 0,9998   & 0,9996 & 8   & 1  & 0,9998 & 0,9997     \\
+    XGBoost             & 0,9999   & 0,9999   & 0,9997 & 5   & 1  & 0,9999 & 0,9993     \\
+    Votação (soft)      & 0,9997   & 0,9997   & 0,9994 & 6   & 8  & 0,9996 & 0,9993     \\
+    Stacking            & 0,9997   & 0,9997   & 0,9994 & 8   & 6  & 0,9997 & 0,9987     \\
+    MLP                 & 0,9998   & 0,9998   & 0,9997 & 7   & 1  & 0,9998 & 0,9995     \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{img/matrizes-confusao.png}
+  \caption{Matrizes de confusão dos dez modelos no conjunto de teste (47.159 amostras): classe
+    real nas linhas, classe predita nas colunas.}
+  \label{fig:matrizes-confusao}
+\end{figure}
+
+Entre os classificadores individuais, Regressão Logística, Árvore de Decisão e $k$-NN ficaram
+praticamente empatados (acurácia entre 0,9988 e 0,9990, de 25 a 30 falsos negativos). O Naïve
+Bayes foi o mais fraco, com 212 falsos negativos, mais de sete vezes os demais: sua hipótese de
+independência entre atributos é claramente violada nesta base, em que os atributos de conteúdo
+são fortemente correlacionados entre si. Os \textit{ensembles} reduziram os falsos negativos
+para menos de dez, e o XGBoost obteve o melhor resultado geral: 5 phishing não detectados e 1
+alarme falso em 47.159 amostras de teste, com a maior acurácia sensível ao custo (0,9999). A
+MLP alcançou eficácia equivalente à dos \textit{ensembles} (7 falsos negativos), indicando que
+interações não lineares entre os atributos também levam a uma fronteira de decisão de
+qualidade.
+
 \subsection{Curvas ROC e Precision-Recall}
 \label{sec:curvas}
+
+Na Figura~\ref{fig:roc-pr} são apresentadas as curvas ROC e Precision-Recall dos dez modelos;
+como todas ficam próximas ao canto ideal, os painéis inferiores ampliam a região de interesse.
+As áreas abaixo da curva ROC vão de 0,9981 (Naïve Bayes) a 1,0000. Na ampliação, o grupo dos
+\textit{ensembles} se separa dos classificadores individuais, e o Naïve Bayes fica destacado
+dos demais em toda a faixa de limiares de confiança: a vantagem dos \textit{ensembles},
+portanto, não depende do limiar de decisão escolhido.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.78\textwidth]{img/roc-pr.png}
+  \caption{Curvas ROC (esquerda) e Precision-Recall (direita) dos dez modelos, com ampliação da
+    região de interesse nos painéis inferiores.}
+  \label{fig:roc-pr}
+\end{figure}
 
 \subsection{Comparação entre os protocolos experimentais}
 \label{sec:protocolos-comparacao}
 
+Na Figura~\ref{fig:protocolos} é comparada a taxa de erro dos modelos nos três protocolos
+experimentais. A escala do eixo é logarítmica porque as taxas de erro variam de 0,01\% a 0,5\%;
+em escala linear as barras seriam indistinguíveis. A leitura principal é que a ordenação dos
+modelos se mantém nos três protocolos, ou seja, os resultados não dependem de uma partição
+particular dos dados; o maior desvio-padrão observado foi de 0,0008, no Bootstrap da Árvore de
+Decisão.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.68\textwidth]{img/protocolos-validacao.png}
+  \caption{Taxa de erro (1 $-$ acurácia, escala logarítmica) dos dez modelos nos três
+    protocolos experimentais.}
+  \label{fig:protocolos}
+\end{figure}
+
 \subsection{Comparação estatística}
 \label{sec:comparacao-estatistica}
+
+Como todos os modelos foram avaliados sobre os mesmos 5 \textit{folds}, o teste de Friedman pôde
+ser aplicado aos F1-macro por \textit{fold}. Ele rejeitou a hipótese de que os dez modelos têm
+eficácia equivalente ($\chi^2 = 41{,}41$, $p < 0{,}001$): as diferenças observadas não são
+explicáveis pelo acaso. O desdobramento desse resultado é o rank médio de cada modelo nos 5
+\textit{folds} (posição 1 = melhor F1-macro do \textit{fold}): XGBoost 1,6; MLP 2,4; AdaBoost
+3,2; Random Forest 3,8; Stacking 4,1; na outra ponta, o Naïve Bayes foi o pior modelo em todos
+os \textit{folds} (rank 10,0). A separação entre o bloco dos \textit{ensembles}/MLP e o bloco
+dos individuais é nítida e consistente.
+
+Um pós-teste pareado (Wilcoxon com correção de Holm para as 45 comparações duas a duas) foi
+avaliado, mas não é informativo neste cenário: com apenas 5 \textit{folds}, o menor $p$-valor
+que o teste de Wilcoxon pode produzir é 0,0625 e, após a correção para comparações múltiplas,
+todos os $p$-valores saturam em 1,0. Por isso, a leitura pareada é feita pelos ranks médios
+acima, cuja direção é uniforme em todos os \textit{folds} \cite{demsar2006statistical}.
 
 \subsection{Importância dos atributos}
 \label{sec:importancia}
 
+A importância por permutação é medida em três passos: embaralham-se os valores de um atributo
+no conjunto de teste (destruindo sua relação com a classe, mas preservando sua distribuição),
+mede-se a queda do F1-macro em relação ao teste intacto e repete-se o procedimento para cada
+atributo. Quanto maior a queda, mais o modelo depende daquele atributo. Na média dos dez
+modelos, os atributos mais importantes são \texttt{IsHTTPS} (0,077) e \texttt{LineOfCode} (0,075), seguidos
+pelos contadores de referências e imagens da página (\texttt{NoOfSelfRef}, \texttt{NoOfImage},
+\texttt{NoOfExternalRef}). O contraste com o ranking por ganho de informação
+(Seção~\ref{sec:selecao}) é informativo. Atributos de conteúdo muito informativos
+individualmente, como \texttt{NoOfJS} e \texttt{NoOfCSS}, perdem importância na permutação
+porque são redundantes entre si: quando um é embaralhado, o modelo compensa com os demais. Já o
+\texttt{IsHTTPS}, com ganho de informação moderado (0,25), carrega uma informação que nenhum
+outro atributo substitui, e por isso sua permutação causa a maior queda de eficácia.
+
 \subsection{Análise de erros}
 \label{sec:analise-erros}
 
+O modelo com mais erros no teste, o Naïve Bayes (252 erros), foi analisado em detalhe. Seus 212
+falsos negativos concentram-se em páginas de phishing com aparência de site legítimo: em
+comparação com o phishing corretamente detectado, os casos perdidos usam HTTPS em 100\% das
+ocorrências, sempre possuem título e apresentam com muito mais frequência favicon, descrição e
+layout adaptável, além de menor proporção de dígitos na URL. Os ataques mais bem construídos
+são, portanto, os que escapam. Os 40 alarmes falsos seguem o padrão inverso: páginas legítimas
+com poucas imagens, referências e scripts, cujo conteúdo mínimo se parece com o de uma página de
+phishing.
+
+A sobreposição de erros entre os dez modelos reforça a complementaridade entre eles: das 47.159
+amostras de teste, 46.808 (99,3\%) não são erradas por nenhum modelo, 293 são erradas por
+exatamente um e apenas 2 são erradas por todos os dez. Praticamente não existe, portanto, um
+núcleo de casos impossíveis, e combinações de modelos têm espaço para corrigir erros
+individuais, o que ajuda a explicar a eficácia da Votação e do Stacking.
+
 \subsection{Sensibilidade à seleção de atributos e superadaptação}
 \label{sec:sensibilidade}
+
+Para medir quanto da eficácia vem dos atributos de conteúdo da página, três modelos foram
+retreinados usando apenas os 6 atributos do conjunto selecionado que descrevem somente a URL
+(\texttt{CharContinuationRate}, \texttt{DegitRatioInURL}, \texttt{IsHTTPS},
+\texttt{LetterRatioInURL}, \texttt{NoOfOtherSpecialCharsInURL} e
+\texttt{SpacialCharRatioInURL}). Foram escolhidos um representante linear (Regressão
+Logística), um simbólico (Árvore de Decisão) e um \textit{ensemble} (Random Forest), suficientes para
+observar a tendência sem repetir o experimento completo. A acurácia cai de 0,9990 para 0,9893
+(Regressão Logística), de 0,9983 para 0,9944 (Árvore) e de 0,9997 para 0,9963 (Random Forest):
+a base continua bem separável só com a URL, mas os atributos de conteúdo respondem pela última
+ordem de grandeza de redução do erro.
+
+Por fim, verificou-se a superadaptação comparando a acurácia de cada modelo no treinamento e no
+teste (Figura~\ref{fig:sobreajuste}). A maior diferença é de 0,0012 (Árvore de Decisão), seguida de
+0,0003 nos modelos de floresta e combinados, valores desprezíveis que indicam boa
+generalização. O Naïve Bayes apresenta diferença negativa ($-$0,0001), comportamento típico de
+um modelo rígido demais para se ajustar até ao próprio conjunto de treinamento.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.55\textwidth]{img/sobreajuste.png}
+  \caption{Diferença entre acurácia de treinamento e de teste por modelo.}
+  \label{fig:sobreajuste}
+\end{figure}

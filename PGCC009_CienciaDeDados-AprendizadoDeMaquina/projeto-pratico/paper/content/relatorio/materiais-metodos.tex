@@ -4,23 +4,199 @@
 \subsection{Base de dados}
 \label{sec:base-dados}
 
+Utilizou-se o PhiUSIIL Phishing URL Dataset \cite{prasad2024phiusiil}, disponível no UCI Machine
+Learning Repository, com 235.795 amostras e 56 colunas: 55 atributos e a variável-alvo binária
+\texttt{label} (1 para legítima, 0 para phishing). Os atributos descrevem a estrutura da URL
+(comprimento, proporção de dígitos e de caracteres especiais, uso de HTTPS), o domínio
+(domínio de topo (TLD), subdomínios, indicadores de ofuscação, isto é, tentativas de disfarçar o
+endereço real) e o conteúdo da página referenciada (linhas de código, quantidade de imagens,
+scripts e referências, presença de título, favicon, campos de senha e redes sociais). A
+distribuição das classes é de 134.850 URLs legítimas (57,2\%) e 100.945 de phishing (42,8\%),
+um desbalanceamento leve que não exigiu técnicas de rebalanceamento, mas que motivou o uso de
+estratificação nas divisões dos dados.
+
 \subsection{Análise exploratória}
 \label{sec:eda}
+
+Foi realizada uma análise exploratória que examinou os tipos de cada atributo, as estatísticas
+descritivas por classe, as distribuições, os valores extremos (pelo critério do intervalo
+interquartílico, IQR) e a correlação entre os atributos quantitativos (matriz no apêndice), para
+embasar as decisões de preparação dos dados. Duas decisões derivaram diretamente dessa análise.
+
+Primeiramente, quatro atributos qualitativos de texto bruto (\texttt{FILENAME}, \texttt{URL},
+\texttt{Domain} e \texttt{Title}) foram removidos. Seus conteúdos já estão representados por
+contrapartes quantitativas na própria base (por exemplo, \texttt{URLLength}, \texttt{TLD},
+\texttt{HasTitle} e as medidas de similaridade entre título e domínio), e usá-los diretamente
+exigiria a construção de heurísticas de processamento de texto fora do escopo deste trabalho,
+além de induzir a memorização de domínios específicos.
+
+Em seguida, as estatísticas por classe revelaram que o atributo \texttt{URLSimilarityIndex} vale
+exatamente 100,0 para 100\% das URLs legítimas, ou seja, esse único atributo separa quase
+perfeitamente as classes (uma regra de corte simples sobre ele atinge 99,67\% de acurácia). Isso
+ocorre porque ele, assim como \texttt{TLDLegitimateProb} e \texttt{URLCharProb}, é calculado a
+partir dos rótulos da própria base, funcionando como um vazamento da resposta. Os três foram
+excluídos da seleção de atributos para que os modelos aprendessem de forma mais concreta com os
+demais atributos estruturais e de conteúdo, e não com a resposta embutida.
 
 \subsection{Pré-processamento}
 \label{sec:preprocessamento}
 
+Durante o pré-processamento, além da análise feita sobre os atributos, as amostras também foram
+inspecionadas em busca de valores ausentes: a base veio completa, sem nenhuma ausência, e
+nenhum preenchimento ou descarte foi necessário.
+
+O atributo \texttt{TLD} (domínio de topo da URL, como \texttt{com}, \texttt{org} ou \texttt{de})
+é categórico e possui centenas de valores distintos; criar uma coluna para cada valor geraria
+centenas de colunas, a maioria representando categorias raras demais para o modelo aprender algo
+com elas. Por isso foi feita uma codificação por agrupamento de frequência: contou-se quantas
+vezes cada TLD aparece no conjunto de treinamento, os 30 mais frequentes foram mantidos como
+categorias próprias e todos os demais foram agrupados em uma categoria residual ``outros'',
+totalizando 31 categorias.
+
+Os 33 atributos quantitativos foram normalizados pelo método $z$-score: de cada valor
+subtrai-se a média do atributo e divide-se o resultado pelo desvio-padrão, deixando todos os
+atributos com média 0 e desvio 1, em escala comparável. Isso evita que atributos de magnitude
+grande (como \texttt{LineOfCode}) dominem os de magnitude pequena em modelos sensíveis a
+distância. A média e o desvio foram calculados apenas no conjunto de treinamento, para que
+nenhuma informação do conjunto de teste vazasse para a preparação dos dados. Os 17 atributos
+binários e o código do TLD não foram normalizados: valores 0/1 já estão em uma escala
+naturalmente comparável, e normalizá-los apenas destruiria sua interpretação de
+presença/ausência.
+
 \subsection{Seleção de atributos}
 \label{sec:selecao}
+
+Recapitulando a contabilidade dos atributos: dos 55 originais, a remoção dos 4 de texto bruto
+deixou 51 (os 33 quantitativos, os 17 binários e o TLD codificado); destes, os 3 com vazamento
+da resposta (Seção~\ref{sec:eda}) foram excluídos, restando 48 candidatos à seleção. Sobre eles
+foram aplicados dois critérios complementares, cada um gerando um ranking:
+
+\begin{enumerate}
+  \item \textbf{Correlação com o alvo}: valor absoluto da correlação de Pearson entre cada
+        atributo e a classe, que mede relação linear;
+  \item \textbf{Ganho de informação} (informação mútua): mede quanto conhecer o valor do
+        atributo reduz a incerteza sobre a classe, capturando também dependências não lineares
+        que a correlação não detecta.
+\end{enumerate}
+
+De cada ranking foram tomados os 20 primeiros atributos, e o conjunto final é a união dos dois
+grupos, com 26 atributos. O corte em 20 equilibra dois riscos: um corte menor descartaria
+atributos complementares, e usar os 48 manteria atributos pouco informativos e redundantes;
+atributos bem colocados nos dois rankings entram uma única vez. Na
+Figura~\ref{fig:ganho-informacao} é apresentado o ganho de informação dos atributos
+selecionados: os primeiros colocados são \texttt{LineOfCode} (0,60), \texttt{NoOfExternalRef}
+(0,56), \texttt{NoOfImage} (0,55) e \texttt{NoOfSelfRef} (0,53), todos descritores do conteúdo
+da página, o que já indica que o conteúdo carrega mais informação sobre a classe do que a
+estrutura da URL isoladamente.
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=.6\textwidth]{img/ganho-informacao.png}
+  \caption{Ganho de informação (informação mútua) dos atributos selecionados.}
+  \label{fig:ganho-informacao}
+\end{figure}
 
 \subsection{Divisão dos dados}
 \label{sec:divisao}
 
+A base foi dividida uma única vez em 80\% para treinamento (188.636 amostras) e 20\% para teste
+(47.159 amostras), com estratificação pela classe: o sorteio preserva em cada partição a mesma
+proporção de classes da base completa (57,2\% de legítimas em ambas). Todos os dez modelos foram
+treinados e avaliados sobre exatamente essa mesma partição, gerada com semente aleatória
+(\textit{seed}) fixa, que torna o sorteio reprodutível. Com a partição única, as diferenças
+observadas refletem o comportamento dos classificadores, e não o sorteio dos dados. O conjunto
+de teste não participou de nenhuma etapa de ajuste: normalização, seleção de atributos e busca
+de hiperparâmetros usaram somente o conjunto de treinamento.
+
 \subsection{Modelos avaliados}
 \label{sec:modelos}
+
+Escolheu-se um representante por família de classificadores, para cobrir paradigmas distintos de
+aprendizado:
+
+\begin{itemize}
+  \item \textbf{Regressão Logística}: modelo linear, usado como referência de separabilidade
+        linear dos dados;
+  \item \textbf{Naïve Bayes Gaussiano}: modelo probabilístico que assume independência entre os
+        atributos dada a classe;
+  \item \textbf{Árvore de Decisão}: modelo simbólico, com regras de decisão interpretáveis;
+  \item \textbf{$k$-NN}: classificador baseado em instâncias, que não constrói um modelo na
+        fase de treinamento e classifica cada amostra pela classe majoritária dos $k$ vizinhos
+        mais próximos;
+  \item \textbf{Random Forest}: \textit{ensemble} (combinação de vários classificadores) de
+        árvores por \textit{bagging}, em que várias árvores são treinadas sobre reamostragens
+        dos dados e votam na classe final;
+  \item \textbf{AdaBoost} e \textbf{XGBoost} \cite{chen2016xgboost}: \textit{ensembles} por
+        \textit{boosting}, em que os modelos são treinados em sequência e cada um se concentra
+        nos erros dos anteriores;
+  \item \textbf{Votação suave}: combina Regressão Logística, Árvore, Random Forest e AdaBoost
+        pela média das probabilidades previstas por cada um;
+  \item \textbf{Stacking}: usa Árvore, Random Forest e AdaBoost como modelos-base e treina uma
+        Regressão Logística sobre as saídas deles (meta-modelo), aprendendo como combiná-los;
+  \item \textbf{MLP}: rede neural perceptron multicamadas (duas camadas ocultas, com 128 e 64
+        neurônios), representante não linear, implementada em PyTorch \cite{paszke2019pytorch}.
+\end{itemize}
+
+Os hiperparâmetros dos modelos mais sensíveis a eles (Árvore, $k$-NN, Random Forest e AdaBoost)
+foram ajustados por busca em grade, que treina e avalia todas as combinações de uma grade de
+valores candidatos usando validação cruzada estratificada de 5 \textit{folds} no conjunto de
+treinamento. As melhores combinações foram: profundidade máxima 20 e mínimo de 1 amostra por
+folha (Árvore e Random Forest, este com 100 árvores); $k=3$ vizinhos, com a proximidade medida
+pela soma das diferenças absolutas entre os atributos ($k$-NN); 200 estimadores com taxa de
+aprendizado 1,0 (AdaBoost). Os demais modelos usaram as configurações padrão da biblioteca
+scikit-learn \cite{pedregosa2011sklearn}, que já apresentaram eficácia alta sem ajuste; a MLP
+foi treinada por 20 épocas (passagens completas pelo conjunto de treinamento) com o otimizador
+Adam.
 
 \subsection{Protocolos experimentais}
 \label{sec:protocolos}
 
+A avaliação seguiu três protocolos experimentais complementares, aplicados a todos os modelos.
+Cada protocolo responde a uma pergunta distinta: qual a eficácia esperada em dados nunca vistos
+(holdout), quão estável ela é quando a divisão dos dados muda (validação cruzada) e quão
+sensível ela é à composição da amostra de treinamento (bootstrap).
+
+\begin{enumerate}
+  \item \textbf{Holdout estratificado}: uma única separação treino/teste (a partição 80/20 da
+        Seção~\ref{sec:divisao}), usada como avaliação final;
+  \item \textbf{K-fold Cross-Validation estratificada} ($k=5$): o conjunto de treinamento é
+        dividido em 5 partes (\textit{folds}) de mesma proporção de classes; treina-se em 4 e
+        avalia-se na restante, alternando 5 vezes. Mede a estabilidade da eficácia, e as mesmas
+        partições (semente fixa) foram usadas por todos os modelos, o que viabiliza os testes
+        estatísticos pareados;
+  \item \textbf{Bootstrap 0,632} \cite{efron1997improvements}: sorteia-se, com reposição, uma
+        amostra do mesmo tamanho do conjunto original; em média 63,2\% das amostras entram no
+        treinamento e as 36,8\% restantes (não sorteadas, chamadas \textit{out-of-bag}) formam
+        o teste. Como essa avaliação é pessimista (o modelo vê menos amostras distintas), a
+        estimativa final pondera as duas acurácias:
+        $Acc = \frac{1}{n}\sum_{i=1}^{n}\left(0{,}632 \cdot Acc_{oob,i} + 0{,}368 \cdot
+          Acc_{treino,i}\right)$. Por ser o protocolo mais caro (o modelo é retreinado a cada
+        repetição), foi executado sobre uma subamostra estratificada de 20.000 amostras.
+\end{enumerate}
+
+O protocolo \textit{leave-one-out} foi descartado por exigir um treinamento por amostra,
+inviável com 235 mil amostras.
+
 \subsection{Métricas de avaliação}
 \label{sec:metricas}
+
+São reportadas: acurácia; precisão, \textit{recall} (sensibilidade) e F1 (média harmônica entre
+precisão e \textit{recall}) por classe, com médias macro (média simples entre as classes, dando
+a elas pesos iguais) e micro (agregação em que cada amostra tem o mesmo peso; no caso binário
+coincide com a acurácia); a matriz de confusão, que cruza classe real e classe predita nas
+quatro células de verdadeiros positivos (TP), falsos positivos (FP), verdadeiros negativos (TN)
+e falsos negativos (FN); o índice Kappa, que desconta da taxa de acerto os acertos esperados pelo
+acaso; e as curvas ROC e Precision-Recall
+com suas áreas abaixo da curva (AUC), que avaliam o classificador em todos os limiares de
+confiança possíveis, e não em um único ponto de operação.
+
+Como os erros têm custos diferentes (deixar passar um phishing expõe o usuário ao ataque,
+enquanto um alarme falso apenas bloqueia uma página legítima), calculou-se também uma acurácia
+sensível ao custo, na qual o erro na classe phishing (falso negativo) recebe custo 5 e o erro na
+classe legítima (falso positivo) recebe custo 1. O fator 5 é uma escolha deste trabalho para
+representar essa assimetria; o valor exato é ilustrativo e a conclusão não depende dele.
+
+Por fim, a comparação estatística entre os modelos usa o teste de Friedman, que verifica se as
+diferenças de F1-macro entre os dez modelos ao longo dos 5 \textit{folds} podem ser explicadas
+pelo acaso, complementado pela análise dos ranks médios por \textit{fold}, na abordagem
+recomendada por \cite{demsar2006statistical}.

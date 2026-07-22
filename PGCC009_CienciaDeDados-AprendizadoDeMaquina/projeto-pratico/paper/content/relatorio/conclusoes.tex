@@ -1,2 +1,18 @@
 \section{Conclusões}
 \label{sec:conclusoes}
+
+Este trabalho construiu e avaliou dez classificadores para detecção de URLs de phishing sobre a
+base PhiUSIIL, com um protocolo experimental controlado que garante comparação justa entre os
+modelos. Os \textit{ensembles} superaram os classificadores individuais: o XGBoost obteve o
+melhor compromisso (5 falsos negativos), seguido de perto por MLP e AdaBoost, enquanto o Naïve
+Bayes foi o único claramente inferior, prejudicado pela violação da sua hipótese de
+independência entre atributos. As diferenças são pequenas em valor absoluto, mas consistentes
+entre os três protocolos e confirmadas pelo teste de Friedman.
+
+As principais limitações são a alta separabilidade da base, que comprime as diferenças entre
+os modelos; a baixa sensibilidade dos testes pareados com apenas 5 \textit{folds}; e a
+dependência de atributos que exigem acesso ao conteúdo da página, custosa em filtragem em tempo
+real. Como trabalhos futuros, destacam-se a avaliação com atributos
+exclusivamente de URL em bases mais recentes, o ajuste do limiar de confiança para
+minimizar falsos negativos sob um teto de alarmes falsos e a validação temporal, treinando no
+passado e testando no presente para medir a degradação frente à evolução do phishing.
