@@ -1,0 +1,109 @@
+\mode<presentation>
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage[default]{lato}
+\RequirePackage{tikz}
+
+\definecolor{focusTeal}{HTML}{1A9988}
+\definecolor{focusOrange}{HTML}{EB5600}
+\definecolor{focusBand}{HTML}{E9EDEE}
+\definecolor{focusDark}{HTML}{1A1A1A}
+\definecolor{focusGrayTitle}{HTML}{595959}
+\definecolor{focusBody}{HTML}{424242}
+
+\setbeamercolor{normal text}{fg=focusBody,bg=white}
+\setbeamercolor{structure}{fg=focusDark}
+\setbeamercolor{frametitle}{fg=focusDark}
+\setbeamercolor{title}{fg=focusDark}
+\setbeamercolor{subtitle}{fg=focusDark}
+\setbeamercolor{institute}{fg=focusGrayTitle}
+\setbeamercolor{author}{fg=focusBody}
+\setbeamercolor{itemize item}{fg=focusBody}
+\setbeamercolor{itemize subitem}{fg=focusBody}
+\setbeamercolor{itemize subsubitem}{fg=focusBody}
+\setbeamercolor{enumerate item}{fg=focusBody}
+\setbeamercolor{enumerate subitem}{fg=focusBody}
+\setbeamercolor{caption name}{fg=focusGrayTitle}
+\setbeamercolor{bibliography entry author}{fg=focusBody}
+\setbeamercolor{bibliography entry title}{fg=focusBody}
+\setbeamercolor{bibliography entry note}{fg=focusGrayTitle}
+
+\setbeamerfont{frametitle}{series=\bfseries,size=\LARGE}
+\setbeamerfont{title}{series=\bfseries,size=\LARGE}
+\setbeamerfont{subtitle}{series=\mdseries,size=\normalsize}
+\setbeamerfont{institute}{series=\mdseries,size={\fontsize{16}{20}}}
+\setbeamerfont{author}{size=\small}
+\setbeamerfont{caption}{size=\scriptsize}
+
+\setbeamersize{text margin left=1.35cm,text margin right=1.0cm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=4mm,dp=2mm]{}\end{beamercolorbox}}
+\setbeamertemplate{caption}{{\scriptsize\color{focusGrayTitle}\insertcaption}}
+
+\setbeamertemplate{itemize item}{\textbullet}
+\setbeamertemplate{itemize subitem}{$\circ$}
+\setbeamertemplate{itemize subsubitem}{\tiny$\blacksquare$}
+
+\newcommand{\focusdashes}[1][3.2pt]{%
+  {\color{focusTeal}\rule[0.5ex]{5.5mm}{#1}}\hspace{1.4mm}%
+  {\color{focusOrange}\rule[0.5ex]{5.5mm}{#1}}}
+
+\newcommand{\fonteautoria}{{\scriptsize\color{focusGrayTitle}Fonte: Autoria Própria}}
+
+\setbeamertemplate{background canvas}{%
+  \begin{tikzpicture}
+    \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+    \fill[focusBand] (0,0.905\paperheight) rectangle (\paperwidth,\paperheight);
+  \end{tikzpicture}%
+}
+
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.115\paperheight}%
+  {\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle\par}%
+  \vspace*{1.0mm}%
+  \focusdashes\par
+  \vspace*{2.5mm}%
+}
+
+\newcommand{\focustitlecanvas}{%
+  \setbeamertemplate{background canvas}{%
+    \begin{tikzpicture}
+      \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+      \fill[focusBand] (0,0) rectangle (\paperwidth,0.895\paperheight);
+      \fill[focusDark] (0,0.988\paperheight) rectangle (\paperwidth,\paperheight);
+    \end{tikzpicture}}%
+}
+
+\setbeamertemplate{title page}{%
+  \vspace*{0.06\paperheight}%
+  {\usebeamerfont{institute}\usebeamercolor[fg]{institute}\insertinstitute\par}%
+  \vspace*{1.6mm}%
+  \focusdashes[3.5pt]\par
+  \vspace*{0.075\paperheight}%
+  \begin{center}
+    {\usebeamerfont{subtitle}\usebeamercolor[fg]{subtitle}\insertsubtitle\par}%
+    \vspace*{6mm}%
+    {\usebeamerfont{title}\usebeamercolor[fg]{title}\inserttitle\par}%
+    \vspace*{9mm}%
+    {\usebeamerfont{author}\usebeamercolor[fg]{author}\insertauthor\par}%
+  \end{center}%
+}
+
+\AtBeginSection[]{%
+  \begingroup
+  \setbeamertemplate{background canvas}{%
+    \begin{tikzpicture}
+      \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+      \fill[focusTeal] (0,0) rectangle (\paperwidth,\paperheight);
+    \end{tikzpicture}}%
+  \begin{frame}[plain]
+    \vspace*{0.24\paperheight}%
+    {\color{white}\rule[0.5ex]{9mm}{3.5pt}\par}%
+    \vspace*{4mm}%
+    {\usebeamerfont{frametitle}\color{white}\insertsectionhead\par}%
+  \end{frame}
+  \endgroup
+}
+
+\mode<all>

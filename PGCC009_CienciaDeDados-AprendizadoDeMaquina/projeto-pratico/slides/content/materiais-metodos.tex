@@ -1,0 +1,220 @@
+\section{Materiais e Métodos}
+
+\begin{frame}{Base de Dados -- PhiUSIIL}
+  \begin{columns}[c]
+    \begin{column}{0.50\textwidth}
+      \begin{itemize}
+        \item UCI Machine Learning Repository
+        \item \textbf{235.795} amostras $\times$ \textbf{56} colunas
+        \item Classes: 134.850 legítimas (57,2\%) / 100.945 phishing (42,8\%)
+        \item 3 grupos de atributos:
+              \begin{itemize}
+                \item \textbf{URL}: comprimento, dígitos, HTTPS
+                \item \textbf{Domínio}: TLD, subdomínios, ofuscação
+                \item \textbf{Conteúdo}: código, imagens, scripts, favicon
+              \end{itemize}
+        \item Desbalanceamento leve $\rightarrow$ só estratificação
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{dist-classes.png}\\
+      \fonteautoria{}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Os 55 Atributos -- Exemplos}
+  \begin{center}
+    \small
+    \begin{tabular}{llll}
+      \toprule
+      Grupo & Qtde & Exemplos & Tratamento \\
+      \midrule
+      Texto bruto    & 4  & \texttt{URL}, \texttt{Domain}, \texttt{Title},
+                          \texttt{FILENAME}                    & removidos \\
+      \addlinespace[1mm]
+      Quantitativos  & 33 & \texttt{URLLength}, \texttt{DegitRatioInURL},
+                                                               & $z$-score \\
+                     &    & \texttt{LineOfCode}, \texttt{NoOfImage},
+                          \texttt{NoOfJS}                      &           \\
+      \addlinespace[1mm]
+      Binários (0/1) & 17 & \texttt{IsHTTPS}, \texttt{HasTitle},
+                          \texttt{HasFavicon},                 & mantidos  \\
+                     &    & \texttt{HasPasswordField}, \texttt{Pay},
+                          \texttt{Crypto}                      &           \\
+      \addlinespace[1mm]
+      Categórico     & 1  & \texttt{TLD} (\texttt{com}, \texttt{org},
+                          \texttt{br}, \ldots)                 & 31 categorias \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{2mm}
+  \begin{itemize}
+    \item $33 + 17 + 1 = $ \textbf{51 candidatos} após remover o texto bruto
+          ($-3$ vazamentos $\rightarrow$ \textbf{48})
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Análise Exploratória -- Atributos Numéricos}
+  \begin{columns}[c]
+    \begin{column}{0.42\textwidth}
+      \begin{itemize}
+        \item Distribuições por classe revelam \textbf{vazamento da resposta}:
+              \begin{itemize}
+                \item \texttt{URLSimilarityIndex} = 100,0 em 100\% das
+                      legítimas
+                \item Corte simples $\rightarrow$ \textbf{99,67\%} de acurácia
+                \item + \texttt{TLDLegitimateProb}, \texttt{URLCharProb}
+                      (derivados dos rótulos)
+                \item \textbf{3 atributos excluídos}
+              \end{itemize}
+        \item Outros bem separáveis, mas legítimos:
+              \texttt{LetterRatioInURL}, \texttt{SpacialCharRatioInURL}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \centering
+      \includegraphics[width=0.90\textwidth]{dist-numericos.png}\\
+      \fonteautoria{}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Análise Exploratória -- Atributos Binários}
+  \begin{center}
+    \includegraphics[width=0.53\textwidth]{prevalencia-binarios.png}\\
+    \fonteautoria{}
+  \end{center}
+  \begin{itemize}
+    \item \texttt{IsHTTPS}, \texttt{HasTitle}, \texttt{HasSocialNet}:
+          prevalências muito distintas entre as classes
+    \item Removidos 4 atributos de texto bruto (\texttt{FILENAME},
+          \texttt{URL}, \texttt{Domain}, \texttt{Title}): risco de
+          memorização de domínios
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{O que é o TLD?}
+  \begin{center}
+    {\Large\ttfamily
+      https://\textcolor{focusTeal}{www}.\textbf{exemplo}.%
+      \colorbox{focusOrange}{\color{white}com}/login}\\[2.5mm]
+    {\small
+      \textcolor{focusTeal}{subdomínio} \quad \textbf{domínio} \quad
+      \textcolor{focusOrange}{\textbf{TLD}} \quad caminho}
+  \end{center}
+  \vspace{4mm}
+  \begin{itemize}
+    \item \textbf{TLD} (\textit{Top-Level Domain}): domínio de topo, o último
+          rótulo do endereço
+    \item Exemplos: \texttt{com}, \texttt{org}, \texttt{br}, \texttt{io},
+          \texttt{edu}, \texttt{xyz}
+    \item Por que importa: na base, \texttt{top} e \texttt{dev} são quase só
+          phishing; \texttt{edu} e \texttt{jp}, quase só legítimas
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Pré-processamento}
+  \begin{center}
+    \includegraphics[width=0.70\textwidth]{tld-frequencia.png}\\
+    \fonteautoria{}
+  \end{center}
+  \vspace{-1mm}
+  \begin{itemize}
+    \item Valores ausentes: \textbf{nenhum}
+    \item \texttt{TLD} $\rightarrow$ \textbf{31 categorias}: top 30
+          (\texttt{com}, \texttt{org}, \ldots) + ``outros'' (ex.:
+          \texttt{xyz}, \texttt{tk})
+    \item 33 quantitativos: \textbf{$z$-score} com média/desvio do
+          treinamento
+    \item 17 binários + TLD: sem normalização
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Seleção de Atributos}
+  \begin{columns}[c]
+    \begin{column}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{correlacao-alvo.png}\\
+      \fonteautoria{}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{ganho-informacao.png}\\
+      \fonteautoria{}
+    \end{column}
+  \end{columns}
+  \vspace{2mm}
+  \begin{itemize}
+    \item 2 rankings sobre 48 candidatos: \textbf{correlação} (linear) e
+          \textbf{ganho de informação} (não linear)
+    \item Top 20 de cada $\rightarrow$ união = \textbf{26 atributos};
+          conteúdo da página domina o ganho
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Modelos Avaliados}
+  \begin{columns}[t]
+    \begin{column}{0.48\textwidth}
+      \textbf{Individuais}
+      \begin{itemize}
+        \item \textbf{Regressão Logística}: referência linear
+        \item \textbf{Naïve Bayes}: probabilístico
+        \item \textbf{Árvore de Decisão}: simbólico
+        \item \textbf{$k$-NN}: baseado em instâncias
+        \item \textbf{MLP}: rede neural 128/64 (PyTorch)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Ensembles}
+      \begin{itemize}
+        \item \textbf{Random Forest}: bagging
+        \item \textbf{AdaBoost} / \textbf{XGBoost}: boosting
+        \item \textbf{Votação suave}: média de probabilidades
+        \item \textbf{Stacking}: meta-modelo combina os base
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \vspace{4mm}
+  \begin{itemize}
+    \item Busca em grade (CV 5 folds): profundidade 20 (Árvore/RF), $k=3$
+          ($k$-NN), 200 estimadores (AdaBoost)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Protocolos Experimentais}
+  \begin{enumerate}
+    \item \textbf{Holdout estratificado}: partição única 80/20
+          (188.636 / 47.159 amostras, \textit{seed} fixa), avaliação final
+    \item \textbf{K-fold CV} ($k=5$): estabilidade; mesmos folds para todos
+          $\rightarrow$ testes pareados
+    \item \textbf{Bootstrap 0,632}: reamostragem com reposição,
+          \textit{out-of-bag} (subamostra de 20.000)
+  \end{enumerate}
+  \begin{equation*}
+    Acc = \frac{1}{n}\sum_{i=1}^{n}\left(0{,}632 \cdot Acc_{oob,i}
+      + 0{,}368 \cdot Acc_{treino,i}\right)
+  \end{equation*}
+  \vspace{1mm}
+  \begin{itemize}
+    \item Teste fora de qualquer ajuste (normalização, seleção,
+          hiperparâmetros)
+    \item \textit{Leave-one-out}: descartado (1 treinamento por amostra
+          $\times$ 235 mil)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Métricas de Avaliação}
+  \begin{itemize}
+    \item Acurácia; precisão, \textit{recall}, F1 (macro e micro)
+    \item Matriz de confusão; índice Kappa
+    \item Curvas ROC e Precision-Recall (AUC)
+    \item \textbf{Acurácia sensível ao custo}:
+          \begin{itemize}
+            \item Falso negativo (phishing passa): custo \textbf{5}
+            \item Falso positivo (alarme falso): custo \textbf{1}
+          \end{itemize}
+    \item \textbf{Teste de Friedman} + ranks médios (F1-macro nos 5 folds)
+  \end{itemize}
+\end{frame}

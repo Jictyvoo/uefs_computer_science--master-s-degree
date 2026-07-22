@@ -1,0 +1,174 @@
+\section{Resultados e Discussão}
+
+\begin{frame}{Eficácia Geral dos Classificadores}
+  \begin{center}
+    \footnotesize
+    \begin{tabular}{lcccrrcc}
+      \toprule
+      Modelo              & Acurácia & F1-macro & Kappa  & FN  & FP & CV F1  & Boot 0,632 \\
+      \midrule
+      Regressão Logística & 0,9990   & 0,9989   & 0,9979 & 29  & 20 & 0,9991 & 0,9991     \\
+      Naïve Bayes         & 0,9947   & 0,9945   & 0,9891 & 212 & 40 & 0,9943 & 0,9943     \\
+      Árvore de Decisão   & 0,9988   & 0,9988   & 0,9975 & 25  & 32 & 0,9986 & 0,9965     \\
+      $k$-NN              & 0,9989   & 0,9989   & 0,9978 & 30  & 21 & 0,9986 & 0,9976     \\
+      Random Forest       & 0,9997   & 0,9997   & 0,9995 & 9   & 3  & 0,9997 & 0,9992     \\
+      AdaBoost            & 0,9998   & 0,9998   & 0,9996 & 8   & 1  & 0,9998 & 0,9997     \\
+      \textbf{XGBoost}    & \textbf{0,9999} & \textbf{0,9999} & \textbf{0,9997} & \textbf{5} & \textbf{1} & \textbf{0,9999} & 0,9993 \\
+      Votação (soft)      & 0,9997   & 0,9997   & 0,9994 & 6   & 8  & 0,9996 & 0,9993     \\
+      Stacking            & 0,9997   & 0,9997   & 0,9994 & 8   & 6  & 0,9997 & 0,9987     \\
+      MLP                 & 0,9998   & 0,9998   & 0,9997 & 7   & 1  & 0,9998 & 0,9995     \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{2mm}
+  \begin{itemize}
+    \item Todos $>$ 0,99 $\rightarrow$ desempate por FN, estabilidade e
+          estatística
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Matrizes de Confusão -- Individuais}
+  \begin{center}
+    \includegraphics[width=0.58\textwidth]{matrizes-individuais.png}\\
+    \fonteautoria{}
+  \end{center}
+  \begin{itemize}
+    \item Naïve Bayes: \textbf{212 FN} ($>7\times$ os demais); empate técnico
+          entre os outros (25--30 FN)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Matrizes de Confusão -- Ensembles e MLP}
+  \begin{center}
+    \includegraphics[width=0.58\textwidth]{matrizes-ensembles.png}\\
+    \includegraphics[width=0.195\textwidth]{matriz-voting.png}\hspace{4mm}
+    \includegraphics[width=0.195\textwidth]{matriz-stacking.png}\hspace{4mm}
+    \includegraphics[width=0.195\textwidth]{matriz-mlp.png}\\
+    \fonteautoria{}
+  \end{center}
+  \begin{itemize}
+    \item Todos com FN $<$ 10; \textbf{XGBoost: 5 FN e 1 FP} em 47.159
+          amostras
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Curvas ROC e Precision-Recall}
+  \begin{columns}[c]
+    \begin{column}{0.60\textwidth}
+      \centering
+      \includegraphics[width=0.86\textwidth]{roc-pr.png}\\
+      \fonteautoria{}
+    \end{column}
+    \begin{column}{0.38\textwidth}
+      \begin{itemize}
+        \item AUC-ROC: 0,9981 (NB) a 1,0000
+        \item Ampliação: \textbf{ensembles} separados dos individuais
+        \item Vantagem \textbf{independe do limiar} de decisão
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Comparação entre os Protocolos}
+  \begin{columns}[c]
+    \begin{column}{0.58\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{protocolos-validacao.png}\\
+      \fonteautoria{}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \begin{itemize}
+        \item Escala log: erros de 0,01\% a 0,5\%
+        \item \textbf{Ordenação se mantém} nos 3 protocolos
+        \item Maior desvio-padrão: 0,0008
+        \item Resultado não depende da partição
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Comparação Estatística -- Friedman e Wilcoxon}
+  \begin{columns}[c]
+    \begin{column}{0.50\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{ranks-friedman.png}\\
+      \fonteautoria{}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \centering
+      \includegraphics[width=0.70\textwidth]{wilcoxon-heatmap.png}\\
+      \fonteautoria{}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  \begin{itemize}
+    \item Friedman: $\chi^2 = 41{,}41$, $p < 0{,}001$; ranks:
+          XGBoost \textbf{1,6}, MLP 2,4, Naïve Bayes 10,0
+    \item Wilcoxon + Holm satura com 5 folds $\rightarrow$ leitura pelos
+          \textbf{ranks médios}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Importância dos Atributos (Permutação)}
+  \begin{itemize}
+    \item Embaralha atributo no teste $\rightarrow$ mede queda do F1-macro
+    \item Top na média dos 10 modelos:
+          \begin{itemize}
+            \item \texttt{IsHTTPS}: \textbf{0,077}
+            \item \texttt{LineOfCode}: \textbf{0,075}
+            \item \texttt{NoOfSelfRef}, \texttt{NoOfImage},
+                  \texttt{NoOfExternalRef}
+          \end{itemize}
+    \item Contraste com o ganho de informação:
+          \begin{itemize}
+            \item \texttt{NoOfJS}, \texttt{NoOfCSS}: informativos, mas
+                  \textbf{redundantes}
+            \item \texttt{IsHTTPS}: insubstituível $\rightarrow$ maior queda
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Análise de Erros}
+  \begin{center}
+    \includegraphics[width=0.68\textwidth]{sobreposicao-erros.png}\\
+    \fonteautoria{}
+  \end{center}
+  \begin{itemize}
+    \item \textbf{99,3\%}: nenhum modelo erra; \textbf{293} erradas por só 1
+          modelo; \textbf{2} por todos os 10
+    \item Naïve Bayes: FN com cara de site legítimo (HTTPS, título, favicon);
+          FP com conteúdo mínimo
+    \item Complementaridade $\rightarrow$ explica Votação e Stacking
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Sensibilidade aos Atributos e Superadaptação}
+  \begin{columns}[c]
+    \begin{column}{0.46\textwidth}
+      Só os \textbf{6 atributos de URL}:
+      \vspace{1.5mm}
+
+      {\small
+      \begin{tabular}{lcc}
+        \toprule
+        Modelo       & 26 atrib. & 6 de URL \\
+        \midrule
+        Reg. Logística & 0,9990  & 0,9893   \\
+        Árvore         & 0,9983  & 0,9944   \\
+        Random Forest  & 0,9997  & 0,9963   \\
+        \bottomrule
+      \end{tabular}}
+      \vspace{2.5mm}
+      \begin{itemize}
+        \item Conteúdo responde pela última ordem de grandeza do erro
+        \item Maior gap treino--teste: \textbf{0,0012} (Árvore)
+              $\rightarrow$ superadaptação desprezível
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.50\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{sobreajuste.png}\\
+      \fonteautoria{}
+    \end{column}
+  \end{columns}
+\end{frame}

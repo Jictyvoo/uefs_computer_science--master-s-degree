@@ -1,0 +1,43 @@
+\section{Conclusões}
+
+\begin{frame}{Conclusões}
+  \begin{itemize}
+    \item 10 classificadores, protocolo controlado $\rightarrow$ comparação
+          justa
+    \item \textbf{Ensembles $>$ individuais}:
+          \begin{itemize}
+            \item \textbf{XGBoost}: 5 FN em 47.159 amostras (melhor
+                  compromisso)
+            \item MLP e AdaBoost logo atrás
+            \item Naïve Bayes: único claramente inferior (independência
+                  violada)
+          \end{itemize}
+    \item Diferenças pequenas, mas \textbf{consistentes}:
+          \begin{itemize}
+            \item Mesma ordenação nos 3 protocolos
+            \item Confirmadas pelo teste de Friedman ($p < 0{,}001$)
+          \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Limitações e Trabalhos Futuros}
+  \begin{columns}[t]
+    \begin{column}{0.48\textwidth}
+      \textbf{Limitações}
+      \begin{itemize}
+        \item Alta separabilidade da base comprime diferenças
+        \item 5 folds: baixa sensibilidade dos testes pareados
+        \item Atributos de conteúdo exigem acesso à página (caro em tempo
+              real)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Trabalhos futuros}
+      \begin{itemize}
+        \item Só atributos de URL, em bases mais recentes
+        \item Ajuste do limiar: menos FN sob teto de FP
+        \item Validação temporal: treinar no passado, testar no presente
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}

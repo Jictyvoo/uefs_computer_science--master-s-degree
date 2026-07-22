@@ -1,0 +1,8 @@
+use Cwd;
+my $root = getcwd();
+
+# Absolute paths: latexmk runs the tools from inside $out_dir.
+$ENV{'TEXINPUTS'} = "$root/lib//:" . ($ENV{'TEXINPUTS'} // '');
+
+$out_dir = 'out';
+$pdf_mode = 1;
