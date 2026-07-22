@@ -19,3 +19,7 @@ Implementar também um gráfico comparando o desempenho dos algoritmos com lista
 ## Entrega
 
 Arquivo único no formato `.ipynb`, nomeado como `EPC02-SeuNome.ipynb`.
+
+## Arquivo
+
+- [`EPC02-JoaoVictor.ipynb`](./EPC02-JoaoVictor.ipynb)
