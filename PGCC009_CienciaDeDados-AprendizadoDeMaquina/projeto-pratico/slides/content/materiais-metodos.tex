@@ -95,6 +95,28 @@
   \end{itemize}
 \end{frame}
 
+\begin{frame}{Análise Exploratória -- Matriz de Correlação}
+  \begin{columns}[c]
+    \begin{column}{0.50\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{correlacao.png}\\
+      \fonteautoria{}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{itemize}
+        \item Correlação de \textbf{Pearson} entre os atributos numéricos
+        \item Heatmap com máscara triangular: cada par aparece uma única vez
+        \item Cores: vermelho = correlação positiva, azul = negativa,
+              branco $\approx 0$
+        \item \textbf{$|r| > 0{,}9$}: pares redundantes (colinearidade
+              candidata)
+        \item Complementa a seleção de atributos (Seção seguinte):
+              correlação com o \textbf{alvo} + ganho de informação
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
 \begin{frame}{O que é o TLD?}
   \begin{center}
     {\Large\ttfamily
