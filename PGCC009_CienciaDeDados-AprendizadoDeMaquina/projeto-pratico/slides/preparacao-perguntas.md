@@ -6,6 +6,39 @@ baseada nos slides da disciplina (anotações em `stdy_content/`).
 
 ---
 
+## 0. Dúvidas pessoais já resolvidas aqui (busque pelo texto em negrito)
+
+- **O que é GridSearchCV?** (busca em grade exaustiva + CV, para achar a
+  melhor combinação de hiperparâmetros). Seção 1.
+- **O que é ensemble learning?** (combinar modelos, homogêneo vs.
+  heterogêneo). Seção 1.
+- **O que se tira da matriz de correlação?** e o que foi de fato removido
+  por vazamento vs. o que só ficou como diagnóstico de redundância.
+  Seção 2.
+- **Eixos do grid `dist-numericos.png`** (X = valor do atributo, Y =
+  densidade normalizada, grid é só paginação). Seção 2.
+- **`IsHTTPS`/`HasTitle`/`HasSocialNet` têm mesma "distinção"?** (não; a
+  leitura correta é o gap entre barras, não a altura). Seção 2.
+- **Por que Pearson e não Spearman/Kendall**. Seção 2.
+- **O que fizemos com os outliers detectados (IQR×3)?** (nada, só
+  diagnóstico). Seção 2.
+- **Seleção final: foi só top-20, ou união de 26?** (união, 26 atributos
+  fixos para os 10 modelos). Seção 2.
+- **Diferença entre correlação e ganho de informação**, com exemplo real
+  (`LineOfCode`). Seção 2.
+- **Como funciona o k-fold k=5, passo a passo** + o que é a CV usada na
+  busca de hiperparâmetro. Seção 3.
+- **k=3 do k-NN e k=5 do k-fold são o mesmo k?** (não, e como se conectam).
+  Seção 4.
+- **Fluxo completo do k-NN**: busca em subamostra de 30k → k=3 fixo →
+  treino completo (holdout 1×, k-fold 5×) → bootstrap volta a amostrar
+  (20k, 30×). Seção 4.
+- **Quantas vezes cada modelo é retreinado por protocolo?** (mesmo
+  mecanismo para os 10 modelos, só o nº de repetições do bootstrap muda).
+  Seção 4.
+
+---
+
 ## 1. Conceitos rápidos (para não travar)
 
 **O que é TLD?**
@@ -14,6 +47,28 @@ Importa porque alguns TLDs concentram phishing (registro barato, pouca verifica�
 
 **O que é z-score?**
 Normalização $z = \frac{x - \mu}{\sigma}$: de cada valor subtrai-se a média $\mu$ do atributo e divide-se pelo desvio-padrão $\sigma$. Todos os atributos ficam com média 0 e desvio 1, em escala comparável. $\mu$ e $\sigma$ são calculados só no treinamento para não vazar informação do teste.
+
+**O que é GridSearchCV?**
+Busca em grade (*grid search*) + validação cruzada, do scikit-learn: você
+define candidatos para cada hiperparâmetro (ex.: k-NN: `k ∈ {3,5,11,21}` ×
+métrica), ele testa todas as combinações de forma exaustiva, cada uma
+avaliada por uma CV completa (5-fold no nosso caso), e escolhe a combinação
+com a melhor média da métrica (F1-macro). Usado para Árvore
+(`max_depth`/`min_samples_leaf`), k-NN (`k`/métrica) e AdaBoost
+(`n_estimators`/`learning_rate`). Roda inteiramente dentro do treino; o
+teste nunca participa da escolha.
+
+**O que é ensemble learning?**
+Combinar vários modelos em vez de confiar num só, para que a predição
+final seja melhor que a de qualquer um isoladamente. Erros de modelos
+diferentes tendem a ser parcialmente independentes (onde um erra, outro
+pode acertar), então combinar reduz o erro total. Duas famílias usadas no
+trabalho: **homogênea** (vários modelos do mesmo tipo: bagging e boosting,
+ver abaixo) e **heterogênea** (modelos de tipos diferentes: votação e
+stacking, ver abaixo). Evidência de que funcionou no nosso caso: a
+sobreposição de erros (46.808/293/2) mostra que os erros dos 10 modelos são
+majoritariamente complementares (só 2 amostras erradas por todos), que é a
+condição que torna a combinação eficaz.
 
 **Bagging vs. boosting?**
 - *Bagging* (Random Forest): várias árvores treinadas em paralelo sobre reamostragens dos dados; a classe sai por votação. Reduz variância.
@@ -63,6 +118,23 @@ exigiria NLP/heurísticas fora do escopo e induziria memorização de domínios
 específicos: o modelo decoraria "paypal.com é legítimo" em vez de aprender
 estrutura.
 
+**O slide diz que `IsHTTPS`, `HasTitle`, `HasSocialNet` têm prevalência muito
+distinta entre classes, mas `HasTitle` não parece o mais discriminativo?**
+Correto, o reparo é válido. "Distinta" se refere ao gap entre a barra
+laranja (phishing) e azul (legítima) do mesmo atributo, não ao quão alta é a
+barra. Lendo os valores reais de `prevalencia-binarios.png`: `IsHTTPS`
+(~49% vs. ~100%, gap ~51 pontos), `HasTitle` (~68% vs. ~100%, gap ~32
+pontos, o menor dos três) e `HasSocialNet` (~1% vs. ~80%, gap ~79
+pontos, o maior do gráfico inteiro; quase um indicador binário de
+legitimidade). `HasTitle` inclusive tem gap menor que outros atributos nem
+citados no slide, como `HasCopyrightInfo` (~75) e `HasDescription` (~70).
+A pegadinha é visual: `IsHTTPS`/`HasTitle` têm as duas barras grandes
+(ambas perto de 100%), o que parece "robusto", enquanto `HasSocialNet` tem a
+barra de phishing quase invisível (~1%). Visualmente é discreta, mas é aí
+que mora o maior gap. Os três do slide são exemplos didáticos
+de atributos que discriminam bem, não uma alegação de que são os 3 com maior
+diferença.
+
 **Por que top-30 TLDs + "outros" (31 categorias)?**
 O TLD tem centenas de valores distintos; one-hot geraria centenas de
 colunas, a maioria com pouquíssimas amostras (nada para aprender, risco de
@@ -88,6 +160,21 @@ O desbalanceamento é leve (57,2% vs. 42,8%), longe do regime em que
 rebalancear ajuda. A estratificação nas divisões já preserva as proporções.
 Rebalancear introduziria amostras sintéticas sem necessidade.
 
+**Calculamos outliers (IQR×3): o que fizemos com eles?**
+Só diagnóstico; não removemos nada. O código conta e reporta
+quantidade/percentual de outliers por coluna (limites $Q1 - 3\cdot IQR$ e
+$Q3 + 3\cdot IQR$), mas nenhuma linha é descartada. Dois pontos: (1) usamos
+fator 3, não o 1,5 padrão; é mais permissivo, sinaliza só extremos
+reais, evitando marcar como "erro" uma variação legítima (atributos de
+conteúdo como `LineOfCode`/`NoOfJS` são naturalmente de cauda longa); (2) a
+justificativa é que árvores (Árvore, RF, XGBoost) são robustas a outliers
+por construção (particionam por limiar, não por distância/média).
+Ressalva, se questionarem: a normalização z-score não torna k-NN,
+MLP ou Regressão Logística imunes a outliers, só coloca os atributos em
+escala comparável; um valor extremo ainda desloca $\mu$/$\sigma$ do
+z-score e ainda pesa na distância (k-NN) ou no gradiente (MLP). É uma
+limitação reconhecida, não tratada explicitamente para esses três modelos.
+
 **Por que cortar os rankings no top-20 (26 atributos finais)?**
 Equilíbrio entre dois riscos: corte menor descartaria atributos
 complementares; usar os 48 manteria redundantes e pouco informativos. A união
@@ -98,6 +185,88 @@ colocados nos dois rankings entram uma vez só).
 São complementares: correlação de Pearson captura relação linear; ganho
 de informação (informação mútua) captura dependências não lineares que a
 correlação não vê.
+
+**Prova concreta da diferença: quais atributos aparecem só num ranking?**
+Comparando as duas top-20 reais (`correlacao-alvo.png` ×
+`ganho-informacao.png`): 14 atributos aparecem nos dois
+(`HasSocialNet`, `HasCopyrightInfo`, `HasDescription`, `IsHTTPS`,
+`DomainTitleMatchScore`, `HasSubmitButton`, `IsResponsive`,
+`URLTitleMatchScore`, `SpacialCharRatioInURL`, `DegitRatioInURL`,
+`LetterRatioInURL`, `NoOfOtherSpecialCharsInURL`, `NoOfSelfRef`, `NoOfJS`).
+Só na correlação (6): `HasHiddenFields`, `HasFavicon`,
+`CharContinuationRate`, `HasTitle`, `Robots`, `Pay`, atributos binários
+diretos, cuja relação linear já captura quase toda a informação. Só no
+ganho de informação (6): `LineOfCode`, `NoOfExternalRef`, `NoOfImage`,
+`LargestLineLength`, `NoOfCSS`, `NoOfDegitsInURL`, todos de conteúdo da
+página. O caso mais forte: `LineOfCode` é o #1 do ganho de informação
+(0,60) mas nem entra no top-20 de correlação. A relação dele com a classe
+provavelmente não é monotônica (ex.: phishing tende a páginas muito curtas
+OU muito infladas de código), o que cancela o $r$ de Pearson mas não afeta
+a informação mútua, que não assume nenhuma forma de relação. 14+6+6 = 26,
+batendo com o total de atributos selecionados.
+
+**Por que Pearson especificamente, e não Spearman/Kendall?**
+Pearson mede força e direção de uma relação linear
+($r = \frac{\sum(x-\bar x)(y-\bar y)}{\sqrt{\sum(x-\bar x)^2}\sqrt{\sum(y-\bar
+y)^2}} \in [-1,1]$). É o critério canônico ensinado na disciplina, rápido de
+calcular para todos os pares (`df.corr()`) e diretamente interpretável
+(sinal = direção, magnitude = força). Limitação conhecida: só enxerga
+relação linear, pode esconder dependências fortes mas não lineares (ex.: em
+U); por isso ela não é usada sozinha, e sim complementada pelo ganho de
+informação (§4.2), que captura qualquer dependência estatística, linear ou
+não. Spearman/Kendall (baseados em rank, capturam relação monotônica) ficam
+no meio do caminho entre os dois e não foram usados por não trazerem ganho
+claro: a informação mútua já é mais geral que eles (não se limita a
+relações monotônicas).
+
+**O que se tira da matriz de correlação (`correlacao.png`)?**
+Duas leituras diferentes na mesma figura:
+- Redundância entre atributos (o objetivo principal): pares com
+  $|r| > 0{,}9$ medem quase a mesma coisa e são candidatos a descartar um dos
+  dois. Exemplos reais na nossa matriz: `URLTitleMatchScore` vs.
+  `DomainTitleMatchScore` ($r=0{,}96$) e `NoOfLettersInURL` vs. `URLLength`
+  ($r=0{,}96$). Isso importa principalmente para modelos sensíveis a
+  colinearidade (Regressão Logística, k-NN).
+- Correlação com o alvo (linha/coluna `label`, incluída no mesmo cálculo):
+  aqui é onde aparece o vazamento; `URLSimilarityIndex` tem $r=0{,}86$ com
+  o rótulo, muito acima do resto, reforçando por que ele foi excluído. Essa
+  leitura é a mesma ideia do gráfico `correlacao-alvo.png` da seção de
+  seleção de atributos, só que calculada sobre os candidatos numéricos e sem
+  o corte do top-20.
+- A máscara triangular só evita repetir cada par duas vezes (a matriz é
+  simétrica); não muda a interpretação.
+
+**Só o `URLSimilarityIndex` é removido, ou os outros pares com `|r|>0,9` também?**
+Só os 3 de vazamento (`URLSimilarityIndex`, `TLDLegitimateProb`,
+`URLCharProb`) são removidos, e por regra explícita no código
+(`CORPUS_DERIVED_COLS`), não por correlação alta. Prova disso é que
+`TLDLegitimateProb` tem só $r=0{,}10$ com o alvo e ainda assim é excluído,
+porque é derivado dos próprios rótulos, não porque "prevê demais". Os
+outros pares redundantes entre si ($|r|>0{,}9$, ex.: `URLTitleMatchScore` ×
+`DomainTitleMatchScore` = 0,96; `NoOfLettersInURL` × `URLLength` = 0,96)
+não passam por uma etapa explícita de remoção; a matriz de correlação
+os aponta só como diagnóstico. Na prática a redundância às vezes se resolve
+sozinha (checando as 26 features finais: `URLTitleMatchScore` entrou,
+`DomainTitleMatchScore` não; já `NoOfLettersInURL` e `URLLength` ficaram
+os dois de fora), como efeito colateral do corte top-20, não como
+critério ativo. Se perguntarem: é uma limitação a admitir,
+não um passo que fizemos e esquecemos de citar.
+
+**O que são os eixos do grid `dist-numericos.png` (distribuição por classe)?**
+Não é uma matriz, é um grid de 16 histogramas (4×4), um por atributo; a
+posição na grade não tem significado, é só paginação (preenche esquerda→
+direita, cima→baixo). Dentro de cada painel:
+- Eixo X: o valor do próprio atributo, em escala própria dele (cada
+  painel tem sua faixa, ex.: `LetterRatioInURL` vai de 0 a ~0,8,
+  `DomainLength` vai de 0 a ~100).
+- Eixo Y: densidade normalizada (`density=True`), não contagem bruta;
+  a área sob a curva de cada classe soma 1. Por isso a altura pode passar de
+  1 ou até 30 quando a distribuição é bem concentrada (ex.:
+  `CharContinuationRate` quase toda em 1,0 para legítimas), e não dá para
+  comparar alturas entre painéis diferentes, só a forma dentro do mesmo
+  painel.
+- Cor: laranja = Phishing, azul = Legítima. O que importa é o quanto as
+  duas curvas se separam (mais separação = atributo mais discriminativo).
 
 ---
 
@@ -164,6 +333,33 @@ com Manhattan ($d(x,y) = \sum_i |x_i - y_i|$). Como a predição do k-NN
 custa $O(n \times d)$, a busca foi feita numa subamostra
 estratificada de 30 mil amostras, mas a avaliação final usou o treino
 completo com os melhores hiperparâmetros.
+
+**Resumo do fluxo completo do k-NN, do início ao fim:**
+(1) Busca (30k): subamostra estratificada de 30 mil do treino, testa 8
+combinações (`k ∈ {3,5,11,21}` × métrica) via `GridSearchCV` com CV de 5
+folds nessa subamostra; vence k=3 + Manhattan. Motivo da subamostra:
+k-NN não treina de fato, mas cada predição custa $O(n \times d)$; testar 8
+combinações × 5 folds nas 188 mil linhas inteiras só pra achar o
+hiperparâmetro seria caro demais. (2) Com k=3 fixo, o modelo é ajustado e
+avaliado sobre o treino completo (188.636 amostras) em 3 momentos: 1×
+no Holdout, 5× no K-Fold (um por fold, protocolo 2), e volta a usar uma
+subamostra (20k, não as 188k) 30× no Bootstrap .632, único protocolo em
+que o custo de recomeçar do zero a cada repetição justifica reduzir os
+dados de novo. "Treino completo" vale, portanto, para holdout e k-fold; só o
+bootstrap usa amostra reduzida, e por um motivo diferente do da busca de
+hiperparâmetro (lá é custo de predição/tuning, aqui é custo de re-treinar
+$n$ vezes).
+
+**k=3 do k-NN e k=5 do k-fold são o mesmo k? Por que a confusão?**
+Não têm relação; é só coincidência de letra. `k` do k-NN é hiperparâmetro do
+modelo: quantos vizinhos ele consulta para votar a classe (candidatos
+testados: `{3, 5, 11, 21}`, venceu 3). `k` do k-fold é o protocolo de
+validação usado para avaliar os 10 modelos (5 partições dos dados). A
+ligação entre os dois: a busca em grade do k-NN usou CV de 5 folds
+internamente para pontuar cada candidato de vizinhos; foi dentro desse
+esquema de 5 partes que "3 vizinhos" venceu por ter a melhor média de
+F1-macro. Depois do ajuste, k=3 fica fixo no modelo final, que por sua vez é
+avaliado nos protocolos (holdout, k-fold k=5, bootstrap) como qualquer outro.
 
 **Por que 200 estimadores e learning rate 1,0 no AdaBoost?**
 Grade: `n_estimators ∈ {50, 100, 200}` × `learning_rate ∈ {0,5; 1,0}`;
@@ -350,6 +546,43 @@ próprio treino, ou deixar o teste guiar o ajuste). Ponderada: combina as
 duas; o bootstrap 0,632 pondera
 $0{,}632 \cdot Acc_{oob} + 0{,}368 \cdot Acc_{treino}$ para
 compensar um viés com o outro.
+
+**Como funciona o k-fold com k=5, passo a passo?**
+Parte-se só do treino (188.636 amostras, o teste de 47.159 fica
+intocado). (1) Embaralha e divide o treino em 5 partes estratificadas
+(~37.727 amostras cada, mesma proporção de classes). (2) Roda 5 rodadas:
+na rodada $i$, o fold $i$ vira validação e os outros 4 juntos (~150.909
+amostras) viram treino daquela rodada; treina e mede a métrica (F1-macro) no
+fold de validação. (3) A estimativa final é a média dos 5 scores. Cada
+amostra do treino passa por validação exatamente uma vez ao longo das 5
+rodadas.
+
+**O que é a CV usada na busca de hiperparâmetros (ex.: do k-NN)?**
+É o mesmo procedimento de k-fold acima, usado dentro do
+`GridSearchCV` para comparar candidatos de hiperparâmetro; não é uma coisa
+separada. Ex. do k-NN: para cada uma das 8 combinações (`k ∈ {3,5,11,21}` ×
+métrica `{Euclidiana, Manhattan}`), roda-se o k-fold inteiro (5 rodadas) e
+tira-se a média dos 5 scores; a combinação com a melhor média vence
+(`k=3` + Manhattan). Só depois desse ajuste o modelo final (fixado nesse
+hiperparâmetro) é avaliado no teste, que nunca participa da busca. Ver
+também, na seção 4, "k=3 do k-NN e k=5 do k-fold são o mesmo k?".
+
+**O k-NN com k=3 é treinado 5 vezes? E os outros modelos?**
+Sim, mas em dois momentos diferentes, e só um conta pro resultado final.
+(1) Na busca de hiperparâmetro: 8 combinações × 5 folds = 40 treinos numa
+subamostra de 30k, descartados depois de escolher o vencedor (k=3 +
+Manhattan). (2) No Protocolo 2 (K-Fold, o que aparece na tabela final): com
+k=3 já fixo, um k-NN novo é treinado 5 vezes (uma por fold) sobre o treino
+completo (188.636 amostras); é daqui que vem o F1-macro médio reportado.
+Além disso, o mesmo k=3 ainda treina mais 1 vez no Protocolo 1 (Holdout)
+e mais 30 vezes no Protocolo 3 (Bootstrap .632, grupo "barato"). O mesmo
+mecanismo vale para todos os outros 9 modelos: `make_cv(RANDOM_STATE,
+n_splits=5)` cria um único `StratifiedKFold` reusado em todos os
+notebooks, então os mesmos 5 folds avaliam todo mundo (o que garante a
+comparação pareada do teste de Friedman). Só o número de repetições do
+Bootstrap muda por modelo: 30× para os "baratos" (LogReg, NB, Árvore,
+k-NN), 10× para os "pesados" (RF, AdaBoost, XGBoost, Votação, Stacking) e a
+MLP.
 
 **Quais as vantagens do k-fold sobre o holdout simples?**
 (1) o treino usa fração $(k-1)/k$ dos dados; (2) todas as amostras
