@@ -1,0 +1,5 @@
+/*
+!/.gitignore
+!/fichamentos/
+/fichamentos/*
+!/fichamentos/*.md
