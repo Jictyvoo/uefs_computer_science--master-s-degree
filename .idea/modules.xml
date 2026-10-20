@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Mestrado.iml" filepath="$PROJECT_DIR$/.idea/Mestrado.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/mestrado-algoritmos.iml" filepath="$PROJECT_DIR$/.idea/mestrado-algoritmos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/mestrado-ciencia-dados.iml" filepath="$PROJECT_DIR$/.idea/mestrado-ciencia-dados.iml" />
     </modules>
   </component>
 </project>
