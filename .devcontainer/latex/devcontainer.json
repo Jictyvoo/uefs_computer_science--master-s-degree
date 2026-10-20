@@ -1,0 +1,62 @@
+{
+  "name": "latex-env",
+  "build": {
+    "dockerfile": "../../containers/latex/Containerfile",
+    "context": "../../containers/latex"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "james-yu.latex-workshop"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.wordWrap": "on",
+        "files.associations": {
+          "*.tex": "latex"
+        },
+        "files.eol": "\n",
+        "latex-workshop.latex.outDir": "%DIR%/out",
+        "latex-workshop.formatting.latex": "latexindent",
+        "latex-workshop.synctex.afterBuild.enabled": true,
+        "latex-workshop.view.pdf.viewer": "tab",
+        "latex-workshop.latex.recipes": [
+          {
+            "name": "latexmk",
+            "tools": ["latexmk"]
+          }
+        ],
+        "latex-workshop.latex.tools": [
+          {
+            "name": "latexmk",
+            "command": "latexmk",
+            "args": [
+              "-synctex=1",
+              "-shell-escape",
+              "-interaction=nonstopmode",
+              "-file-line-error",
+              "-pdf",
+              "-outdir=%OUTDIR%",
+              "%DOC%"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "mounts": [
+    {
+      "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.gitconfig",
+      "target": "/home/latex_devcon/.gitconfig",
+      "type": "bind"
+    }
+  ],
+  "remoteUser": "latex_devcon",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils": {
+      "installZsh": true,
+      "username": "latex_devcon",
+      "upgradePackages": true
+    }
+  }
+}

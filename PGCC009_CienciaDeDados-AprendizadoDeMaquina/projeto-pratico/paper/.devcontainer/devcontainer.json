@@ -14,7 +14,10 @@
       }
     }
   },
-  "dockerFile": "Dockerfile",
+  "build": {
+    "dockerfile": "../../../../containers/latex/Containerfile",
+    "context": "../../../../containers/latex"
+  },
   "mounts": [
     {
       "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.gitconfig",

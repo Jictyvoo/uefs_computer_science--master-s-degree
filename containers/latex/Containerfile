@@ -1,0 +1,20 @@
+FROM docker.io/texlive/texlive:latest
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      inkscape locales git procps \
+      libyaml-tiny-perl libfile-homedir-perl \
+ && rm -rf /var/lib/apt/lists/*
+
+RUN sed -i -e 's/# pt_BR.UTF-8 UTF-8/pt_BR.UTF-8 UTF-8/' /etc/locale.gen \
+ && locale-gen
+ENV LANG=pt_BR.UTF-8 LC_ALL=pt_BR.UTF-8
+
+# Expose TeX Live OTF fonts to fontconfig so Inkscape renders SVG text with them.
+RUN printf '<?xml version="1.0"?>\n<!DOCTYPE fontconfig SYSTEM "fonts.dtd">\n<fontconfig><dir>%s/fonts/opentype</dir></fontconfig>\n' \
+      "$(kpsewhich -var-value TEXMFDIST)" > /etc/fonts/conf.d/09-texlive-otf.conf \
+ && fc-cache -f
+
+WORKDIR /work
