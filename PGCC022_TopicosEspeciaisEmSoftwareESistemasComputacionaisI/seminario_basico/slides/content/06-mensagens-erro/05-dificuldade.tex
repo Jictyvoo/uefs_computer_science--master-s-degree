@@ -1,0 +1,23 @@
+\begin{frame}{Por que é tão difícil gerar boas mensagens?}
+  \small
+  \begin{tabular}{@{}p{0.20\textwidth}p{0.74\textwidth}@{}}
+    \toprule
+    \textbf{Problema} & \textbf{O que acontece} \\
+    \midrule
+    Completude & detectar todo comportamento errado de uma linguagem
+      suficientemente poderosa é indecidível \\
+    Localidade & o erro costuma ser detectado longe de onde foi
+      cometido \\
+    Mapeamento & a detecção ocorre numa representação interna que não
+      volta de forma limpa ao código do aluno (macros, DSLs) \\
+    Engenharia & diagnósticos ricos podem aumentar o custo de execução
+      e de manutenção \\
+    Edição ao vivo & editores entregam ao compilador programas pela metade,
+      para os quais ele não foi feito \\
+    \bottomrule
+  \end{tabular}\\[3mm]
+  \begin{blocoazul}
+    Uma análise estática conservadora pode rejeitar programas que
+    executariam sem a falha que ela busca prevenir (Becker et al., 2019).
+  \end{blocoazul}
+\end{frame}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="70pt" viewBox="0 0 370 70"
+     font-family="'Source Sans 3'" font-size="8.5" fill="#2B2433">
+  <line x1="10" y1="22" x2="360" y2="22" stroke="#DDD6E2" stroke-width="2"/>
+  <g font-family="'Source Code Pro'" font-weight="700" text-anchor="middle">
+    <text x="46" y="11" fill="#2C6FA6">até os anos 90</text>
+    <text x="139" y="11" fill="#2C6FA6">fim dos anos 90</text>
+    <text x="232" y="11" fill="#A3267F">2004</text>
+    <text x="322" y="11" fill="#A3267F">2019</text>
+  </g>
+  <circle cx="46" cy="22" r="4" fill="#2C6FA6"/>
+  <circle cx="139" cy="22" r="4" fill="#2C6FA6"/>
+  <circle cx="232" cy="22" r="4" fill="#A3267F"/>
+  <circle cx="322" cy="22" r="3.4" fill="#FFFFFF" stroke="#A3267F" stroke-width="1.4"/>
+  <g text-anchor="middle">
+    <text x="46" y="40">CS1 procedural:</text>
+    <text x="46" y="50">COBOL, Basic, Pascal, C</text>
+    <text x="139" y="40">C++ e Java na indústria;</text>
+    <text x="139" y="50">pressão de empresas</text>
+    <text x="139" y="62" font-size="8" fill="#6E6677">(de Raadt et al., 2002)</text>
+    <text x="232" y="40">debate acalorado</text>
+    <text x="232" y="50">na lista do SIGCSE</text>
+    <text x="232" y="62" font-size="8" fill="#6E6677">(Bruce, 2005)</text>
+    <text x="322" y="40">sem evidência definitiva;</text>
+    <text x="322" y="50">quase nenhum estudo</text>
+    <text x="322" y="62">compara com FP</text>
+  </g>
+</svg>

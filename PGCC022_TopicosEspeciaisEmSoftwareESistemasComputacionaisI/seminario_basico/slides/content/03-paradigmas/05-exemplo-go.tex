@@ -1,0 +1,40 @@
+\begin{frame}[fragile]{Uma linguagem, vários ``paradigmas'': Go}
+  \begin{columns}[c]
+    \begin{column}{0.60\textwidth}
+\begin{codigo}[listing options={style=nebula,
+    basicstyle=\ttfamily\scriptsize\color{nebMist},
+    morekeywords={func,type,struct,interface,range,any,var,append}}]{formas.go (exemplo nosso)}
+type Forma interface{ Area() float64 }
+type Ret struct{ L, A float64 }
+func (r Ret) Area() float64 { return r.L * r.A }
+type Rotulado struct{ Ret; Nome string }
+
+func Map[T, U any](xs []T, f func(T) U) []U {
+  var ys []U
+  for _, x := range xs { ys = append(ys, f(x)) }
+  return ys
+}
+
+func contador() func() int {
+  n := 0
+  return func() int { n++; return n }
+}
+\end{codigo}
+    \end{column}
+    \begin{column}{0.36\textwidth}
+      \small
+      \begin{itemize}
+        \item \textbf{Recursos OO sem classes}: métodos em \textit{structs};
+          interfaces satisfeitas implicitamente
+        \item \textbf{Composição no lugar de herança}: \texttt{Rotulado}
+          embute \texttt{Ret}, ganha \texttt{Area} e já é uma
+          \texttt{Forma}
+        \item \textbf{Genéricos} e \textbf{funções de primeira classe}
+          em \texttt{Map}
+        \item \textbf{Imperativo}: o laço \texttt{for} que preenche \texttt{ys}
+        \item \textbf{Closure com estado}: cada \texttt{contador()}
+          guarda o seu \texttt{n}
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}

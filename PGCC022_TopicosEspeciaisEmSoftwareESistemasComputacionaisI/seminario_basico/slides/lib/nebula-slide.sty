@@ -1,0 +1,58 @@
+\ProvidesPackage{nebula-slide}
+
+\RequirePackage{tikz}
+
+\newlength{\nebCardX}\setlength{\nebCardX}{0.9cm}
+\newlength{\nebCardTop}\setlength{\nebCardTop}{1.85cm}
+\newlength{\nebCardBottom}\setlength{\nebCardBottom}{0.30cm}
+\newlength{\nebStrip}\setlength{\nebStrip}{0.46cm}
+
+\setbeamersize{text margin left=1.45cm,text margin right=1.45cm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+
+\setbeamertemplate{background canvas}{%
+  \begin{tikzpicture}[x=1pt,y=1pt]
+    \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+    \node[anchor=south west,inner sep=0] at (0,0) {\nebFundo{fundo-slide}};
+    \fill[black] (\nebCardX-0.6mm,\nebCardBottom)
+      rectangle (\paperwidth-\nebCardX+0.6mm,\paperheight-\nebCardTop+0.9mm);
+    \fill[white] (\nebCardX,\nebCardBottom)
+      rectangle (\paperwidth-\nebCardX,\paperheight-\nebCardTop);
+    \fill[nebSky] (\nebCardX,\nebCardBottom)
+      rectangle (\paperwidth-\nebCardX,\nebCardBottom+\nebStrip);
+  \end{tikzpicture}%
+}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \vbox to \dimexpr\nebCardTop-0.30cm\relax{%
+    \vfill
+    \hbox{%
+      \hspace*{\dimexpr\nebCardX-1.45cm+0.5mm\relax}%
+      \parbox[b]{\dimexpr\paperwidth-2\nebCardX-2.4cm\relax}{%
+        \raggedright
+        \usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}%
+        \insertframetitle\par}%
+      \parbox[b]{2.4cm}{\raggedleft
+        \ttfamily\footnotesize\color{nebPinkLight}\insertframesubtitle\par}}%
+  }%
+  \vspace*{0.40cm}%
+}
+
+\newcommand{\nebLocal}{}
+\newcommand{\local}[1]{\renewcommand{\nebLocal}{#1}}
+\newcommand{\nebRodape}{\nebLocal\ \textperiodcentered\ \insertdate}
+
+\setbeamertemplate{footline}{%
+  \usebeamerfont{footline}\usebeamercolor[fg]{footline}%
+  \hbox to \paperwidth{%
+    \hspace*{\nebCardX}%
+    \hbox to \dimexpr\paperwidth-2\nebCardX\relax{%
+      \rule[-0.17cm]{0pt}{\nebStrip}%
+      \hspace*{3mm}\ttfamily\insertshorttitle\hfill
+      \sffamily\nebRodape\hfill
+      \ttfamily\insertframenumber/\inserttotalframenumber\hspace*{3mm}}%
+    \hspace*{\nebCardX}}%
+  \vspace*{\dimexpr\nebCardBottom+0.03cm\relax}%
+}

@@ -1,0 +1,31 @@
+\begin{frame}[fragile]{Diagnosticar: o teste da planilha}
+  \begin{columns}[c]
+    \begin{column}{0.27\textwidth}
+\begin{codigo}{G. Wilson}
+A = 100
+B = A
+A = 9
+B = ?
+\end{codigo}
+\begin{codigo}{programa 1}
+y = 0
+x = y + 5
+y := 7
+print(x)
+\end{codigo}
+    \end{column}
+    \begin{column}{0.67\textwidth}
+      \begin{itemize}
+        \item Quem responde \textbf{100} executa em sequência; quem
+          responde \textbf{9} avalia como uma planilha
+        \item É a mesma pergunta do primeiro exemplo da apresentação:
+          5 ou 12?
+        \item Aqui a máquina nocional não ensina: ela \destaque{expõe} o
+          modelo mental do aluno para que o professor intervenha
+        \item \textit{Informa}: durante a aula, alunos completam
+          diagramas de pilha e heap ou árvores de expressão
+      \end{itemize}
+      \small\cinza{Exemplos coletados por Fincher et al. (2020).}
+    \end{column}
+  \end{columns}
+\end{frame}

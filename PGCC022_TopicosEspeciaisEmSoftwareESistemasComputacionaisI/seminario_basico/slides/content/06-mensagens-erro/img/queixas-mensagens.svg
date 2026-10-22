@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="70pt" viewBox="0 0 370 70"
+     font-family="'Source Sans 3'" font-size="8.5" fill="#2B2433">
+  <line x1="6" y1="22" x2="364" y2="22" stroke="#DDD6E2" stroke-width="2"/>
+  <g font-family="'Source Code Pro'" font-weight="700" text-anchor="middle">
+    <text x="30" y="11" fill="#2C6FA6">1967</text>
+    <text x="82" y="11" fill="#2C6FA6">1976</text>
+    <text x="134" y="11" fill="#2C6FA6">1983</text>
+    <text x="186" y="11" fill="#A3267F">2006</text>
+    <text x="238" y="11" fill="#A3267F">2010</text>
+    <text x="290" y="11" fill="#A3267F">2012</text>
+    <text x="342" y="11" fill="#A3267F">2018</text>
+  </g>
+  <g fill="#2C6FA6">
+    <circle cx="30" cy="22" r="4"/>
+    <circle cx="82" cy="22" r="4"/>
+    <circle cx="134" cy="22" r="4"/>
+  </g>
+  <g fill="#A3267F">
+    <circle cx="186" cy="22" r="4"/>
+    <circle cx="238" cy="22" r="4"/>
+    <circle cx="290" cy="22" r="4"/>
+    <circle cx="342" cy="22" r="4"/>
+  </g>
+  <g text-anchor="middle" font-style="italic">
+    <text x="30" y="40">inadequadas e</text>
+    <text x="30" y="50">incompreensíveis</text>
+    <text x="82" y="40">inúteis</text>
+    <text x="134" y="40">inadequadas,</text>
+    <text x="134" y="50">de novo</text>
+    <text x="186" y="40">crípticas e</text>
+    <text x="186" y="50">confusas</text>
+    <text x="238" y="40">indecifráveis</text>
+    <text x="290" y="40">intimidadoras</text>
+    <text x="342" y="40">barreira ao</text>
+    <text x="342" y="50">progresso</text>
+  </g>
+  <g text-anchor="middle" font-size="7.5" fill="#6E6677">
+    <text x="30" y="62">Moulton &amp; Muller</text>
+    <text x="82" y="62">Wexelblat</text>
+    <text x="134" y="62">Brown</text>
+    <text x="186" y="62">Jadud</text>
+    <text x="238" y="62">Traver</text>
+    <text x="290" y="62">Hartz</text>
+    <text x="342" y="62">Becker et al.</text>
+  </g>
+</svg>

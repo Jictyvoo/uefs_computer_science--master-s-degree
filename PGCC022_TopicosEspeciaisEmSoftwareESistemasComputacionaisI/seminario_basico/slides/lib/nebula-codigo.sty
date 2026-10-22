@@ -1,0 +1,30 @@
+\ProvidesPackage{nebula-codigo}
+
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{listings}
+
+\lstdefinestyle{nebula}{
+  basicstyle=\ttfamily\footnotesize\color{nebMist},
+  keywordstyle=\color{nebPink}\bfseries,
+  commentstyle=\color{nebGray!70!white}\itshape,
+  stringstyle=\color{nebSky},
+  numbers=none,columns=fullflexible,keepspaces=true,
+  showstringspaces=false,upquote=true,
+  morekeywords={procedure,end,print,for,lambda,map,if,else,return,open,close,read},
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+           {ã}{{\~a}}1 {õ}{{\~o}}1 {â}{{\^a}}1 {ê}{{\^e}}1 {ô}{{\^o}}1
+           {ç}{{\c{c}}}1 {->}{{$\to$}}1,
+}
+\lstset{style=nebula}
+
+\newtcblisting{codigo}[2][]{enhanced,sharp corners,boxrule=0pt,frame hidden,
+  colback=nebCode,listing only,
+  listing options={style=nebula},
+  left=3mm,right=2mm,top=6.4mm,bottom=1.2mm,
+  before skip=1mm,after skip=1mm,
+  overlay={
+    \fill[nebPlum] (frame.north west) rectangle ([yshift=-4.8mm]frame.north east);
+    \foreach \c [count=\i] in {nebPink,nebSky,nebMist}
+      \fill[\c] ([xshift=\i*2.6mm,yshift=-2.4mm]frame.north west) circle (0.75mm);
+    \node[anchor=west,font=\ttfamily\scriptsize,text=nebMist]
+      at ([xshift=10.5mm,yshift=-2.4mm]frame.north west) {#2};},#1}

@@ -1,0 +1,75 @@
+\section{Questões em aberto}
+
+\begin{frame}{Modelos de custo}
+  \textbf{Quanto custa começar a executar}
+  \texttt{f(g(x), h(y))}\textbf{?} Depende da semântica:\\[2mm]
+  \centering
+  \includesvg{img/custo-avaliacao}\\[2mm]
+  \raggedright\small
+  Na preguiçosa, os argumentos viram promessas (\textit{closures}) de custo
+  quase constante; na reativa, o custo depende do que mudou. Alunos formam
+  opiniões sobre custo mesmo instruídos a ignorá-lo, e confundem ``uma
+  linha'' com custo constante.
+\end{frame}
+
+\begin{frame}[fragile]{Tipos estáticos}
+  \vspace{-0.5mm}
+  \begin{columns}[c]
+    \begin{column}{0.40\textwidth}
+\begin{codigo}{assinaturas}
+open  :: () -> InputPort
+close :: InputPort -> ()
+read  :: InputPort -> String
+\end{codigo}
+      \small Quais composições são válidas? Os tipos respondem sem olhar
+      as implementações.
+      \begin{citacao}{Brian Harvey (1993)}
+        \footnotesize Pascal faz parte da mesma maquinaria que passes de
+        corredor, códigos de vestimenta [...]
+      \end{citacao}
+    \end{column}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item[\color{nebBlue}+] Pegam erros cedo e resumem o comportamento
+          num nível mais alto
+        \item[\color{nebMagenta}--] São uma \textbf{segunda linguagem},
+          com gramática e máquina nocional próprias
+        \item[\color{nebMagenta}--] O verificador só aparece quando o
+          aluno erra
+        \item[$\sim$] Depende do sistema: polimorfismo e inferência (ML,
+          Haskell) ajudam, mas complicam os erros
+      \end{itemize}
+      \begin{aberto}
+        Os custos e benefícios dos tipos no ensino e o uso de inferência
+        de tipos.
+      \end{aberto}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Modelos de programação não convencionais}
+  \begin{columns}[c]
+    \begin{column}{0.53\textwidth}
+      \begin{itemize}
+        \item \textbf{Sistemas embarcados} (robótica, IoT): controle
+          invertido por eventos, sem início nem fim, depuração diferente
+        \item \textbf{Ciência de dados}: novas disciplinas e novos CS1
+        \item \textbf{Síntese de programas} a partir de especificações,
+          impulsionada por SAT e aprendizado de máquina, que
+          ``introduzem máquinas nocionais inteiramente novas''
+        \item Especificações são declarativas e exigem pensar em
+          \destaque{todos} os comportamentos possíveis
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.41\textwidth}
+      \begin{blocoazul}[Reflexão nossa, de 2026]
+        Assistentes de código baseados em LLMs tornam a questão ainda mais
+        urgente: o aluno descreve a intenção e precisa \textbf{avaliar}
+        código que não escreveu. Que máquina nocional sustenta essa
+        leitura?
+      \end{blocoazul}
+      \footnotesize\cinza{Extrapolação nossa, além da literatura discutida
+      (2019--2020).}
+    \end{column}
+  \end{columns}
+\end{frame}

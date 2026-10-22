@@ -1,0 +1,28 @@
+\begin{frame}[fragile]{Exemplo: a máquina de substituição}
+  \begin{columns}[c]
+    \begin{column}{0.40\textwidth}
+\begin{codigo}{substituição}
+dobro(x) = x * 2
+
+dobro(3 + 1)
+-> dobro(4)
+-> 4 * 2
+-> 8
+\end{codigo}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \begin{itemize}
+        \item Cada passo \textbf{reescreve} uma expressão, como na
+          álgebra da escola
+        \item Neste modelo, o estado da execução é a expressão atual;
+          não há armazenamento mutável separado
+        \item Ferramentas chamadas \textit{steppers} mostram essa
+          reescrita passo a passo
+      \end{itemize}
+      \begin{bloco}
+        Para explicar \texttt{x := x + 1}, precisamos ampliar o modelo
+        com \textbf{armazenamento mutável}.
+      \end{bloco}
+    \end{column}
+  \end{columns}
+\end{frame}

@@ -1,0 +1,28 @@
+\begin{frame}{Acessibilidade de linguagens e ambientes}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Notações pressupõem visão, coordenação motora, memória e
+          o idioma das palavras-chave
+        \item Leitor de tela token a token é informação demais: é preciso
+          transmitir a \textbf{estrutura} do código (AST)
+        \item Sintaxe \textbf{bicameral} (parênteses de Lisp; XML bem
+          formado $\times$ válido) permite navegar código que ainda não
+          compila
+        \item Mensagens de erro em inglês técnico: barreira a mais para
+          quem não domina o idioma (Becker et al., 2019)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \begin{bloco}[Design universal]
+        Acessibilidade não se acopla depois: o projeto da linguagem
+        define o que precisa ser comunicado.
+      \end{bloco}
+      \begin{aberto}
+        Como transmitir a execução e as máquinas nocionais a pessoas
+        com deficiência visual ou motora, ou que processam informação de
+        outro modo?
+      \end{aberto}
+    \end{column}
+  \end{columns}
+\end{frame}

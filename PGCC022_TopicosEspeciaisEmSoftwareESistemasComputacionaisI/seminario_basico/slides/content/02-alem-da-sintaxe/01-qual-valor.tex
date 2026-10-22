@@ -1,0 +1,23 @@
+\begin{frame}[fragile]{Antes de tudo: qual valor é impresso?}
+  \begin{columns}[t]
+    \begin{column}{0.40\textwidth}
+\begin{codigo}{programa 1}
+y = 0
+x = y + 5
+y := 7   // muda y
+print(x)
+\end{codigo}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+\begin{codigo}{programa 2}
+o = {x: 1, y: 12}  // objeto com x e y
+procedure p(v):
+  v.x := 5
+end
+
+p(o)
+print(o.x)
+\end{codigo}
+    \end{column}
+  \end{columns}
+\end{frame}

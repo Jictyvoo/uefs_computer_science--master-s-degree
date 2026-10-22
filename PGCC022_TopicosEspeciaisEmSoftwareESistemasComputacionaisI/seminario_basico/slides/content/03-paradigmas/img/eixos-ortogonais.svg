@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="102pt" viewBox="0 0 370 102"
+     font-family="'Source Sans 3'" font-size="8.5" fill="#2B2433">
+  <g font-family="'Source Code Pro'" font-size="9" font-weight="700" text-anchor="middle">
+    <text x="34" y="10">organização</text>
+    <text x="134" y="10">atualização</text>
+    <text x="234" y="10">ambiente</text>
+    <text x="334" y="10">notação</text>
+  </g>
+  <g fill="none" stroke-width="1.6">
+    <polyline points="34,27 134,35 234,35 334,35" stroke="#2C6FA6"/>
+    <polyline points="34,33 134,41 234,66 334,66" stroke="#D9822B" stroke-dasharray="5 3"/>
+    <polyline points="34,74 134,66 234,69 334,38" stroke="#A3267F"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#C9C1CF" stroke-width="1">
+    <rect x="2" y="22" width="64" height="15" rx="7.5"/>
+    <rect x="2" y="44" width="64" height="15" rx="7.5"/>
+    <rect x="2" y="66" width="64" height="15" rx="7.5"/>
+    <rect x="102" y="30" width="64" height="15" rx="7.5"/>
+    <rect x="102" y="59" width="64" height="15" rx="7.5"/>
+    <rect x="202" y="30" width="64" height="15" rx="7.5"/>
+    <rect x="202" y="59" width="64" height="15" rx="7.5"/>
+    <rect x="302" y="30" width="64" height="15" rx="7.5"/>
+    <rect x="302" y="59" width="64" height="15" rx="7.5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="34" y="32.5">imperativa</text>
+    <text x="34" y="54.5">objetos</text>
+    <text x="34" y="76.5">funções</text>
+    <text x="134" y="40.5">não reativa</text>
+    <text x="134" y="69.5">reativa</text>
+    <text x="234" y="40.5">batch</text>
+    <text x="234" y="69.5">eventos</text>
+    <text x="334" y="40.5">texto</text>
+    <text x="334" y="69.5">blocos</text>
+  </g>
+  <g stroke-width="1.6">
+    <line x1="2" y1="94" x2="20" y2="94" stroke="#2C6FA6"/>
+    <line x1="132" y1="94" x2="150" y2="94" stroke="#D9822B" stroke-dasharray="5 3"/>
+    <line x1="240" y1="94" x2="258" y2="94" stroke="#A3267F"/>
+  </g>
+  <text x="25" y="97">script Python de análise</text>
+  <text x="155" y="97">jogo em Scratch</text>
+  <text x="263" y="97">interface em React</text>
+</svg>

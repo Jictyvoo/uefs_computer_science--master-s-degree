@@ -1,0 +1,26 @@
+\begin{frame}[fragile]{Quando a repetição encontra a mutação}
+  \vspace{-1.2mm}
+  \begin{columns}[c]
+    \begin{column}{0.47\textwidth}
+\begin{codigo}{laço (pseudocódigo)}
+for (i = 0; i < 10; i++):
+  buttons[i].set-handler(
+    lambda(): print i)
+\end{codigo}
+\begin{codigo}{recursão (pseudocódigo)}
+procedure liga(i):
+  if i < 10:
+    buttons[i].set-handler(
+      lambda(): print i)
+    liga(i + 1)
+liga(0)
+\end{codigo}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \includesvg{content/07-debates/img/botoes-closure}\\
+      {\small No laço, as \textit{closures} compartilham um \texttt{i}
+      mutado: \destaque{aliasing}. Na recursão, cada chamada tem o seu.
+      Os botões são acionados depois de concluir a criação.\par}
+    \end{column}
+  \end{columns}
+\end{frame}

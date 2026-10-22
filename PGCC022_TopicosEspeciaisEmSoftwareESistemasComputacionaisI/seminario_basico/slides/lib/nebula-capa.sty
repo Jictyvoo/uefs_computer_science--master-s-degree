@@ -1,0 +1,36 @@
+\ProvidesPackage{nebula-capa}
+
+\RequirePackage[most]{tcolorbox}
+
+\newcommand{\nebPrograma}{}
+\newcommand{\programa}[1]{\renewcommand{\nebPrograma}{#1}}
+
+\defbeamertemplate*{title page}{nebula}{%
+  \vspace*{0.2cm}%
+  {\ttfamily\small\color{nebPinkLight}\nebPrograma\par}%
+  \vspace*{3mm}%
+  {\usebeamerfont{title}\usebeamercolor[fg]{title}\inserttitle\par}%
+  \vspace*{3mm}%
+  {\usebeamerfont{subtitle}\usebeamercolor[fg]{subtitle}\insertsubtitle\par}%
+  \vspace*{0.85cm}%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=white,
+      left=5mm,right=5mm,top=3.5mm,bottom=0mm,width=\linewidth,
+      borderline north={0.9mm}{-0.9mm}{black},
+      after upper={\par\vspace*{3mm}},
+      underlay={\fill[nebSky] (frame.south west) rectangle
+        ([yshift=\nebStrip]frame.south east);}]
+    {\usebeamerfont{author}\usebeamercolor[fg]{author}\insertauthor\par}%
+    \vspace*{1.5mm}%
+    {\usebeamerfont{institute}\usebeamercolor[fg]{institute}\insertinstitute\par}%
+    \vspace*{3.5mm}%
+    \rule{0pt}{\nebStrip}{\scriptsize\hfill\nebRodape\hfill}\vspace*{-1.6mm}%
+  \end{tcolorbox}%
+}
+
+\newenvironment{capa}{%
+  \setbeamertemplate{background canvas}{\nebFundo{fundo-capa}}%
+  \begin{frame}[plain]}{\end{frame}}
+
+\newenvironment{fechamento}{%
+  \setbeamertemplate{background canvas}{\nebFundo{fundo-secao}}%
+  \begin{frame}[plain]}{\end{frame}}

@@ -1,0 +1,28 @@
+\ProvidesPackage{nebula-texto}
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage[default]{sourcesans}
+\RequirePackage[scale=0.92]{sourcecodepro}
+
+\setbeamerfont{frametitle}{family=\ttfamily,series=\mdseries,size=\Large}
+\setbeamerfont{title}{family=\ttfamily,series=\mdseries,size={\fontsize{24}{28}}}
+\setbeamerfont{subtitle}{family=\sffamily,size=\normalsize}
+\setbeamerfont{author}{size=\normalsize}
+\setbeamerfont{institute}{size=\small}
+\setbeamerfont{footline}{size=\scriptsize}
+\setbeamerfont{caption}{size=\footnotesize}
+\setbeamerfont{itemize/enumerate subbody}{size=\normalsize}
+
+\AtBeginDocument{\frenchspacing}
+
+\setbeamertemplate{itemize item}{\raisebox{0.18ex}{\color{nebMagenta}\rule{0.62ex}{0.62ex}}}
+\setbeamertemplate{itemize subitem}{{\color{nebGray}\ttfamily-}}
+\setbeamertemplate{itemize subsubitem}{{\color{nebGray}\ttfamily\textperiodcentered}}
+\setbeamertemplate{enumerate item}{{\ttfamily\color{nebMagenta}\insertenumlabel.}}
+\setbeamertemplate{enumerate subitem}{{\ttfamily\color{nebGray}\insertsubenumlabel)}}
+\setlength{\leftmargini}{1.1em}
+
+\setbeamertemplate{caption}{{\usebeamerfont{caption}\color{nebGray}\insertcaption}}
+
+\newcommand{\destaque}[1]{{\color{nebMagenta}\bfseries #1}}
+\newcommand{\cinza}[1]{{\color{nebGray}#1}}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340pt" height="104pt" viewBox="0 0 340 104"
+     font-family="'Source Sans 3'" font-size="8.5" fill="#2B2433">
+  <path d="M170,20 L158,100 L182,100 Z" fill="#DDD6E2"/>
+  <line x1="40" y1="8" x2="300" y2="30" stroke="#6E6677" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="170" cy="19" r="3.5" fill="#FFFFFF" stroke="#6E6677" stroke-width="1.4"/>
+  <line x1="78" y1="11" x2="78" y2="20" stroke="#6E6677"/>
+  <line x1="262" y1="27" x2="262" y2="36" stroke="#6E6677"/>
+  <rect x="0.5" y="20.5" width="150" height="60" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+  <text x="7" y="32" font-size="9.5" font-weight="700" fill="#2C6FA6">benefícios aparentes</text>
+  <text x="7" y="44">· canal barato entre partes do código</text>
+  <text x="7" y="54">· eficiência</text>
+  <text x="7" y="64">· metáfora familiar das “caixas”</text>
+  <text x="7" y="74">· casa bem com laços</text>
+  <rect x="189.5" y="36.5" width="150" height="60" rx="2" fill="#F8EEF5" stroke="#A3267F"/>
+  <text x="196" y="48" font-size="9.5" font-weight="700" fill="#A3267F">custos ocultos</text>
+  <text x="196" y="60">· introduz tempo e ordem (prog. 1)</text>
+  <text x="196" y="70">· revela aliasing (prog. 2)</text>
+  <text x="196" y="80">· complica a concorrência</text>
+  <text x="196" y="90">· máquina nocional fiel é complexa</text>
+</svg>

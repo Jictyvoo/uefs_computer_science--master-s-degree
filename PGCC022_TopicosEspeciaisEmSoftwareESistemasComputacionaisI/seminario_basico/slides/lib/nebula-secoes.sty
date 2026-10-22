@@ -1,0 +1,28 @@
+\ProvidesPackage{nebula-secoes}
+
+\setbeamertemplate{section in toc}{%
+  {\ttfamily\inserttocsectionnumber\ \ }\inserttocsection\par}
+\setbeamertemplate{section in toc shaded}[default][100]
+
+\AtBeginSection[]{%
+  \begingroup
+  \setbeamertemplate{background canvas}{\nebFundo{fundo-secao}}%
+  \begin{frame}[plain]
+    \begin{columns}[c]
+      \begin{column}{0.54\paperwidth}
+        {\ttfamily\color{nebPinkLight}\small > seção \thesection\par}%
+        \vspace*{1mm}%
+        {\fontsize{64}{64}\selectfont\ttfamily\color{white}%
+          \ifnum\thesection<10 0\fi\thesection\par}%
+        \vspace*{3mm}%
+        {\usebeamerfont{frametitle}\color{white}\insertsectionhead
+          \,{\color{nebPink}\rule[-0.4ex]{0.55em}{1.05em}}\par}%
+      \end{column}
+      \begin{column}{0.34\paperwidth}
+        \footnotesize
+        \tableofcontents[currentsection,hideallsubsections]
+      \end{column}
+    \end{columns}
+  \end{frame}
+  \endgroup
+}

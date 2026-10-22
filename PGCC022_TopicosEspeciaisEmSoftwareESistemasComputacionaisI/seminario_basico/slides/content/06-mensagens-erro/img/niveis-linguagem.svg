@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="112pt" viewBox="0 0 370 112"
+     font-family="'Source Sans 3'" font-size="8.5" fill="#2B2433">
+  <defs>
+    <linearGradient id="avanco" x1="0" y1="0" x2="370" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C6FA6"/>
+      <stop offset="1" stop-color="#A3267F"/>
+    </linearGradient>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#A3267F"/>
+    </marker>
+  </defs>
+  <g stroke-width="1">
+    <rect x="0.5" y="18.5" width="88" height="66" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="94.5" y="12.5" width="88" height="72" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="188.5" y="6.5" width="88" height="78" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="282.5" y="0.5" width="87" height="84" rx="2" fill="#F8EEF5" stroke="#A3267F" stroke-width="1.4"/>
+  </g>
+  <g font-family="'Source Code Pro'" font-size="9" font-weight="700">
+    <text x="6" y="31" fill="#2C6FA6">iniciante</text>
+    <text x="100" y="25" fill="#2C6FA6">intermediário</text>
+    <text x="194" y="19" fill="#2C6FA6">interm. + λ</text>
+    <text x="288" y="13" fill="#A3267F">avançado</text>
+  </g>
+  <text x="6" y="44">funções,</text>
+  <text x="6" y="54">condicionais, dados</text>
+  <text x="100" y="38">+ definições locais</text>
+  <text x="100" y="48">+ funções-valor</text>
+  <text x="194" y="32">+ funções anônimas</text>
+  <text x="100" y="58">+ ordem superior</text>
+  <text x="288" y="26">+ mutação (set!)</text>
+  <text x="288" y="36">+ aliasing, laços</text>
+  <g font-size="8" font-style="italic" fill="#6E6677">
+    <text x="6" y="78">modelo: substituição</text>
+    <text x="100" y="78">modelo: substituição</text>
+    <text x="194" y="78">modelo: substituição</text>
+    <text x="288" y="78" fill="#A3267F">modelo: memória</text>
+  </g>
+  <line x1="2" y1="94" x2="368" y2="94" stroke="url(#avanco)" stroke-width="1.6" marker-end="url(#seta)"/>
+  <text x="0" y="108" font-size="8" fill="#6E6677">a linguagem e as mensagens de erro acompanham o que já foi ensinado</text>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="78pt" viewBox="0 0 370 78"
+     font-family="'Source Sans 3'" font-size="9" fill="#2B2433">
+  <g stroke-width="1">
+    <rect x="0.5" y="0.5" width="88" height="76" rx="3" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="94.5" y="0.5" width="88" height="76" rx="3" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="188.5" y="0.5" width="88" height="76" rx="3" fill="#F8EEF5" stroke="#A3267F"/>
+    <rect x="282.5" y="0.5" width="87" height="76" rx="3" fill="#F8EEF5" stroke="#A3267F"/>
+  </g>
+  <g font-family="'Source Code Pro'" font-size="10" font-weight="700">
+    <text x="7" y="17" fill="#2C6FA6">imperativo</text>
+    <text x="101" y="17" fill="#2C6FA6">objetos</text>
+    <text x="195" y="17" fill="#A3267F">funcional</text>
+    <text x="289" y="17" fill="#A3267F">lógico</text>
+  </g>
+  <text x="7" y="34">comandos que</text>
+  <text x="7" y="45">alteram o estado</text>
+  <text x="101" y="34">dados + métodos,</text>
+  <text x="101" y="45">despacho dinâmico</text>
+  <text x="195" y="34">funções e valores,</text>
+  <text x="195" y="45">quase sem mutação</text>
+  <text x="289" y="34">relações; a busca</text>
+  <text x="289" y="45">é da linguagem</text>
+  <g font-family="'Source Code Pro'" font-size="8" fill="#6E6677">
+    <text x="7" y="68">C, Pascal</text>
+    <text x="101" y="68">Java, Lua, Go</text>
+    <text x="195" y="68">Clojure, Elixir</text>
+    <text x="289" y="68">Prolog, Datalog</text>
+  </g>
+</svg>

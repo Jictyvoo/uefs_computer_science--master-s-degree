@@ -1,0 +1,19 @@
+\begin{frame}[fragile]{Exemplo: caixa ou seta?}
+  \begin{columns}[c]
+    \begin{column}{0.21\textwidth}
+\begin{codigo}{listas.py}
+a = [1, 2]
+b = a
+b.append(3)
+print(a)
+\end{codigo}
+    \end{column}
+    \begin{column}{0.75\textwidth}
+      \includesvg{content/04-maquinas-nocionais/img/caixa-ou-seta}
+    \end{column}
+  \end{columns}
+  \vspace{2mm}
+  {\small A caixa explica bem \texttt{x = 5}, mas falha com listas e
+  objetos; a seta é a máquina do \textit{Python Tutor}, e é o programa 2
+  de novo. Toda máquina nocional tem um \destaque{alcance}.\par}
+\end{frame}

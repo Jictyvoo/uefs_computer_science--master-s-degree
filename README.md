@@ -47,3 +47,7 @@ containers/latex/latexmk.sh <projeto> -C
 LATEX_IMAGE_REBUILD=1 containers/latex/latexmk.sh <projeto>
 CONTAINER_ENGINE=podman containers/latex/latexmk.sh <projeto>
 ```
+
+Figuras SVG entram com `\includesvg`, que chama o Inkscape durante a
+compilação. Por isso os projetos compilam com `-shell-escape` e só o `.svg` é
+versionado.

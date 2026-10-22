@@ -1,0 +1,32 @@
+\begin{frame}[fragile]{Um ``Olá, mundo'' com dois erros}
+  \vspace{-1.2mm}
+  \begin{columns}[c]
+    \begin{column}{0.57\textwidth}
+\begin{codigo}{hello.java}
+public class hello {
+  public static void main(string[] args) {
+    system.out.println("Hello World!");
+  }
+}
+\end{codigo}
+\begin{codigo}{javac (trechos do diagnóstico)}
+hello.java:2: error: cannot find symbol
+  symbol:   class string
+hello.java:3: error: package system
+  does not exist
+\end{codigo}
+    \end{column}
+    \begin{column}{0.39\textwidth}
+      \small
+      O que o aluno precisaria ouvir:
+      \begin{itemize}
+        \item o ``s'' de \texttt{string} (linha 2) deve ser maiúsculo
+        \item o ``s'' de \texttt{system} (linha 3) também
+      \end{itemize}
+      \begin{bloco}[Mas]
+        O compilador descreve o que \textbf{ele} vê; adivinhar a intenção
+        arrisca sugerir a correção errada.
+      \end{bloco}
+    \end{column}
+  \end{columns}
+\end{frame}

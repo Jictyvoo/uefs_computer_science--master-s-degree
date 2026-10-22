@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="roxo"><stop offset="0" stop-color="#5E2A84" stop-opacity="0.85"/><stop offset="1" stop-color="#5E2A84" stop-opacity="0"/></radialGradient>
+    <radialGradient id="magenta"><stop offset="0" stop-color="#B23F8F" stop-opacity="0.7"/><stop offset="1" stop-color="#B23F8F" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rosa"><stop offset="0" stop-color="#F4C2E3" stop-opacity="0.4"/><stop offset="1" stop-color="#F4C2E3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="azul"><stop offset="0" stop-color="#2C6FA6" stop-opacity="0.35"/><stop offset="1" stop-color="#2C6FA6" stop-opacity="0"/></radialGradient>
+    <pattern id="estrelasA" width="410" height="290" patternUnits="userSpaceOnUse" fill="#FFFFFF">
+      <circle cx="255" cy="215" r="1.7" opacity="0.35"/>
+      <circle cx="345" cy="225" r="1" opacity="0.35"/>
+      <circle cx="369" cy="33" r="1.3" opacity="0.5"/>
+      <circle cx="156" cy="30" r="1" opacity="0.35"/>
+      <circle cx="300" cy="118" r="1" opacity="0.9"/>
+      <circle cx="65" cy="231" r="1" opacity="0.9"/>
+      <circle cx="52" cy="12" r="0.8" opacity="0.5"/>
+      <circle cx="317" cy="270" r="1" opacity="0.5"/>
+      <circle cx="119" cy="262" r="1.7" opacity="0.5"/>
+    </pattern>
+    <pattern id="estrelasB" width="530" height="370" patternUnits="userSpaceOnUse" fill="#FFFFFF">
+      <circle cx="96" cy="350" r="1" opacity="0.9"/>
+      <circle cx="158" cy="134" r="1" opacity="0.5"/>
+      <circle cx="440" cy="83" r="1.7" opacity="0.35"/>
+      <circle cx="316" cy="262" r="0.8" opacity="0.7"/>
+      <circle cx="188" cy="43" r="1" opacity="0.5"/>
+      <circle cx="255" cy="181" r="0.8" opacity="0.7"/>
+      <circle cx="500" cy="300" r="1" opacity="0.9"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#08060B"/>
+  <g transform="rotate(-14 1250 300)">
+    <ellipse cx="1150" cy="290" rx="1050" ry="330" fill="url(#roxo)"/>
+    <ellipse cx="1430" cy="330" rx="420" ry="150" fill="url(#magenta)"/>
+    <ellipse cx="1490" cy="335" rx="150" ry="50" fill="url(#rosa)"/>
+  </g>
+  <ellipse cx="1450" cy="820" rx="520" ry="200" fill="url(#azul)"/>
+  <rect width="1600" height="900" fill="url(#estrelasA)"/>
+  <rect width="1600" height="900" fill="url(#estrelasB)"/>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="149pt" viewBox="0 0 370 149"
+     font-family="'Source Sans 3'" font-size="9" fill="#2B2433">
+  <g font-size="8" fill="#6E6677" text-anchor="middle">
+    <text x="111.75" y="9">mutação</text><text x="111.75" y="19">de estado</text>
+    <text x="151.25" y="14">objetos</text>
+    <text x="190.75" y="9">funções</text><text x="190.75" y="19">1ª classe</text>
+    <text x="230.25" y="9">chamadas</text><text x="230.25" y="19">de cauda</text>
+    <text x="269.75" y="9">avaliação</text><text x="269.75" y="19">preguiçosa</text>
+    <text x="309.25" y="9">tipos</text><text x="309.25" y="19">estáticos</text>
+    <text x="348.75" y="9">reatividade</text><text x="348.75" y="19">nativa</text>
+  </g>
+  <rect x="0" y="27" width="370" height="13" fill="#F7F3F8"/>
+  <text x="4" y="36.5" font-family="'Source Code Pro'" font-weight="700">C</text><text x="88" y="36.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">imperativa</text>
+  <circle cx="111.75" cy="33.5" r="4.2" fill="#A3267F"/><circle cx="151.25" cy="33.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="190.75" cy="33.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M190.75,29.7 A3.8,3.8 0 0 0 190.75,37.3 Z" fill="#A3267F"/><circle cx="230.25" cy="33.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="269.75" cy="33.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="309.25" cy="33.5" r="4.2" fill="#A3267F"/><circle cx="348.75" cy="33.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <text x="4" y="49.5" font-family="'Source Code Pro'" font-weight="700">Go</text><text x="88" y="49.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">imperativa</text>
+  <circle cx="111.75" cy="46.5" r="4.2" fill="#A3267F"/><circle cx="151.25" cy="46.5" r="4.2" fill="#A3267F"/><circle cx="190.75" cy="46.5" r="4.2" fill="#A3267F"/><circle cx="230.25" cy="46.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="269.75" cy="46.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="309.25" cy="46.5" r="4.2" fill="#A3267F"/><circle cx="348.75" cy="46.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <rect x="0" y="53" width="370" height="13" fill="#F7F3F8"/>
+  <text x="4" y="62.5" font-family="'Source Code Pro'" font-weight="700">Java</text><text x="88" y="62.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">OO</text>
+  <circle cx="111.75" cy="59.5" r="4.2" fill="#A3267F"/><circle cx="151.25" cy="59.5" r="4.2" fill="#A3267F"/><circle cx="190.75" cy="59.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M190.75,55.7 A3.8,3.8 0 0 0 190.75,63.3 Z" fill="#A3267F"/><circle cx="230.25" cy="59.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="269.75" cy="59.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M269.75,55.7 A3.8,3.8 0 0 0 269.75,63.3 Z" fill="#A3267F"/><circle cx="309.25" cy="59.5" r="4.2" fill="#A3267F"/><circle cx="348.75" cy="59.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <text x="4" y="75.5" font-family="'Source Code Pro'" font-weight="700">Python</text><text x="88" y="75.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">scripting</text>
+  <circle cx="111.75" cy="72.5" r="4.2" fill="#A3267F"/><circle cx="151.25" cy="72.5" r="4.2" fill="#A3267F"/><circle cx="190.75" cy="72.5" r="4.2" fill="#A3267F"/><circle cx="230.25" cy="72.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="269.75" cy="72.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M269.75,68.7 A3.8,3.8 0 0 0 269.75,76.3 Z" fill="#A3267F"/><circle cx="309.25" cy="72.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M309.25,68.7 A3.8,3.8 0 0 0 309.25,76.3 Z" fill="#A3267F"/><circle cx="348.75" cy="72.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <rect x="0" y="79" width="370" height="13" fill="#F7F3F8"/>
+  <text x="4" y="88.5" font-family="'Source Code Pro'" font-weight="700">JavaScript</text><text x="88" y="88.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">web</text>
+  <circle cx="111.75" cy="85.5" r="4.2" fill="#A3267F"/><circle cx="151.25" cy="85.5" r="4.2" fill="#A3267F"/><circle cx="190.75" cy="85.5" r="4.2" fill="#A3267F"/><circle cx="230.25" cy="85.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M230.25,81.7 A3.8,3.8 0 0 0 230.25,89.3 Z" fill="#A3267F"/><circle cx="269.75" cy="85.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M269.75,81.7 A3.8,3.8 0 0 0 269.75,89.3 Z" fill="#A3267F"/><circle cx="309.25" cy="85.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="348.75" cy="85.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <text x="4" y="101.5" font-family="'Source Code Pro'" font-weight="700">Elixir</text><text x="88" y="101.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">funcional</text>
+  <circle cx="111.75" cy="98.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M111.75,94.7 A3.8,3.8 0 0 0 111.75,102.3 Z" fill="#A3267F"/><circle cx="151.25" cy="98.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="190.75" cy="98.5" r="4.2" fill="#A3267F"/><circle cx="230.25" cy="98.5" r="4.2" fill="#A3267F"/><circle cx="269.75" cy="98.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M269.75,94.7 A3.8,3.8 0 0 0 269.75,102.3 Z" fill="#A3267F"/><circle cx="309.25" cy="98.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M309.25,94.7 A3.8,3.8 0 0 0 309.25,102.3 Z" fill="#A3267F"/><circle cx="348.75" cy="98.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <rect x="0" y="105" width="370" height="13" fill="#F7F3F8"/>
+  <text x="4" y="114.5" font-family="'Source Code Pro'" font-weight="700">Clojure</text><text x="88" y="114.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">funcional</text>
+  <circle cx="111.75" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M111.75,107.7 A3.8,3.8 0 0 0 111.75,115.3 Z" fill="#A3267F"/><circle cx="151.25" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M151.25,107.7 A3.8,3.8 0 0 0 151.25,115.3 Z" fill="#A3267F"/><circle cx="190.75" cy="111.5" r="4.2" fill="#A3267F"/><circle cx="230.25" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M230.25,107.7 A3.8,3.8 0 0 0 230.25,115.3 Z" fill="#A3267F"/><circle cx="269.75" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M269.75,107.7 A3.8,3.8 0 0 0 269.75,115.3 Z" fill="#A3267F"/><circle cx="309.25" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="348.75" cy="111.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/>
+  <text x="4" y="127.5" font-family="'Source Code Pro'" font-weight="700">Planilha</text><text x="88" y="127.5" font-size="8" font-style="italic" fill="#6E6677" text-anchor="end">reativa</text>
+  <circle cx="111.75" cy="124.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M111.75,120.7 A3.8,3.8 0 0 0 111.75,128.3 Z" fill="#A3267F"/><circle cx="151.25" cy="124.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="190.75" cy="124.5" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M190.75,120.7 A3.8,3.8 0 0 0 190.75,128.3 Z" fill="#A3267F"/><line x1="226.75" y1="124.5" x2="233.75" y2="124.5" stroke="#C9C1CF" stroke-width="1.2"/><line x1="266.25" y1="124.5" x2="273.25" y2="124.5" stroke="#C9C1CF" stroke-width="1.2"/><circle cx="309.25" cy="124.5" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><circle cx="348.75" cy="124.5" r="4.2" fill="#A3267F"/>
+  <line x1="0" y1="27" x2="370" y2="27" stroke="#DDD6E2"/>
+  <g font-size="8" fill="#6E6677">
+    <circle cx="5" cy="140" r="4.2" fill="#A3267F"/><text x="12" y="143">sim</text>
+    <circle cx="40" cy="140" r="3.8" fill="#FFFFFF" stroke="#A3267F"/><path d="M40,136.2 A3.8,3.8 0 0 0 40,143.8 Z" fill="#A3267F"/><text x="47" y="143">parcial ou via biblioteca</text>
+    <circle cx="150" cy="140" r="3.8" fill="#FFFFFF" stroke="#C9C1CF"/><text x="157" y="143">não</text>
+    <line x1="182.5" y1="140" x2="189.5" y2="140" stroke="#C9C1CF" stroke-width="1.2"/><text x="193" y="143">não se aplica</text>
+  </g>
+</svg>

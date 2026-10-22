@@ -1,0 +1,16 @@
+\ProvidesPackage{nebula-fundos}
+
+\RequirePackage{svg}
+
+% svg ignores TEXINPUTS; locate the theme dir via kpsewhich
+\ExplSyntaxOn
+\sys_get_shell:nnN { kpsewhich~nebula-fundos.sty }
+  { \cctab_select:N \c_other_cctab } \l_tmpa_tl
+\tl_trim_spaces:N \l_tmpa_tl
+\regex_replace_once:nnN { nebula-fundos\.sty \Z } { } \l_tmpa_tl
+\tl_new:N \g_nebula_dir_tl
+\tl_gset_eq:NN \g_nebula_dir_tl \l_tmpa_tl
+\NewDocumentCommand \nebFundo { m }
+  { \includesvg [ inkscapearea=page, width=\paperwidth, height=\paperheight ]
+      { \tl_use:N \g_nebula_dir_tl imagens/#1 } }
+\ExplSyntaxOff

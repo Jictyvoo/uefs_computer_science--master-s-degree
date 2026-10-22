@@ -1,0 +1,33 @@
+\begin{frame}[fragile]{Aliasing e ponteiros}
+  \begin{columns}[c]
+    \begin{column}{0.54\textwidth}
+\begin{codigo}[listing options={style=nebula,
+    literate={é}{{\'e}}1}]{programa2.c}
+struct P { int x, y; };
+
+void p_copia(struct P v)  { v.x = 5; }
+void p_alias(struct P *v) { v->x = 5; }
+
+int main(void) {
+  struct P o = {1, 12};
+  p_copia(o);  // o.x continua 1
+  p_alias(&o); // o.x agora é 5
+}
+\end{codigo}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \small
+      \begin{itemize}
+        \item Em C, ambos os argumentos passam \textbf{por valor}:
+          copia-se a \texttt{struct} ou o ponteiro. No segundo caso,
+          \texttt{v} aponta para \texttt{o}
+        \item Em Java, Python e JavaScript, dois nomes podem alcançar o
+          mesmo objeto: há \destaque{aliasing} sem \texttt{*} explícito
+      \end{itemize}
+      \begin{bloco}
+        Aliasing não exige ponteiros explícitos: dois nomes podem
+        alcançar o mesmo dado.
+      \end{bloco}
+    \end{column}
+  \end{columns}
+\end{frame}

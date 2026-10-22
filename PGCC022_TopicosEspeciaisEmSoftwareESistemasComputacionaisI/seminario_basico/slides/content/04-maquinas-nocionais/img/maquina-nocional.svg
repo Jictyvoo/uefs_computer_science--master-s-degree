@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370pt" height="132pt" viewBox="0 0 370 132"
+     font-family="'Source Sans 3'" font-size="9" fill="#2B2433">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="74" height="32" rx="2" fill="#1E1826"/>
+  <g font-family="'Source Code Pro'" font-size="8.5" fill="#EEE8F2">
+    <text x="7" y="13">p(o)</text>
+    <text x="7" y="25">print(o.x)</text>
+  </g>
+  <line x1="76" y1="16" x2="275" y2="16" stroke="#6E6677" marker-end="url(#seta)"/>
+  <text x="175" y="11" font-size="8" fill="#6E6677" text-anchor="middle">o computador executa</text>
+  <rect x="278" y="0.5" width="91.5" height="31" rx="2" fill="#FFFFFF" stroke="#2B2433" stroke-width="1.2"/>
+  <text x="324" y="14" font-size="9.5" font-weight="700" text-anchor="middle">comportamento</text>
+  <text x="324" y="25" font-size="8" fill="#6E6677" text-anchor="middle">o que de fato acontece</text>
+  <g font-size="8.5" fill="#6E6677" text-anchor="end">
+    <text x="96" y="54">pesquisadores de linguagens</text>
+    <text x="96" y="88" font-weight="700" fill="#A3267F">professores, ferramentas</text>
+    <text x="96" y="122">estudantes</text>
+  </g>
+  <rect x="102" y="40" width="154" height="22" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+  <text x="108" y="50" font-weight="700" fill="#2C6FA6">semântica formal</text>
+  <text x="108" y="59" font-size="8" fill="#6E6677">descrição precisa e matemática</text>
+  <rect x="102" y="74" width="154" height="22" rx="2" fill="#F8EEF5" stroke="#A3267F" stroke-width="1.4"/>
+  <text x="108" y="84" font-weight="700" fill="#A3267F">máquina nocional</text>
+  <text x="108" y="93" font-size="8" fill="#6E6677">abstração nítida e amigável da execução</text>
+  <rect x="102" y="108" width="154" height="22" rx="2" fill="#FFFFFF" stroke="#B8B0BF" stroke-dasharray="3 2"/>
+  <text x="108" y="118" font-weight="700">modelo mental</text>
+  <text x="108" y="127" font-size="8" fill="#6E6677" font-style="italic">no início: incompleto (Sorva, 2013)</text>
+  <g fill="none" stroke-width="1" marker-end="url(#seta)">
+    <path d="M256,51 C290,51 304,46 304,35" stroke="#2C6FA6"/>
+    <path d="M256,85 C310,85 324,60 324,35" stroke="#A3267F" stroke-width="1.4"/>
+    <path d="M256,119 C330,119 344,80 344,35" stroke="#B8B0BF" stroke-dasharray="3 2"/>
+  </g>
+  <line x1="180" y1="96" x2="180" y2="106" stroke="#A3267F" marker-end="url(#seta)"/>
+  <text x="185" y="104" font-size="8" fill="#A3267F">ensino explícito</text>
+</svg>

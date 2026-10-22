@@ -1,0 +1,32 @@
+\begin{frame}{Orientação a objetos: um termo ambíguo}
+  \begin{columns}[t]
+    \begin{column}{0.42\textwidth}
+      \begin{blocoazul}[Núcleo comum]
+        \begin{itemize}
+          \item objetos = dados + \textbf{métodos}
+          \item dados encapsulados
+          \item métodos com \texttt{self}/\texttt{this}
+          \item despacho dinâmico
+        \end{itemize}
+      \end{blocoazul}
+      \begin{bloco}
+        Logo, ``objects-first'' pode designar dezenas de currículos; na
+        prática, objetos \textit{à la} Java.
+      \end{bloco}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \textbf{Mas varia muito:}
+      \begin{itemize}
+        \item um objeto distinguido $\times$ \textbf{multimétodos}
+        \item com ou sem \textbf{classes}: Java tem; Lua (tabelas e
+          \textit{metatables}) e Go (\textit{structs} com métodos) não.
+          Classe $\times$ objeto é difícil (Eckerdal \& Thune, 2005)
+        \item \textbf{herança} de classe ou de protótipo, simples ou
+          múltipla, ou nenhuma: Go usa composição
+        \item papel dos \textbf{tipos} no comportamento
+        \item precisam de \textbf{estado}? Kay (1993) buscava uma
+          atribuição mais flexível, para depois tentar eliminá-la
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}

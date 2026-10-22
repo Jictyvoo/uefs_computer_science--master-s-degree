@@ -1,0 +1,30 @@
+\begin{frame}{Programação funcional}
+  \begin{columns}[c]
+    \begin{column}{0.56\textwidth}
+      \begin{itemize}
+        \item Popularizada no ensino por Abelson \& Sussman (1985), o
+          \textit{SICP}
+        \item Programas consomem e produzem valores: ``programação
+          orientada a valores''
+        \item Sem mutação, compartilhar dados não causa os problemas
+          de \destaque{alteração compartilhada}
+        \item Funções como valores: operações de mais alto nível que
+          laços
+        \item Com suporte a chamadas de cauda, recursão sem acumular
+          pilha, como nos laços
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.38\textwidth}
+      \begin{blocoazul}[Duas variações principais]
+        \begin{itemize}
+          \item com tipos estáticos (Haskell, OCaml) ou dinâmicos
+            (Clojure, Elixir)
+          \item avaliação estrita (\textit{eager}) ou preguiçosa
+            (\textit{lazy})
+        \end{itemize}
+        Cada uma muda bastante o ``sabor'' da linguagem e o estilo de
+        programação.
+      \end{blocoazul}
+    \end{column}
+  \end{columns}
+\end{frame}

@@ -1,0 +1,26 @@
+\begin{frame}[fragile]{Sublinguagens: a linguagem grande demais}
+  \begin{columns}[c]
+    \begin{column}{0.46\textwidth}
+      Um aluno, no início do semestre, calculando um salário em C:
+\begin{codigo}{salario.c}
+wage * hours = salary;
+\end{codigo}
+      \begin{itemize}
+        \item O exemplo é \textbf{inválido}. A intenção seria
+          \texttt{salary = wage * hours}
+        \item Mas \texttt{*p = salary} pode ser válido com um ponteiro.
+          O diagnóstico usa \textit{lvalue}: local atribuível
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{bloco}[Diagnóstico]
+        A máquina nocional da implementação é muito maior que a ensinada
+        até ali.
+      \end{bloco}
+      \begin{blocoazul}[Num nível iniciante]
+        Sem ponteiros e com gramática restrita, a mensagem seria:
+        ``À esquerda, use o nome da variável que receberá o resultado''.
+      \end{blocoazul}
+    \end{column}
+  \end{columns}
+\end{frame}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340pt" height="84pt" viewBox="0 0 340 84"
+     font-family="'Source Sans 3'" font-size="8" fill="#2B2433">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6E6677"/>
+    </marker>
+  </defs>
+  <text x="0" y="12" font-size="9.5" font-weight="700" fill="#2C6FA6">estrita</text>
+  <text x="0" y="22" fill="#6E6677"><tspan font-style="italic">eager</tspan>: Java, Python</text>
+  <g font-family="'Source Code Pro'" fill="#FFFFFF">
+    <rect x="80" y="4" width="78" height="18" rx="2" fill="#2C6FA6"/>
+    <text x="86" y="16">avalia g(x)</text>
+    <rect x="160" y="4" width="78" height="18" rx="2" fill="#2C6FA6"/>
+    <text x="166" y="16">avalia h(y)</text>
+    <rect x="240" y="4" width="100" height="18" rx="2" fill="#A3267F"/>
+    <text x="246" y="16">corpo de f</text>
+  </g>
+  <text x="0" y="46" font-size="9.5" font-weight="700" fill="#A3267F">preguiçosa</text>
+  <text x="0" y="56" fill="#6E6677"><tspan font-style="italic">lazy</tspan>: Haskell</text>
+  <rect x="80" y="38" width="9" height="18" rx="2" fill="#B8B0BF"/>
+  <rect x="91" y="38" width="9" height="18" rx="2" fill="#B8B0BF"/>
+  <rect x="102" y="38" width="238" height="18" rx="2" fill="#A3267F"/>
+  <g font-family="'Source Code Pro'" fill="#FFFFFF">
+    <text x="108" y="50">corpo de f</text>
+    <rect x="182" y="41" width="120" height="12" rx="2" fill="none" stroke="#FFFFFF" stroke-dasharray="3 2"/>
+    <text x="188" y="50">g(x), se for usado</text>
+  </g>
+  <g stroke="#6E6677" stroke-dasharray="2 2">
+    <line x1="240" y1="24" x2="240" y2="36"/>
+    <line x1="240" y1="58" x2="240" y2="70"/>
+    <line x1="102" y1="58" x2="102" y2="70"/>
+  </g>
+  <line x1="80" y1="70" x2="338" y2="70" stroke="#6E6677" marker-end="url(#seta)"/>
+  <g fill="#6E6677" text-anchor="middle">
+    <text x="102" y="80">f começa</text>
+    <text x="240" y="80">f começa</text>
+  </g>
+  <text x="340" y="80" fill="#6E6677" text-anchor="end">tempo</text>
+</svg>

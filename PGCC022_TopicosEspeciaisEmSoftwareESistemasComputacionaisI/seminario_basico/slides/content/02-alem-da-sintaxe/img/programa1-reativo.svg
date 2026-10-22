@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340pt" height="118pt" viewBox="0 0 340 118"
+     font-family="'Source Sans 3'" font-size="9" fill="#2B2433">
+  <text x="0" y="10" font-size="10" font-weight="700" fill="#2C6FA6">Leitura imperativa</text>
+  <text x="0" y="22" font-size="8.5" fill="#6E6677">x guarda o valor do momento da atribuição</text>
+  <g font-family="'Source Code Pro'">
+    <text x="0" y="44">y = 0</text>
+    <text x="0" y="64">x = y + 5</text>
+    <text x="0" y="84">y := 7</text>
+  </g>
+  <g stroke-width="1" font-family="'Source Code Pro'">
+    <rect x="62" y="33" width="40" height="15" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="108" y="33" width="40" height="15" rx="2" fill="#FFFFFF" stroke="#DDD6E2" stroke-dasharray="3 2"/>
+    <rect x="62" y="53" width="40" height="15" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="108" y="53" width="40" height="15" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <rect x="62" y="73" width="40" height="15" rx="2" fill="#EAF3FB" stroke="#A3267F" stroke-width="1.4"/>
+    <rect x="108" y="73" width="40" height="15" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+  </g>
+  <g font-family="'Source Code Pro'" font-size="8">
+    <g fill="#6E6677">
+      <text x="66" y="44">y</text><text x="112" y="44">x</text>
+      <text x="66" y="64">y</text><text x="112" y="64">x</text>
+      <text x="66" y="84">y</text><text x="112" y="84">x</text>
+    </g>
+    <g font-size="9" font-weight="700" text-anchor="end">
+      <text x="97" y="44">0</text><text x="143" y="44" fill="#6E6677">?</text>
+      <text x="97" y="64">0</text><text x="143" y="64">5</text>
+      <text x="97" y="84" fill="#A3267F">7</text><text x="143" y="84">5</text>
+    </g>
+  </g>
+  <rect x="0" y="99" width="76" height="16" rx="8" fill="#2C6FA6"/>
+  <text x="38" y="110" text-anchor="middle" font-family="'Source Code Pro'" fill="#FFFFFF">print(x) → 5</text>
+  <text x="82" y="110" font-size="8" fill="#6E6677">como em Java, Python</text>
+  <line x1="168" y1="2" x2="168" y2="116" stroke="#DDD6E2"/>
+  <text x="180" y="10" font-size="10" font-weight="700" fill="#A3267F">Leitura reativa</text>
+  <text x="180" y="22" font-size="8.5" fill="#6E6677">x depende de y; a linguagem atualiza</text>
+  <rect x="180" y="31" width="160" height="15" fill="#F8EEF5"/>
+  <text x="185" y="41.5" font-size="8" font-style="italic" fill="#6E6677">fx</text>
+  <text x="200" y="42" font-family="'Source Code Pro'">B1 = A1 + 5</text>
+  <g stroke="#DDD6E2" stroke-width="1" fill="#FFFFFF">
+    <rect x="180" y="52" width="20" height="13" fill="#F4F1F6"/>
+    <rect x="200" y="52" width="70" height="13" fill="#F4F1F6"/>
+    <rect x="270" y="52" width="70" height="13" fill="#F4F1F6"/>
+    <rect x="180" y="65" width="20" height="18" fill="#F4F1F6"/>
+    <rect x="200" y="65" width="70" height="18"/>
+    <rect x="270" y="65" width="70" height="18" stroke="#A3267F" stroke-width="1.4"/>
+  </g>
+  <g font-size="8" fill="#6E6677" text-anchor="middle">
+    <text x="235" y="61.5">A (y)</text>
+    <text x="305" y="61.5">B (x)</text>
+    <text x="190" y="77">1</text>
+  </g>
+  <g font-family="'Source Code Pro'" text-anchor="middle">
+    <text x="235" y="77.5"><tspan fill="#6E6677">0 →&#160;</tspan><tspan font-weight="700">7</tspan></text>
+    <text x="305" y="77.5"><tspan fill="#6E6677">5 →&#160;</tspan><tspan font-weight="700" fill="#A3267F">12</tspan></text>
+  </g>
+  <text x="305" y="93" font-size="8" fill="#A3267F" text-anchor="middle">atualiza sozinho</text>
+  <rect x="180" y="99" width="82" height="16" rx="8" fill="#A3267F"/>
+  <text x="221" y="110" text-anchor="middle" font-family="'Source Code Pro'" fill="#FFFFFF">print(x) → 12</text>
+  <text x="268" y="110" font-size="8" fill="#6E6677">planilhas</text>
+</svg>

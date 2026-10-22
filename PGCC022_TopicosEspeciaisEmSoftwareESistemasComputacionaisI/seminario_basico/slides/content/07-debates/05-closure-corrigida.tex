@@ -1,0 +1,34 @@
+\begin{frame}[fragile]{Corrigindo: um \texttt{i} novo a cada volta}
+  \begin{columns}[c]
+    \begin{column}{0.56\textwidth}
+\begin{codigo}[listing options={style=nebula,
+    morekeywords={def,in,range}}]{botoes.py}
+botoes = []
+for i in range(10):
+    botoes.append(lambda: print(i))
+botoes[3]()   # imprime 9
+
+def handler(i):   # cada chamada, um i
+    return lambda: print(i)
+botoes = [handler(i) for i in range(10)]
+botoes[3]()   # imprime 3
+\end{codigo}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \small
+      \begin{itemize}
+        \item A correção é a ideia da recursão: uma \textbf{função} cria
+          um escopo novo, e a \textit{closure} captura um \texttt{i} que
+          ninguém mais muda
+        \item JavaScript: \texttt{let} no \texttt{for} já cria um
+          \texttt{i} por volta; \texttt{var}, não
+        \item Go 1.22 (2024): variáveis \textbf{declaradas pelo laço}
+          passaram a ser distintas a cada iteração (Go Authors, 2024)
+      \end{itemize}
+      \begin{bloco}
+        A sintaxe do laço continuou igual; o que mudou foi o
+        \textbf{comportamento}.
+      \end{bloco}
+    \end{column}
+  \end{columns}
+\end{frame}

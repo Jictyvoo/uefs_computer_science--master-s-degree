@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="274pt" height="122pt" viewBox="0 0 274 122"
+     font-family="'Source Sans 3'" font-size="9" fill="#2B2433">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2B2433"/>
+    </marker>
+  </defs>
+  <text x="0" y="10" font-size="10" font-weight="700" fill="#A3267F">Variável como caixa</text>
+  <text x="0" y="22" font-size="8.5" fill="#6E6677">b = a copia o conteúdo</text>
+  <g font-family="'Source Code Pro'" stroke-width="1">
+    <text x="5" y="44" text-anchor="middle">a</text>
+    <rect x="13" y="32" width="80" height="18" rx="2" fill="#F8EEF5" stroke="#A3267F"/>
+    <text x="21" y="44">[1, 2]</text>
+    <text x="5" y="68" text-anchor="middle">b</text>
+    <rect x="13" y="56" width="80" height="18" rx="2" fill="#F8EEF5" stroke="#A3267F"/>
+    <text x="21" y="68">[1, 2, <tspan font-weight="700" fill="#A3267F">3</tspan>]</text>
+  </g>
+  <text x="53" y="85" font-size="8" fill="#6E6677" text-anchor="middle">duas caixas, dois valores</text>
+  <rect x="0" y="93" width="98" height="16" rx="8" fill="#A3267F"/>
+  <text x="49" y="104" text-anchor="middle" font-family="'Source Code Pro'" font-size="8.5" fill="#FFFFFF">print(a) → [1, 2]</text>
+  <text x="49" y="120" font-size="8" fill="#6E6677" text-anchor="middle">não é o que o Python faz</text>
+  <line x1="126" y1="2" x2="126" y2="120" stroke="#DDD6E2"/>
+  <text x="138" y="10" font-size="10" font-weight="700" fill="#2C6FA6">Variável como seta</text>
+  <text x="138" y="22" font-size="8.5" fill="#6E6677">b = a copia a seta</text>
+  <g font-family="'Source Code Pro'" stroke-width="1">
+    <rect x="138" y="32" width="20" height="15" rx="2" fill="#FFFFFF" stroke="#2B2433"/>
+    <rect x="138" y="60" width="20" height="15" rx="2" fill="#FFFFFF" stroke="#2B2433"/>
+    <text x="148" y="42.5" text-anchor="middle">a</text>
+    <text x="148" y="70.5" text-anchor="middle">b</text>
+    <path d="M158,39.5 C176,39.5 182,46 196,46" fill="none" stroke="#2B2433" marker-end="url(#seta)"/>
+    <path d="M158,67.5 C176,67.5 182,61 196,61" fill="none" stroke="#2B2433" marker-end="url(#seta)"/>
+    <rect x="198" y="41" width="76" height="24" rx="2" fill="#EAF3FB" stroke="#2C6FA6"/>
+    <text x="205" y="57">[1, 2, <tspan font-weight="700" fill="#2C6FA6">3</tspan>]</text>
+  </g>
+  <text x="236" y="77" font-size="8" fill="#6E6677" text-anchor="middle">uma única lista</text>
+  <rect x="138" y="93" width="112" height="16" rx="8" fill="#2C6FA6"/>
+  <text x="194" y="104" text-anchor="middle" font-family="'Source Code Pro'" font-size="8.5" fill="#FFFFFF">print(a) → [1, 2, 3]</text>
+</svg>
