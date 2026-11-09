@@ -1,0 +1,42 @@
+\ProvidesPackage{publistico-capa}
+\RequirePackage{tikz}
+
+\newcommand{\pubPrograma}{}
+\newcommand{\programa}[1]{\renewcommand{\pubPrograma}{#1}}
+
+\defbeamertemplate*{title page}{publistico}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=center,align=center,text width=11.5cm,text=pubInk,
+      font=\usebeamerfont{institute}]
+      at ([yshift=-0.89cm]current page.north)
+      {\pubPrograma\par\insertinstitute};
+    \node[anchor=center,inner sep=0pt]
+      at ([yshift=-5.3cm]current page.north)
+      {\parbox[c][4.6cm][c]{12cm}{\centering
+        {\usebeamerfont{title}\color{pubInk}\inserttitle\par}
+        \vspace{2mm}
+        {\usebeamerfont{subtitle}\color{pubSlate}\insertsubtitle\par}
+        \vspace{5mm}
+        {\usebeamerfont{author}\color{pubInk}\insertauthor\par}
+        \vspace{2mm}
+        {\usebeamerfont{rodape}\fontsize{9}{11}\selectfont\color{pubMuted}\pubRodape\par}
+      }};
+  \end{tikzpicture}%
+}
+\setbeamertemplate{title page}[publistico]
+
+\newcommand{\capa}{\pubQuadroEspecial{\pubFundoCapa}{\titlepage}}
+
+\newcommand{\encerramento}[1]{%
+  \pubQuadroEspecial{\pubFundoEncerramento}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \pubEtiqueta{[yshift=-3.4cm]current page.north}{encerramento}
+      \node[anchor=base,inner sep=0pt,text=pubInk]
+        at ([yshift=-4.85cm]current page.north)
+        {\parbox[b]{12cm}{\centering\usebeamerfont{title}#1}};
+      \node[anchor=north,inner sep=0pt,text=pubInk]
+        at ([yshift=-5.55cm]current page.north)
+        {\parbox[t]{12cm}{\centering\usebeamerfont{author}\insertauthor}};
+      \pubNoRodape
+    \end{tikzpicture}}%
+}

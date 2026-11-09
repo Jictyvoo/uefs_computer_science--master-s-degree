@@ -1,0 +1,34 @@
+\ProvidesPackage{publistico-texto}
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage{sourceserif}
+\RequirePackage[default]{sourcesans}
+\RequirePackage[scale=0.92]{sourcecodepro}
+
+\setbeamerfont{frametitle}{family=\rmfamily,series=\bfseries,size={\fontsize{17}{19}}}
+\setbeamerfont{framesubtitle}{family=\sffamily,series=\bfseries,size={\fontsize{8}{9}}}
+\setbeamerfont{title}{family=\rmfamily,series=\bfseries,size={\fontsize{27}{31}}}
+\setbeamerfont{subtitle}{family=\sffamily,series=\bfseries,size={\fontsize{12}{14}}}
+\setbeamerfont{author}{family=\sffamily,size={\fontsize{11}{14}}}
+\setbeamerfont{institute}{family=\sffamily,size={\fontsize{8}{9.5}}}
+\setbeamerfont{rodape}{family=\sffamily,size={\fontsize{7}{8.5}}}
+\setbeamerfont{etiqueta}{family=\sffamily,series=\bfseries,size={\fontsize{9}{11}}}
+\setbeamerfont{secao}{family=\rmfamily,series=\bfseries,size={\fontsize{22}{26}}}
+\setbeamerfont{numero}{family=\rmfamily,size={\fontsize{64}{64}}}
+\setbeamerfont{mapa}{family=\sffamily,size={\fontsize{9}{11}}}
+\setbeamerfont{mapa numero}{family=\rmfamily,size={\fontsize{9}{11}}}
+\setbeamerfont{fonte}{family=\sffamily,size={\fontsize{9}{11}}}
+\setbeamerfont{fonte figura}{family=\sffamily,shape=\itshape,size={\fontsize{7}{8}}}
+\setbeamerfont{caption}{size=\footnotesize}
+
+\AtBeginDocument{\frenchspacing}
+\setbeamertemplate{itemize item}{\raisebox{0.18ex}{\color{pubRed}\rule{0.62ex}{0.62ex}}}
+\setbeamertemplate{itemize subitem}{{\color{pubMuted}\textendash}}
+\setbeamertemplate{itemize subsubitem}{{\color{pubMuted}\textperiodcentered}}
+\setbeamertemplate{enumerate item}{{\bfseries\color{pubRed}\insertenumlabel.}}
+\setbeamertemplate{enumerate subitem}{{\color{pubMuted}\insertsubenumlabel)}}
+\setlength{\leftmargini}{1.1em}
+\setbeamertemplate{caption}{{\usebeamerfont{caption}\color{pubMuted}\insertcaption}}
+
+\newcommand{\destaque}[1]{{\color{pubRed}\bfseries #1}}
+\newcommand{\cinza}[1]{{\color{pubMuted}#1}}

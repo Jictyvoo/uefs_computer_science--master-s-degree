@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+  <defs>
+    <pattern id="fibra" width="48" height="42" patternUnits="userSpaceOnUse">
+      <path d="M6 8l15 1m9 10l10-1M12 34l19-1m12-18l-5 1" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity=".18" />
+      <path d="M25 4l-4 2m20 28l-8 1" fill="none" stroke="#736873" stroke-width=".8" stroke-opacity=".10" />
+    </pattern>
+    <path id="papel" d="M13 10 Q35 7 62 10 T112 9 T164 11 T218 9 T274 11 T331 9 T387 12 T443 9 T495 10 T564 9 Q590 8 590 22 T591 57 T589 92 T591 128 T589 164 T590 202 Q592 236 569 238 T518 237 T464 240 T411 237 T357 240 T302 237 T246 239 T192 237 T136 240 T82 237 T28 239 Q9 241 10 220 T9 181 T11 144 T9 108 T11 71 T9 35 Q8 13 13 10 Z" />
+    <clipPath id="pub-barra-recorte">
+      <use href="#papel" />
+    </clipPath>
+  </defs>
+  <use href="#papel" transform="translate(0 5)" fill="#141315" fill-opacity=".08" />
+  <use href="#papel" fill="#d6ced8" />
+  <path d="M0 0 L17 0 L18.2 18 L16.2 36 L18.2 54 L16.2 72 L18.2 90 L16.2 108 L18.2 126 L16.2 144 L18.2 162 L16.2 180 L18.2 198 L16.2 216 L18.2 234 L17 250 L0 250 Z" fill="#AA945B" clip-path="url(#pub-barra-recorte)" />
+  <use href="#papel" fill="url(#fibra)" />
+</svg>

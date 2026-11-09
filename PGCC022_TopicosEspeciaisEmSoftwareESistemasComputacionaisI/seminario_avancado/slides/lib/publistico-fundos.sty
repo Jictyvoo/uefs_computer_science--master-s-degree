@@ -1,0 +1,28 @@
+\ProvidesPackage{publistico-fundos}
+\RequirePackage{svg}
+\RequirePackage{tikz}
+\svgsetup{inkscapelatex=false,inkscapearea=page}
+\newcommand{\pub@geometria}{\PackageError{publistico-fundos}
+  {UEFSPublistico requires a 16cm x 9cm page}
+  {Load beamer with aspectratio=169.}}
+\newcommand{\pub@conferir}[2]{%
+  \ifdim\dimexpr#1-#2\relax>0.01cm\pub@geometria\fi
+  \ifdim\dimexpr#2-#1\relax>0.01cm\pub@geometria\fi}
+\AtBeginDocument{\pub@conferir\paperwidth{16cm}\pub@conferir\paperheight{9cm}}
+
+\newcommand{\pubImagem}[2][]{\includesvg[#1]{lib/imagens/#2}}
+\newcommand{\pubCamada}[1]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt]
+    at (current page.north west)
+    {\pubImagem[width=\paperwidth,height=\paperheight]{#1}};%
+}
+\newcommand{\pubFundo}[1]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \@for\pub@camada:=fundo-base,rodape-sombra,#1\do{%
+      \expandafter\pubCamada\expandafter{\pub@camada}}%
+  \end{tikzpicture}%
+}
+\newcommand{\pubFundoConteudo}{\pubFundo{papel-conteudo,faixa-titulo}}
+\newcommand{\pubFundoCapa}{\pubFundo{papel-capa,faixa-titulo}}
+\newcommand{\pubFundoSecao}{\pubFundo{papel-secao}}
+\newcommand{\pubFundoEncerramento}{\pubFundo{papel-encerramento}}

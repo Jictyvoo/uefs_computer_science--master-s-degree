@@ -1,0 +1,84 @@
+\ProvidesPackage{publistico-slide}
+\RequirePackage{tikz}
+
+\newcommand{\pubMargemTexto}{1.3cm}
+\setbeamersize{text margin left=\pubMargemTexto,text margin right=\pubMargemTexto}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{background canvas}{\pubFundoConteudo}
+\setbeamertemplate{headline}{}
+
+\newcommand{\pubSemHifen}{\hyphenpenalty=10000\exhyphenpenalty=10000\relax}
+\newcommand{\pubAlturaCaixa}[1]{\dimexpr\ht#1+\dp#1\relax}
+\newcommand{\pubNumero}[1]{\ifnum#1<10 0\fi\number#1}
+\newcommand{\pubQuadroEspecial}[2]{%
+  \begingroup
+  \setbeamertemplate{background canvas}{#1}%
+  \begin{frame}[plain,noframenumbering]#2\end{frame}%
+  \endgroup
+}
+
+\newsavebox{\pubCaixaTitulo}
+\newcommand{\pubComporTitulo}[3][0.1cm]{%
+  \sbox{\pubCaixaTitulo}{\parbox{13.2cm}{\centering\pubSemHifen
+    {\usebeamerfont{frametitle}#2\color{pubInk}\insertframetitle\par}%
+    \ifx\insertframesubtitle\@empty\else
+      \vspace{#1}%
+      {\usebeamerfont{framesubtitle}#3\color{pubInk}\insertframesubtitle\par}%
+    \fi}}}
+\setbeamertemplate{frametitle}{%
+  \pubComporTitulo{}{}%
+  \ifdim\pubAlturaCaixa\pubCaixaTitulo>1.03cm
+    \pubComporTitulo{\fontsize{14}{15.5}\selectfont}{}%
+    \ifdim\pubAlturaCaixa\pubCaixaTitulo>1.03cm
+      \pubComporTitulo[0.04cm]{\fontsize{11.5}{12.5}\selectfont}{\fontsize{7}{8}\selectfont}%
+    \fi
+  \fi
+  \nointerlineskip
+  \vspace*{0.30cm}%
+  \parbox[c][1.08cm][c]{\textwidth}{\centering\usebox{\pubCaixaTitulo}}%
+  \vspace*{0.4cm}%
+}
+
+\newcommand{\pubLocal}{}
+\newcommand{\local}[1]{\renewcommand{\pubLocal}{#1}}
+\newcommand{\pubRodape}{\pubLocal\ \textperiodcentered\ \insertdate}
+\newcommand{\pubXRodape}{1.65cm}
+\newcommand{\pubYRodape}{8.64cm}
+\newcommand{\pubLarguraSecaoRodape}{6.2cm}
+\newcommand{\pubFolgaFonte}{0.42cm}
+\newcommand{\fonte}[1]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=south east,inner sep=0pt,text=pubInk]
+      at ([xshift=-\pubMargemTexto,yshift={-(\pubYRodape-\pubFolgaFonte)}]current page.north east)
+      {\parbox[t]{0.84\paperwidth}{\raggedleft\usebeamerfont{fonte figura}Fonte: #1}};
+  \end{tikzpicture}%
+}
+\newcommand{\pubNoRodape}{%
+  \node[anchor=mid west,inner sep=0pt,text=pubPaper,font=\usebeamerfont{rodape}]
+    at ([xshift=\pubXRodape,yshift=-\pubYRodape]current page.north west) {\pubRodape};%
+}
+\newcommand{\pubSecaoAtual}{\pubNumero{\value{section}}\,\textperiodcentered\,\insertsectionhead}
+\newsavebox{\pubCaixaRodape}
+\newcommand{\pubSecaoRodape}{%
+  \sbox{\pubCaixaRodape}{\usebeamerfont{rodape}\pubSecaoAtual}%
+  \ifdim\wd\pubCaixaRodape>\pubLarguraSecaoRodape
+    \sbox{\pubCaixaRodape}{\usebeamerfont{rodape}\fontsize{6}{7}\selectfont\pubSecaoAtual}%
+  \fi
+  \ifdim\wd\pubCaixaRodape>\pubLarguraSecaoRodape
+    \resizebox{\pubLarguraSecaoRodape}{!}{\usebox{\pubCaixaRodape}}%
+  \else
+    \usebox{\pubCaixaRodape}%
+  \fi}
+\setbeamertemplate{footline}{%
+  \vbox to 0.8cm{\vfill
+  \begin{tikzpicture}[remember picture,overlay]
+    \pubNoRodape
+    \ifnum\value{section}>0
+      \node[anchor=mid,inner sep=0pt,text=pubGold]
+        at ([yshift=-\pubYRodape]current page.north) {\pubSecaoRodape};
+    \fi
+    \node[anchor=mid east,inner sep=0pt,text=pubGold,font=\usebeamerfont{rodape}\bfseries]
+      at ([xshift=-\pubXRodape,yshift=-\pubYRodape]current page.north east)
+      {\insertframenumber\,/\,\inserttotalframenumber};
+  \end{tikzpicture}}%
+}
