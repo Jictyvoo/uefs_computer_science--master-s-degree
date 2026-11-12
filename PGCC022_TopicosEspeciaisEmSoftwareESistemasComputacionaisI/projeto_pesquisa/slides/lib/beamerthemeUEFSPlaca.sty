@@ -1,0 +1,25 @@
+\mode<presentation>
+
+\DeclareOptionBeamer{placa}{\def\placaVariante{#1}}
+\ExecuteOptionsBeamer{placa=azul}
+\ProcessOptionsBeamer
+
+\def\placa@azul{azul}
+\def\placa@grafite{grafite}
+\ifx\placaVariante\placa@azul\else
+  \ifx\placaVariante\placa@grafite\else
+    \PackageError{beamerthemeUEFSPlaca}{Opcao placa=\placaVariante\space desconhecida}
+      {Use placa=azul ou placa=grafite.}
+  \fi
+\fi
+
+\RequirePackage{placa-cores}
+\RequirePackage{placa-texto}
+\RequirePackage{placa-fundos}
+\RequirePackage{placa-slide}
+\RequirePackage{placa-capa}
+\RequirePackage{placa-secoes}
+\RequirePackage{placa-caixas}
+\RequirePackage{placa-codigo}
+
+\mode<all>

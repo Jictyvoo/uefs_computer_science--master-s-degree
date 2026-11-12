@@ -1,0 +1,81 @@
+\ProvidesPackage{placa-slide}
+\RequirePackage{tikz}
+
+\setbeamersize{text margin left=1cm,text margin right=1cm}
+\beamer@onlytextwidthtrue
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{background canvas}{\placaFundoConteudo}
+\setbeamertemplate{headline}{}
+
+\newcommand{\placaTopo}{\rule{0pt}{0.95em}}
+\newcommand{\placaBase}{\rule[-0.3em]{0pt}{0.3em}}
+
+\newsavebox{\placaCaixaTitulo}
+\newlength{\placaAlturaTitulo}
+\newlength{\placaTopoTitulo}
+\newlength{\placaAlturaCabeca}
+\setlength{\placaAlturaTitulo}{1.5cm}
+\setlength{\placaTopoTitulo}{0.47cm}
+\setlength{\placaAlturaCabeca}{2cm}
+\newlength{\placaAlturaRodape}
+\setlength{\placaAlturaRodape}{0.71cm}
+
+\newcommand{\placaComporTitulo}[1]{%
+  \parbox[t]{\textwidth}{\raggedright\hyphenpenalty=10000 \exhyphenpenalty=10000
+    {\usebeamerfont{frametitle}#1\usebeamercolor[fg]{frametitle}\placaTopo
+      \insertframetitle\placaBase\par}%
+    \ifx\insertframesubtitle\@empty\else
+      \vspace{0.4mm}%
+      {\usebeamerfont{framesubtitle}\usebeamercolor[fg]{framesubtitle}\placaTopo
+        \insertframesubtitle\placaBase\par}%
+    \fi}}
+
+\newcommand{\placaTituloCaixa}{%
+  \sbox{\placaCaixaTitulo}{\placaComporTitulo{}}%
+  \ifdim\dimexpr\ht\placaCaixaTitulo+\dp\placaCaixaTitulo\relax>\placaAlturaTitulo
+    \sbox{\placaCaixaTitulo}{\placaComporTitulo{\fontsize{14}{16.5}\selectfont}}%
+    \ifdim\dimexpr\ht\placaCaixaTitulo+\dp\placaCaixaTitulo\relax>\placaAlturaTitulo
+      \sbox{\placaCaixaTitulo}{\placaComporTitulo{\fontsize{12}{14}\selectfont}}%
+    \fi
+  \fi}
+
+\newcommand{\placaNumero}[1]{\ifnum#1<10 0\fi\number#1}
+
+\newlength{\placaLarguraEtiqueta}
+\setlength{\placaLarguraEtiqueta}{7cm}
+\newcommand{\placaEtiquetaTexto}{%
+  \placaEncolher{\placaLarguraEtiqueta}{\usebeamerfont{etiqueta}\strut
+    \placaNumero{\value{section}}\,\textperiodcentered\,\lastsection}}
+\newcommand{\placaEtiquetaNo}{%
+  \ifnum\value{section}>0
+    \node[anchor=north east,inner xsep=2.2mm,inner ysep=0.6mm,
+      fill=placaMascara,draw=placaRotulo!60!placaMascara,line width=0.4pt,
+      rounded corners=0.7mm,text=placaSerigrafia,font=\usebeamerfont{etiqueta}]
+      at ([xshift=-1cm,yshift=-0.05cm]current page.north east)
+      {\placaEtiquetaTexto};
+  \fi}
+\newcommand{\placaEtiqueta}{%
+  \begin{tikzpicture}[remember picture,overlay]\placaEtiquetaNo\end{tikzpicture}}
+
+\setbeamertemplate{frametitle}{%
+  \placaTituloCaixa
+  \nointerlineskip
+  \vbox to \placaAlturaCabeca{\vskip\placaTopoTitulo
+    \hbox{\usebox{\placaCaixaTitulo}\placaEtiqueta}\vss}%
+}
+
+\newcommand{\placaLocal}{}
+\newcommand{\local}[1]{\renewcommand{\placaLocal}{#1}}
+\newcommand{\placaRodape}{%
+  \node[anchor=base west,inner sep=0pt,text=placaGelo,font=\usebeamerfont{rodape}]
+    at ([xshift=1cm,yshift=-8.84cm]current page.north west) {\placaLocal};%
+}
+\setbeamertemplate{footline}{%
+  \vbox to \placaAlturaRodape{\vfill
+  \begin{tikzpicture}[remember picture,overlay]
+    \placaRodape
+    \node[anchor=base east,inner sep=0pt,text=placaGelo,font=\usebeamerfont{rodape}]
+      at ([xshift=15cm,yshift=-8.84cm]current page.north west)
+      {\insertdate\,\textperiodcentered\,\insertframenumber/\inserttotalframenumber};
+  \end{tikzpicture}}%
+}

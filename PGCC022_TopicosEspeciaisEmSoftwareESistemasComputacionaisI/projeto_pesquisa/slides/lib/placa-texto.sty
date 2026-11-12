@@ -1,0 +1,79 @@
+\ProvidesPackage{placa-texto}
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage[sfdefault]{plex-sans}
+\RequirePackage[semibold]{plex-serif}
+\RequirePackage{plex-mono}
+\RequirePackage{tikz}
+\RequirePackage[fit]{truncate}
+
+\setbeamerfont{frametitle}{family=\ttfamily,series=\bfseries,size={\fontsize{17}{19}}}
+\setbeamerfont{framesubtitle}{family=\ttfamily,series=\mdseries,size={\fontsize{8}{10}}}
+\setbeamerfont{title}{family=\ttfamily,series=\bfseries,size={\fontsize{24}{28}}}
+\setbeamerfont{subtitle}{family=\rmfamily,series=\bfseries,shape=\itshape,size={\fontsize{14}{17}}}
+\setbeamerfont{author}{family=\sffamily,series=\bfseries,size={\fontsize{11}{14}}}
+\setbeamerfont{institute}{family=\sffamily,size={\fontsize{8}{10}}}
+\setbeamerfont{etiqueta}{family=\ttfamily,series=\bfseries,size={\fontsize{7}{8.4}}}
+\setbeamerfont{rodape}{family=\ttfamily,series=\mdseries,size={\fontsize{7}{8.5}}}
+\setbeamerfont{secao}{family=\rmfamily,series=\bfseries,size={\fontsize{24}{28}}}
+\setbeamerfont{numero}{family=\ttfamily,series=\bfseries,size={\fontsize{62}{62}}}
+\setbeamerfont{subsecao}{family=\rmfamily,series=\bfseries,size={\fontsize{20}{24}}}
+\setbeamerfont{subnumero}{family=\ttfamily,series=\bfseries,size={\fontsize{40}{40}}}
+\setbeamerfont{rotulo}{family=\ttfamily,series=\bfseries,size={\fontsize{9}{11}}}
+\setbeamerfont{mapa}{family=\sffamily,series=\mdseries,size={\fontsize{9}{11}}}
+\setbeamerfont{mapa numero}{family=\ttfamily,series=\mdseries,size={\fontsize{7}{9}}}
+\setbeamerfont{chip}{family=\ttfamily,series=\bfseries,size={\fontsize{8}{10}}}
+\setbeamerfont{chamada}{family=\rmfamily,series=\bfseries,size={\fontsize{17}{21}}}
+\setbeamerfont{caption}{size=\footnotesize}
+\setbeamerfont{fonte}{family=\sffamily,size={\fontsize{8}{9.6}}}
+\setbeamerfont{creditos}{family=\sffamily,shape=\itshape,size={\fontsize{6.5}{8}}}
+\setbeamerfont{enumerate item}{family=\ttfamily,series=\bfseries}
+\setbeamerfont{enumerate subitem}{family=\ttfamily,series=\mdseries}
+
+\AtBeginDocument{\frenchspacing}
+
+\setbeamertemplate{itemize item}{\raisebox{0.3ex}{{\color{placaAzul}\rule{0.5ex}{0.5ex}}}}
+\setbeamertemplate{itemize subitem}{{\color{placaCinza}\textendash}}
+\setbeamertemplate{itemize subsubitem}{{\color{placaCinza}\textperiodcentered}}
+\setbeamertemplate{enumerate item}{{\usebeamerfont*{enumerate item}\color{placaAzulEscuro}\insertenumlabel.}}
+\setbeamertemplate{enumerate subitem}{{\usebeamerfont*{enumerate subitem}\color{placaCinza}\insertsubenumlabel)}}
+\setlength{\leftmargini}{1.2em}
+
+\let\placa@itemize\itemize
+\renewcommand{\itemize}{\ifhmode\unskip\par\partopsep\z@\fi\placa@itemize}
+
+\let\placa@enumerate\enumerate
+\renewcommand{\enumerate}{%
+  \ifhmode\unskip\par\partopsep\z@\fi
+  \setlength{\leftmargini}{2.4em}%
+  \setlength{\leftmarginii}{2.4em}%
+  \placa@enumerate}
+
+\setbeamertemplate{caption}{{\usebeamerfont{caption}\color{placaGrafite}\insertcaption}}
+
+\newcommand{\destaque}[1]{{\color{placaVermelhoEscuro}\bfseries #1}}
+\newcommand{\cinza}[1]{{\color{placaCinza}#1}}
+\newcommand{\legenda}[1]{\par\vspace{0.8mm}{\centering\usebeamerfont{caption}%
+  \color{placaGrafite}\itshape #1\par}}
+\newcommand{\fonte}[1]{\ifvmode\nointerlineskip\fi\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=base east,inner sep=0pt,text=placaGrafite,font=\usebeamerfont{fonte}]
+    at ([xshift=14.75cm,yshift=-8.30cm]current page.north west) {#1};
+  \end{tikzpicture}}
+
+\renewcommand{\UrlFont}{\ttfamily\color{placaAzulEscuro}}
+
+\newsavebox{\placaCaixaEncolher}
+\newlength{\placaLarguraEncolher}
+\newcommand{\placaEncolher}[2]{%
+  \sbox{\placaCaixaEncolher}{#2}%
+  \ifdim\wd\placaCaixaEncolher>#1\relax
+    \ifdim\dimexpr\wd\placaCaixaEncolher*3/4\relax>#1\relax
+      \setlength{\placaLarguraEncolher}{\dimexpr#1*4/3\relax}%
+      \scalebox{0.75}{\vsize=\maxdimen\relax\truncate{\placaLarguraEncolher}{#2}}%
+    \else
+      \resizebox{#1}{!}{\usebox{\placaCaixaEncolher}}%
+    \fi
+  \else
+    \usebox{\placaCaixaEncolher}%
+  \fi}

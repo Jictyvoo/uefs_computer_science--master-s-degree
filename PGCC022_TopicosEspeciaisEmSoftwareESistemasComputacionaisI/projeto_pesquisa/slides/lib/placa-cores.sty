@@ -1,0 +1,64 @@
+\ProvidesPackage{placa-cores}
+
+\providecommand{\placaVariante}{azul}
+
+\definecolor{placaTinta}{HTML}{1F2A30}
+\definecolor{placaGrafite}{HTML}{3A464D}
+\definecolor{placaCinza}{HTML}{6D6A63}
+\definecolor{placaAzul}{HTML}{3C7F99}
+\definecolor{placaAzulEscuro}{HTML}{1F5468}
+\definecolor{placaAzulClaro}{HTML}{8FBFD1}
+\definecolor{placaGelo}{HTML}{E3F0F4}
+\definecolor{placaPapel}{HTML}{FFE9B6}
+\definecolor{placaPapelClaro}{HTML}{FFF6DC}
+\definecolor{placaPapelEscuro}{HTML}{F2D58E}
+\definecolor{placaAmbar}{HTML}{F2B33D}
+\definecolor{placaAmbarClaro}{HTML}{FFD66E}
+\definecolor{placaVermelho}{HTML}{D65A5D}
+\definecolor{placaVermelhoEscuro}{HTML}{B0393C}
+\definecolor{placaVerde}{HTML}{4F8A3C}
+
+\definecolor{placaVerdeEscuro}{HTML}{3F7230}
+\definecolor{placaVermelhoClaro}{HTML}{FF9EA1}
+\definecolor{placaFundoVermelho}{HTML}{FBE5E1}
+\definecolor{placaFundoVerde}{HTML}{E4EFDA}
+\definecolor{placaFundoAzul}{HTML}{E3F0F4}
+\definecolor{placaSerigrafia}{HTML}{F1F7F9}
+\definecolor{placaRotulo}{HTML}{BCD9E3}
+\definecolor{placaTerminal}{HTML}{1F2A30}
+\definecolor{placaTerminalTopo}{HTML}{2D3C45}
+\definecolor{placaTerminalCinza}{HTML}{9DB0B8}
+\definecolor{placaCobre}{HTML}{F7DD9D}
+
+\def\placa@azul{azul}
+\def\placa@grafite{grafite}
+\ifx\placaVariante\placa@grafite
+  \definecolor{placaMascara}{HTML}{283034}
+  \definecolor{placaTrilha}{HTML}{3C484E}
+  \definecolor{placaAnel}{HTML}{64737A}
+  \definecolor{placaFuro}{HTML}{13181B}
+  \definecolor{placaIcone}{HTML}{8C9BA2}
+\else
+  \definecolor{placaMascara}{HTML}{295F78}
+  \definecolor{placaTrilha}{HTML}{3C7A94}
+  \definecolor{placaAnel}{HTML}{5B94AB}
+  \definecolor{placaFuro}{HTML}{1B4457}
+  \definecolor{placaIcone}{HTML}{7FB0C3}
+\fi
+
+\setbeamercolor{normal text}{fg=placaTinta,bg=placaPapel}
+\setbeamercolor{structure}{fg=placaAzulEscuro}
+\setbeamercolor{alerted text}{fg=placaVermelhoEscuro}
+\setbeamercolor{frametitle}{fg=placaSerigrafia}
+\setbeamercolor{framesubtitle}{fg=placaAmbarClaro}
+\setbeamercolor{title}{fg=placaSerigrafia}
+\setbeamercolor{subtitle}{fg=placaAzulEscuro}
+\setbeamercolor{author}{fg=placaTinta}
+\setbeamercolor{institute}{fg=placaCinza}
+\setbeamercolor{itemize item}{fg=placaAzul}
+\setbeamercolor{itemize subitem}{fg=placaCinza}
+\setbeamercolor{enumerate item}{fg=placaAzulEscuro}
+\setbeamercolor{enumerate subitem}{fg=placaCinza}
+\setbeamercolor{caption name}{fg=placaCinza}
+\setbeamercolor{section in toc}{fg=placaTinta}
+\setbeamercolor{section in toc shaded}{fg=placaCinza}

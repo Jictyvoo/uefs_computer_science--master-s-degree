@@ -1,0 +1,114 @@
+\ProvidesPackage{placa-capa}
+\RequirePackage{tikz}
+
+\newcommand{\placaPrograma}{}
+\newcommand{\programa}[1]{\renewcommand{\placaPrograma}{#1}}
+\newcommand{\placaCreditos}{}
+\newcommand{\creditos}[1]{\renewcommand{\placaCreditos}{#1}}
+
+\newsavebox{\placaCaixaCapa}
+\newlength{\placaAlturaCapa}
+\setlength{\placaAlturaCapa}{1.7cm}
+\newsavebox{\placaCaixaSubtitulo}
+\newlength{\placaAlturaSubtitulo}
+\setlength{\placaAlturaSubtitulo}{2cm}
+
+\newcommand{\placaComporCapa}[3]{%
+  \parbox[t]{14cm}{\raggedright
+    \hyphenpenalty=10000 \exhyphenpenalty=10000
+    {\usebeamerfont{#1}#2\usebeamercolor[fg]{#1}\placaTopo#3\placaBase\par}}}
+
+\newcommand{\placaCapaTitulo}[2]{%
+  \sbox{\placaCaixaCapa}{\placaComporCapa{#1}{}{#2}}%
+  \ifdim\dimexpr\ht\placaCaixaCapa+\dp\placaCaixaCapa\relax>\placaAlturaCapa
+    \sbox{\placaCaixaCapa}{\placaComporCapa{#1}{\fontsize{20}{23}\selectfont}{#2}}%
+    \ifdim\dimexpr\ht\placaCaixaCapa+\dp\placaCaixaCapa\relax>\placaAlturaCapa
+      \sbox{\placaCaixaCapa}{\placaComporCapa{#1}{\fontsize{16}{18.5}\selectfont}{#2}}%
+      \ifdim\dimexpr\ht\placaCaixaCapa+\dp\placaCaixaCapa\relax>\placaAlturaCapa
+        \sbox{\placaCaixaCapa}{\placaComporCapa{#1}{\fontsize{13}{15}\selectfont}{#2}}%
+      \fi
+    \fi
+  \fi
+  \usebox{\placaCaixaCapa}}
+
+\newcommand{\placaComporSubtitulo}[1]{%
+  \parbox[t]{9cm}{\raggedright
+    \hyphenpenalty=10000 \exhyphenpenalty=10000
+    {\usebeamerfont{subtitle}#1\usebeamercolor[fg]{subtitle}\insertsubtitle\par}}}
+
+\newcommand{\placaCapaSubtitulo}{%
+  \sbox{\placaCaixaSubtitulo}{\placaComporSubtitulo{}}%
+  \ifdim\dimexpr\ht\placaCaixaSubtitulo+\dp\placaCaixaSubtitulo\relax>\placaAlturaSubtitulo
+    \sbox{\placaCaixaSubtitulo}{\placaComporSubtitulo{\fontsize{12}{14}\selectfont}}%
+  \fi
+  \usebox{\placaCaixaSubtitulo}}
+
+\newcommand{\placaChip}{%
+  \node[anchor=center,align=center,text width=3.7cm,inner sep=0pt,
+    text=placaSerigrafia,font=\usebeamerfont{chip}]
+    at ([xshift=12.5cm,yshift=-5.4cm]current page.north west) {\placaPrograma};%
+}
+
+\newcommand{\placaRodapeData}{%
+  \node[anchor=base east,inner sep=0pt,text=placaGelo,font=\usebeamerfont{rodape}]
+    at ([xshift=15cm,yshift=-8.84cm]current page.north west) {\insertdate};%
+}
+
+\newcommand{\placaCreditosCapa}{%
+  \node[anchor=south west,inner sep=0pt,text width=9cm,text=placaGrafite,align=left,
+    font=\usebeamerfont{creditos}]
+    at ([xshift=1cm,yshift=-8.12cm]current page.north west) {\placaCreditos};%
+}
+
+\defbeamertemplate*{title page}{placa}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=west,inner sep=0pt]
+      at ([xshift=1cm,yshift=-1.12cm]current page.north west)
+      {\placaCapaTitulo{title}{\inserttitle}};
+    \node[anchor=north west,inner sep=0pt]
+      at ([xshift=1cm,yshift=-2.7cm]current page.north west)
+      {\placaCapaSubtitulo};
+    \node[anchor=north west,inner sep=0pt,text width=9cm,align=left]
+      at ([xshift=1cm,yshift=-4.7cm]current page.north west)
+      {{\usebeamerfont{author}\usebeamercolor[fg]{author}\insertauthor\par}
+       \vspace{1.2mm}
+       {\usebeamerfont{institute}\usebeamercolor[fg]{institute}\insertinstitute\par}};
+    \placaChip
+    \placaCreditosCapa
+    \placaRodape
+    \placaRodapeData
+  \end{tikzpicture}%
+}
+\setbeamertemplate{title page}[placa]
+
+\newcommand{\capa}{%
+  \begingroup
+  \setbeamertemplate{background canvas}{\placaFundoCapa}%
+  \begin{frame}[plain,noframenumbering]\titlepage\end{frame}%
+  \endgroup
+}
+
+\newcommand{\encerramento}[1]{%
+  \begingroup
+  \setbeamertemplate{background canvas}{\placaFundoEncerramento}%
+  \begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=west,inner sep=0pt]
+        at ([xshift=1cm,yshift=-1.12cm]current page.north west)
+        {\placaCapaTitulo{frametitle}{\insertshorttitle}};
+      \node[anchor=north west,inner sep=0pt,text width=9cm,align=left,text=placaTinta,
+        font=\usebeamerfont{secao}]
+        at ([xshift=1cm,yshift=-2.9cm]current page.north west) {#1};
+      \node[anchor=north west,inner sep=0pt,text width=9cm,align=left]
+        at ([xshift=1cm,yshift=-4.7cm]current page.north west)
+        {{\usebeamerfont{author}\usebeamercolor[fg]{author}\insertauthor\par}
+         \vspace{1.2mm}
+         {\usebeamerfont{institute}\usebeamercolor[fg]{institute}\insertinstitute\par}};
+      \placaChip
+      \placaCreditosCapa
+      \placaRodape
+      \placaRodapeData
+    \end{tikzpicture}
+  \end{frame}%
+  \endgroup
+}

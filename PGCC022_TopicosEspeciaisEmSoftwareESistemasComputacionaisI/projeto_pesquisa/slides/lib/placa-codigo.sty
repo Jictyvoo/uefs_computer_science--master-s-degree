@@ -1,0 +1,104 @@
+\ProvidesPackage{placa-codigo}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{listings}
+\DeclareTextSymbol{\textasciigrave}{T1}{0}
+
+\newsavebox{\placaQuebra}
+\AtBeginDocument{\sbox{\placaQuebra}{\scriptsize\textcolor{placaAmbarClaro}{$\hookrightarrow$}}}
+
+\newcommand{\placaCodigoTam}{\scriptsize}
+
+\lstdefinelanguage{JavaScript}{
+  morekeywords={async,await,break,case,catch,class,const,continue,default,
+    delete,do,else,export,extends,false,finally,for,from,function,if,import,
+    in,instanceof,let,new,null,of,return,super,switch,this,throw,true,try,
+    typeof,undefined,var,void,while,yield},
+  sensitive=true,
+  morecomment=[l]{//},morecomment=[s]{/*}{*/},
+  morestring=[b]',morestring=[b]",morestring=[b]`}
+\lstdefinelanguage{Svelte}{
+  morekeywords={as,async,await,break,case,catch,const,continue,default,each,
+    else,export,false,for,from,function,if,import,let,new,null,return,switch,
+    then,true,try,typeof,undefined,var,while,\$state,\$derived,\$effect,\$props},
+  alsoletter={\$},sensitive=true,
+  morecomment=[l]{//},morecomment=[s]{/*}{*/},morecomment=[s]{<!--}{-->},
+  morestring=[b]',morestring=[b]",morestring=[b]`}
+\lstdefinelanguage{texto}{}
+
+\lstdefinestyle{placa}{
+  basicstyle=\ttfamily\placaCodigoTam,
+  keywordstyle=\color{placaAzulClaro}\bfseries,
+  commentstyle=\color{placaTerminalCinza}\itshape,
+  stringstyle=\color{placaAmbarClaro},
+  numbers=none,columns=fullflexible,keepspaces=true,
+  showstringspaces=false,upquote=true,tabsize=2,
+  aboveskip=0pt,belowskip=0pt,
+  breaklines=true,breakatwhitespace=true,
+  postbreak=\mbox{\usebox{\placaQuebra}\space},
+  literate={^^c3^^80}{{\char"C0}}1 {^^c3^^81}{{\char"C1}}1
+           {^^c3^^82}{{\char"C2}}1 {^^c3^^83}{{\char"C3}}1
+           {^^c3^^84}{{\char"C4}}1 {^^c3^^85}{{\char"C5}}1
+           {^^c3^^86}{{\char"C6}}1 {^^c3^^87}{{\char"C7}}1
+           {^^c3^^88}{{\char"C8}}1 {^^c3^^89}{{\char"C9}}1
+           {^^c3^^8a}{{\char"CA}}1 {^^c3^^8b}{{\char"CB}}1
+           {^^c3^^8c}{{\char"CC}}1 {^^c3^^8d}{{\char"CD}}1
+           {^^c3^^8e}{{\char"CE}}1 {^^c3^^8f}{{\char"CF}}1
+           {^^c3^^90}{{\char"D0}}1 {^^c3^^91}{{\char"D1}}1
+           {^^c3^^92}{{\char"D2}}1 {^^c3^^93}{{\char"D3}}1
+           {^^c3^^94}{{\char"D4}}1 {^^c3^^95}{{\char"D5}}1
+           {^^c3^^96}{{\char"D6}}1 {^^c3^^97}{{\texttimes}}1
+           {^^c3^^98}{{\char"D8}}1 {^^c3^^99}{{\char"D9}}1
+           {^^c3^^9a}{{\char"DA}}1 {^^c3^^9b}{{\char"DB}}1
+           {^^c3^^9c}{{\char"DC}}1 {^^c3^^9d}{{\char"DD}}1
+           {^^c3^^9e}{{\char"DE}}1 {^^c3^^9f}{{\ss}}1 {^^c3^^a0}{{\char"E0}}1
+           {^^c3^^a1}{{\char"E1}}1 {^^c3^^a2}{{\char"E2}}1
+           {^^c3^^a3}{{\char"E3}}1 {^^c3^^a4}{{\char"E4}}1
+           {^^c3^^a5}{{\char"E5}}1 {^^c3^^a6}{{\char"E6}}1
+           {^^c3^^a7}{{\char"E7}}1 {^^c3^^a8}{{\char"E8}}1
+           {^^c3^^a9}{{\char"E9}}1 {^^c3^^aa}{{\char"EA}}1
+           {^^c3^^ab}{{\char"EB}}1 {^^c3^^ac}{{\char"EC}}1
+           {^^c3^^ad}{{\char"ED}}1 {^^c3^^ae}{{\char"EE}}1
+           {^^c3^^af}{{\char"EF}}1 {^^c3^^b0}{{\char"F0}}1
+           {^^c3^^b1}{{\char"F1}}1 {^^c3^^b2}{{\char"F2}}1
+           {^^c3^^b3}{{\char"F3}}1 {^^c3^^b4}{{\char"F4}}1
+           {^^c3^^b5}{{\char"F5}}1 {^^c3^^b6}{{\char"F6}}1
+           {^^c3^^b7}{{\textdiv}}1 {^^c3^^b8}{{\char"F8}}1
+           {^^c3^^b9}{{\char"F9}}1 {^^c3^^ba}{{\char"FA}}1
+           {^^c3^^bb}{{\char"FB}}1 {^^c3^^bc}{{\char"FC}}1
+           {^^c3^^bd}{{\char"FD}}1 {^^c3^^be}{{\char"FE}}1 {^^c3^^bf}{{\"y}}1
+           {^^e2^^80^^93}{{\textendash}}1 {^^e2^^80^^94}{{\textemdash}}1
+           {^^e2^^80^^98}{{\textquoteleft}}1
+           {^^e2^^80^^99}{{\textquoteright}}1
+           {^^e2^^80^^9c}{{\textquotedblleft}}1
+           {^^e2^^80^^9d}{{\textquotedblright}}1
+           {^^e2^^80^^a2}{{\textbullet}}1 {^^e2^^80^^a6}{{\textellipsis}}1
+           {^^e2^^86^^92}{{$\rightarrow$}}1
+           {^^c2^^b7}{{\textperiodcentered}}1 {^^c2^^ab}{{\guillemotleft}}1
+           {^^c2^^bb}{{\guillemotright}}1 {^^c2^^aa}{{\textordfeminine}}1
+           {^^c2^^ba}{{\textordmasculine}}1 {^^c2^^b0}{{\textdegree}}1,
+}
+\lstdefinestyle{placaRealce}{moredelim=[is][\color{placaVermelhoClaro}\bfseries]{@@}{@@}}
+\lstset{style=placa}
+
+\tcbset{
+  amplo/.style={before upper={\renewcommand{\placaCodigoTam}{\fontsize{9.5}{11.4}\selectfont}}},
+  compacto/.style={before upper={\renewcommand{\placaCodigoTam}{\fontsize{7.4}{8.8}\selectfont}}},
+  minimo/.style={before upper={\renewcommand{\placaCodigoTam}{\fontsize{7}{8.4}\selectfont}}},
+  go/.style={listing options={style=placa,language=Go,style=placaRealce}},
+  java/.style={listing options={style=placa,language=Java,style=placaRealce}},
+  html/.style={listing options={style=placa,language=HTML,style=placaRealce}},
+  javascript/.style={listing options={style=placa,language=JavaScript,style=placaRealce}},
+  svelte/.style={listing options={style=placa,language=Svelte,style=placaRealce}},
+  texto/.style={listing options={style=placa,language=texto,style=placaRealce}}}
+
+\newtcblisting{codigo}[2][]{enhanced,sharp corners,boxrule=0pt,frame hidden,
+  colback=placaTerminal,colupper=placaGelo,listing only,
+  listing options={style=placa,style=placaRealce},
+  boxsep=0pt,left=2.6mm,right=1.8mm,top=6mm,bottom=2.2mm,
+  before skip=1mm,after skip=1mm,
+  overlay={
+    \path let \p1=($(frame.north east)-(frame.north west)$) in
+      node[anchor=north west,inner sep=0pt,outer sep=0pt] at (frame.north west)
+      {\includesvg[width=\x1,height=4.4mm,distort]{lib/imagens/terminal-topo}};
+    \node[anchor=west,font=\ttfamily\fontsize{8}{9.6}\selectfont,text=placaTerminalCinza]
+      at ([xshift=8.6mm,yshift=-2.2mm]frame.north west) {#2};},#1}

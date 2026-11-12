@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16cm" height="9cm" viewBox="0 0 1600 900">
+<path d="M60,106 L240.89,106 L275.89,71 L649.11,71 L684.11,106 L960,106" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960" cy="106" r="4.2" fill="#3E4549"/>
+<circle cx="960" cy="106" r="1.6" fill="#283034"/>
+<path d="M60,117 L245.44,117 L280.44,82 L644.56,82 L679.56,117 L960,117" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960" cy="117" r="4.2" fill="#3E4549"/>
+<circle cx="960" cy="117" r="1.6" fill="#283034"/>
+<path d="M60,128 L250,128 L285,93 L640,93 L675,128 L960,128" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960" cy="128" r="4.2" fill="#3E4549"/>
+<circle cx="960" cy="128" r="1.6" fill="#283034"/>
+<path d="M60,139 L254.56,139 L289.56,104 L635.44,104 L670.44,139 L960,139" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960" cy="139" r="4.2" fill="#3E4549"/>
+<circle cx="960" cy="139" r="1.6" fill="#283034"/>
+<path d="M60,150 L259.11,150 L294.11,115 L630.89,115 L665.89,150 L960,150" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960" cy="150" r="4.2" fill="#3E4549"/>
+<circle cx="960" cy="150" r="1.6" fill="#283034"/>
+<path d="M1540,168.5 L1253.17,168.5 L1218.17,133.5 L980,133.5" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="980" cy="133.5" r="4.2" fill="#3E4549"/>
+<circle cx="980" cy="133.5" r="1.6" fill="#283034"/>
+<path d="M1540,157.5 L1257.72,157.5 L1222.72,122.5 L980,122.5" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="980" cy="122.5" r="4.2" fill="#3E4549"/>
+<circle cx="980" cy="122.5" r="1.6" fill="#283034"/>
+<path d="M1540,146.5 L1262.28,146.5 L1227.28,111.5 L980,111.5" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="980" cy="111.5" r="4.2" fill="#3E4549"/>
+<circle cx="980" cy="111.5" r="1.6" fill="#283034"/>
+<path d="M1540,135.5 L1266.83,135.5 L1231.83,100.5 L980,100.5" fill="none" stroke="#384043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="980" cy="100.5" r="4.2" fill="#3E4549"/>
+<circle cx="980" cy="100.5" r="1.6" fill="#283034"/>
+</svg>

@@ -1,0 +1,175 @@
+\ProvidesPackage{placa-secoes}
+\RequirePackage{tikz}
+
+\newsavebox{\placaCaixa}
+\newcommand{\placaAjustado}[5]{%
+  \sbox{\placaCaixa}{\parbox[t]{#1}{\raggedright\usebeamerfont{#3}#5}}%
+  \@for\placa@passo:=#4\do{%
+    \ifdim\dimexpr\ht\placaCaixa+\dp\placaCaixa\relax>#2\relax
+      \sbox{\placaCaixa}{\parbox[t]{#1}{\raggedright\usebeamerfont{#3}\placa@passo\selectfont#5}}%
+    \fi}%
+  \usebox{\placaCaixa}}
+
+\newcount\placaLinhas
+\newcommand{\placaLinhasFaixa}{2}
+\newcommand{\placaComporFaixa}[2]{%
+  \sbox{\placaCaixa}{\parbox[t]{14cm}{\raggedright\usebeamerfont{frametitle}#1%
+    \placaTopo#2\placaBase\par\global\placaLinhas=\prevgraf}}}
+\newcommand{\placaTentarFaixa}[1]{%
+  \placaComporFaixa{}{#1}%
+  \ifnum\placaLinhas>\placaLinhasFaixa\relax
+    \placaComporFaixa{\fontsize{14}{16.5}\selectfont}{#1}%
+    \ifnum\placaLinhas>\placaLinhasFaixa\relax
+      \placaComporFaixa{\fontsize{12}{14}\selectfont}{#1}%
+    \fi
+  \fi}
+\def\placa@palavra#1 #2\@nil{%
+  \let\placa@anterior\placa@feito
+  \ifx\placa@feito\@empty
+    \def\placa@feito{#1}%
+  \else
+    \expandafter\def\expandafter\placa@feito\expandafter{\placa@feito\space#1}%
+  \fi
+  \placaComporFaixa{\fontsize{12}{14}\selectfont}{\placa@feito\TruncateMarker}%
+  \ifnum\placaLinhas>\placaLinhasFaixa\relax
+    \let\placa@feito\placa@anterior
+  \else
+    \def\placa@resto{#2}%
+    \expandafter\placa@proxima
+  \fi}
+\def\placa@proxima{%
+  \ifx\placa@resto\@empty\else
+    \expandafter\placa@palavra\placa@resto\@nil
+  \fi}
+\newcommand{\placaCortarFaixa}[1]{%
+  \let\placa@feito\@empty
+  \expandafter\def\expandafter\placa@resto\expandafter{#1 }%
+  \placa@proxima
+  \placaComporFaixa{\fontsize{12}{14}\selectfont}{\placa@feito\TruncateMarker}}
+\newcommand{\placaFaixaTitulo}{%
+  \placaTentarFaixa{\secname}%
+  \ifnum\placaLinhas>\placaLinhasFaixa\relax
+    \placaTentarFaixa{\lastsection}%
+    \ifnum\placaLinhas>\placaLinhasFaixa\relax
+      \placaCortarFaixa{\lastsection}%
+    \fi
+  \fi
+  \usebox{\placaCaixa}}
+
+\newsavebox{\placaCaixaRotulo}
+\newlength{\placaLarguraRotulo}
+\setlength{\placaLarguraRotulo}{4.1cm}
+\newlength{\placaAlturaRotulo}
+\setlength{\placaAlturaRotulo}{0.6cm}
+\newcommand{\placaRotuloMapa}[1]{%
+  \sbox{\placaCaixaRotulo}{\usebeamerfont{mapa}#1}%
+  \ifdim\wd\placaCaixaRotulo>\placaLarguraRotulo
+    \sbox{\placaCaixaRotulo}{\parbox[c]{\placaLarguraRotulo}{\raggedright
+      \hyphenpenalty=10000 \exhyphenpenalty=10000
+      \usebeamerfont{mapa}\fontsize{7}{8}\selectfont\strut#1\strut}}%
+    \ifdim\dimexpr\ht\placaCaixaRotulo+\dp\placaCaixaRotulo\relax>\placaAlturaRotulo
+      \placaEncolher{\placaLarguraRotulo}{\usebeamerfont{mapa}#1}%
+    \else
+      \usebox{\placaCaixaRotulo}%
+    \fi
+  \else
+    \usebox{\placaCaixaRotulo}%
+  \fi}
+
+\newcommand{\placaTotalSecoes}{0}
+\newcommand{\placaSecaoDef}[2]{\expandafter\gdef\csname placaSecao@#1\endcsname{#2}}
+\AtEndDocument{\immediate\write\@auxout{\gdef\string\placaTotalSecoes{\the\c@section}}}
+
+\newcommand{\placaLed}[3]{%
+  \ifnum#3=\value{section}
+    \node[anchor=center,inner sep=0pt,outer sep=0pt] at (#1,#2)
+      {\includesvg[width=8.2mm,height=8.2mm]{lib/imagens/led-aceso}};
+  \else
+    \ifnum#3<\value{section}
+      \node[anchor=center,inner sep=0pt,outer sep=0pt] at (#1,#2)
+        {\includesvg[width=3.1mm,height=3.1mm]{lib/imagens/led-visitado}};
+    \else
+      \node[anchor=center,inner sep=0pt,outer sep=0pt] at (#1,#2)
+        {\includesvg[width=3.1mm,height=3.1mm]{lib/imagens/led-apagado}};
+    \fi
+  \fi}
+
+\newcommand{\placaMapa}{%
+  \ifnum\placaTotalSecoes>0
+    \pgfmathsetmacro{\placaPasso}{min(0.64,5.9/max(\placaTotalSecoes-1,1))}%
+    \pgfmathsetmacro{\placaYFim}{4.5+(\placaTotalSecoes-1)*\placaPasso/2+0.52}%
+    \node[anchor=north,inner sep=0pt,outer sep=0pt] at (9.85cm,-0.33cm)
+      {\includesvg[width=0.4mm,height=\dimexpr\placaYFim cm-0.33cm\relax,distort]
+        {lib/imagens/trilha-vertical}};
+    \node[anchor=center,inner sep=0pt,outer sep=0pt] at (9.85cm,-0.33cm)
+      {\includesvg[width=1.28mm,height=1.28mm]{lib/imagens/ponto-trilha}};
+    \node[anchor=center,inner sep=0pt,outer sep=0pt] at (9.85cm,-\placaYFim cm)
+      {\includesvg[width=1.28mm,height=1.28mm]{lib/imagens/ponto-trilha}};
+    \foreach \placaI in {1,...,\placaTotalSecoes}{%
+      \pgfmathsetmacro{\placaY}{4.5+(\placaI-(\placaTotalSecoes+1)/2)*\placaPasso}%
+      \node[anchor=east,inner sep=0pt,outer sep=0pt] at (10.4cm,-\placaY cm)
+        {\includesvg[width=5.5mm,height=0.4mm,distort]{lib/imagens/trilha-horizontal}};
+      \node[anchor=center,inner sep=0pt,outer sep=0pt] at (9.85cm,-\placaY cm)
+        {\includesvg[width=1.28mm,height=1.28mm]{lib/imagens/ponto-trilha}};
+      \placaLed{10.4cm}{-\placaY cm}{\placaI}%
+      \ifnum\placaI=\value{section}
+        \def\placaCorNumero{placaAmbarClaro}\def\placaCorRotulo{white}%
+      \else
+        \def\placaCorNumero{placaRotulo}\def\placaCorRotulo{placaRotulo}%
+      \fi
+      \node[anchor=west,inner sep=0pt,font=\usebeamerfont{mapa numero},text=\placaCorNumero]
+        at (10.78cm,-\placaY cm) {\strut\placaNumero{\placaI}};
+      \node[anchor=west,inner sep=0pt,text=\placaCorRotulo]
+        at (11.25cm,-\placaY cm)
+        {\strut\ifnum\placaI=\value{section}\bfseries\fi
+         \@ifundefined{placaSecao@\placaI}{}{\placaRotuloMapa{\csname placaSecao@\placaI\endcsname}}};
+    }%
+  \fi}
+
+\AtBeginSection[]{%
+  \protected@write\@auxout{}{\string\placaSecaoDef{\the\c@section}{\expandafter\unexpanded\expandafter{\lastsection}}}%
+  \begingroup
+  \setbeamertemplate{background canvas}{\placaFundoSecao}%
+  \begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=base west,inner sep=0pt,text=placaCinza,font=\usebeamerfont{rotulo}]
+        at ([xshift=1cm,yshift=-2.8cm]current page.north west) {se\c{c}\~ao};
+      \node[anchor=base west,inner sep=0pt,text=placaAzulEscuro,font=\usebeamerfont{numero}]
+        at ([xshift=1cm,yshift=-4.8cm]current page.north west)
+        {\placaNumero{\value{section}}};
+      \node[anchor=north west,inner sep=0pt,text=placaTinta]
+        at ([xshift=1cm,yshift=-5.3cm]current page.north west)
+        {\placaAjustado{7.9cm}{2.5cm}{secao}{{\fontsize{20}{23}},{\fontsize{16}{19}},{\fontsize{12}{14}}}{\secname}};
+      \begin{scope}[shift={(current page.north west)}]
+        \placaMapa
+      \end{scope}
+      \placaRodape
+      \placaRodapeData
+    \end{tikzpicture}
+  \end{frame}
+  \endgroup
+}
+
+\AtBeginSubsection[]{%
+  \begingroup
+  \setbeamertemplate{background canvas}{\placaFundoSubsecao}%
+  \begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=north west,inner sep=0pt,text=placaSerigrafia]
+        at ([xshift=1cm,yshift=-\placaTopoTitulo]current page.north west)
+        {\placaFaixaTitulo};
+      \node[anchor=base west,inner sep=0pt,text=placaCinza,font=\usebeamerfont{rotulo}]
+        at ([xshift=1cm,yshift=-3.3cm]current page.north west) {subse\c{c}\~ao};
+      \node[anchor=base west,inner sep=0pt,text=placaAzulEscuro,font=\usebeamerfont{subnumero}]
+        at ([xshift=1cm,yshift=-4.65cm]current page.north west)
+        {\placaNumero{\value{section}}.\number\value{subsection}};
+      \node[anchor=north west,inner sep=0pt,text=placaTinta]
+        at ([xshift=1cm,yshift=-5.1cm]current page.north west)
+        {\placaAjustado{13cm}{2.6cm}{subsecao}{{\fontsize{17}{20}},{\fontsize{14}{17}}}{\subsecname}};
+      \placaEtiquetaNo
+      \placaRodape
+      \placaRodapeData
+    \end{tikzpicture}
+  \end{frame}
+  \endgroup
+}

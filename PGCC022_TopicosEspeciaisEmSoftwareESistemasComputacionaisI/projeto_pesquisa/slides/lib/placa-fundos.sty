@@ -1,0 +1,40 @@
+\ProvidesPackage{placa-fundos}
+\RequirePackage{svg}
+\RequirePackage{tikz}
+
+\newcommand{\placaCamada}[1]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt]
+    at (current page.north west)
+    {\includesvg[width=\paperwidth,height=\paperheight]{lib/imagens/#1}};%
+}
+\newcommand{\placaFundoConteudo}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \placaCamada{\placaVariante-mascara}%
+    \placaCamada{\placaVariante-textura}%
+    \placaCamada{\placaVariante-conteudo}%
+    \placaCamada{painel}%
+    \placaCamada{pastilhas}%
+  \end{tikzpicture}%
+}
+\newcommand{\placaFundoCapa}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \placaCamada{\placaVariante-mascara}%
+    \placaCamada{\placaVariante-textura}%
+    \placaCamada{\placaVariante-conteudo}%
+    \placaCamada{painel}%
+    \placaCamada{pastilhas}%
+    \placaCamada{componentes-capa}%
+    \placaCamada{chip}%
+  \end{tikzpicture}%
+}
+\newcommand{\placaFundoSecao}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \placaCamada{\placaVariante-mascara}%
+    \placaCamada{\placaVariante-secao}%
+    \placaCamada{painel-secao}%
+    \placaCamada{pastilhas-secao}%
+    \placaCamada{componentes-secao}%
+  \end{tikzpicture}%
+}
+\newcommand{\placaFundoSubsecao}{\placaFundoConteudo}
+\newcommand{\placaFundoEncerramento}{\placaFundoCapa}
