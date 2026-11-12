@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <g font-family="Source Sans 3, Source Sans Pro, sans-serif" fill="#242323">
+    <rect x="4" y="5" width="594" height="414" rx="20" fill="#141315" fill-opacity=".08"/>
+    <rect x="0" y="0" width="594" height="414" rx="20" fill="#FCFAFB" stroke="#AA945B" stroke-width="3"/>
+    <text x="297" y="50" font-size="33" font-weight="700" text-anchor="middle">Dificuldades relatadas</text>
+    <text x="297" y="84" font-size="25" text-anchor="middle" fill="#596064">formulário final · n = 60 de 126 matriculados</text>
+    <text x="26" y="140" font-size="26" font-weight="600">Conciliar o projeto e outras atividades</text>
+    <rect x="26" y="154" width="450" height="30" rx="8" fill="#E5DFD6"/>
+    <rect x="26" y="154" width="418" height="30" rx="8" fill="#A6292D"/>
+    <text x="568" y="180" font-size="30" font-weight="700" text-anchor="end">93%</text>
+    <text x="26" y="226" font-size="26" font-weight="600">Equipe: comunicação e sincronização</text>
+    <rect x="26" y="240" width="450" height="30" rx="8" fill="#E5DFD6"/>
+    <rect x="26" y="240" width="292" height="30" rx="8" fill="#AA945B"/>
+    <text x="568" y="266" font-size="30" font-weight="700" text-anchor="end">65%</text>
+    <text x="26" y="312" font-size="26" font-weight="600">Tecnologias escolhidas eram desconhecidas</text>
+    <rect x="26" y="326" width="450" height="30" rx="8" fill="#E5DFD6"/>
+    <rect x="26" y="326" width="225" height="30" rx="8" fill="#AA945B"/>
+    <text x="568" y="352" font-size="30" font-weight="700" text-anchor="end">50%</text>
+    <text x="297" y="396" font-size="23" font-style="italic" text-anchor="middle" fill="#596064">Percentual dos respondentes; percepção autorrelatada.</text>
+  </g>
+</svg>

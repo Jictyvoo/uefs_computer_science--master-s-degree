@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="15" refY="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L18,9 L0,18 Z" fill="#596064"/></marker></defs>
+  <g font-family="Source Sans 3, sans-serif" text-anchor="middle" fill="#242323">
+    <rect x="25" y="42" width="335" height="260" rx="24" fill="#F7F4EA" stroke="#AA945B" stroke-width="4"/>
+    <text x="192" y="94" font-size="34" font-weight="700">1 · Percepção</text>
+    <text x="192" y="146" font-size="27"><tspan x="192">Formulários, relatos</tspan><tspan x="192" dy="34">e reflexões</tspan><tspan x="192" dy="40">“O que acharam?”</tspan></text>
+    <text x="192" y="276" font-size="25" fill="#596064">Mostra uso e opinião.</text>
+    <path d="M370 172 H418" stroke="#596064" stroke-width="5" marker-end="url(#arrow)"/>
+    <rect x="432" y="42" width="335" height="260" rx="24" fill="#F8F3F2" stroke="#A6292D" stroke-width="4"/>
+    <text x="599" y="94" font-size="34" font-weight="700">2 · Produto</text>
+    <text x="599" y="146" font-size="27"><tspan x="599">Código, artefatos</tspan><tspan x="599" dy="34">e nota de equipe</tspan><tspan x="599" dy="40">“O que foi entregue?”</tspan></text>
+    <text x="599" y="276" font-size="25" fill="#596064">Exige comparação válida.</text>
+    <path d="M777 172 H825" stroke="#596064" stroke-width="5" marker-end="url(#arrow)"/>
+    <rect x="839" y="42" width="335" height="260" rx="24" fill="#E8E1EC" stroke="#596064" stroke-width="4"/>
+    <text x="1006" y="94" font-size="34" font-weight="700">3 · Aprendizagem</text>
+    <text x="1006" y="146" font-size="27"><tspan x="1006">Explicar, reter,</tspan><tspan x="1006" dy="34">transferir</tspan><tspan x="1006" dy="40">“O que cada um sabe?”</tspan></text>
+    <text x="1006" y="276" font-size="25" fill="#596064">Medida individual e tardia.</text>
+    <rect x="205" y="324" width="790" height="50" rx="16" fill="#FFFFFF" stroke="#D8B5B2" stroke-width="2"/>
+    <text x="600" y="360" font-size="30" font-weight="700">Percepção ≠ produto ≠ aprendizagem.</text>
+  </g>
+</svg>

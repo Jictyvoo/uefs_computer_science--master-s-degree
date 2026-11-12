@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+  <defs>
+    <marker id="seta-596064-26" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="25" refY="13" orient="auto"><path d="M0,0 L26,13 L0,26 Z" fill="#596064"/></marker>
+    <marker id="seta-a6292d-26" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="25" refY="13" orient="auto"><path d="M0,0 L26,13 L0,26 Z" fill="#A6292D"/></marker>
+  </defs>
+  <g font-family="Source Sans 3, Source Sans Pro, sans-serif" fill="#242323">
+    <path d="M185.6 159.1 L304.4 94.9" fill="none" stroke="#596064" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-26)"/>
+    <text x="228.828" y="112.092" font-size="44" font-weight="700" text-anchor="middle" fill="#596064">2</text>
+    <path d="M455.6 94.9 L574.4 159.1" fill="none" stroke="#596064" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-26)"/>
+    <text x="531.172" y="112.092" font-size="44" font-weight="700" text-anchor="middle" fill="#596064">7</text>
+    <path d="M188.6 240.8 L301.4 299.2" fill="none" stroke="#A6292D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-a6292d-26)"/>
+    <text x="229.349" y="315.184" font-size="44" font-weight="700" text-anchor="middle" fill="#A6292D">5</text>
+    <path d="M458.6 299.2 L571.4 240.8" fill="none" stroke="#A6292D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-a6292d-26)"/>
+    <text x="530.651" y="315.184" font-size="44" font-weight="700" text-anchor="middle" fill="#A6292D">2</text>
+    <rect x="14" y="167" width="200" height="76" rx="38" fill="#141315" fill-opacity=".08"/>
+    <rect x="10" y="162" width="200" height="76" rx="38" fill="#FFFFFF" stroke="#242323" stroke-width="3"/>
+    <text x="110" y="207.92" font-size="36" font-weight="700" text-anchor="middle">Origem</text>
+    <rect x="284" y="21" width="200" height="76" rx="38" fill="#141315" fill-opacity=".08"/>
+    <rect x="280" y="16" width="200" height="76" rx="38" fill="#FFFFFF" stroke="#242323" stroke-width="3"/>
+    <text x="380" y="61.92" font-size="36" font-weight="700" text-anchor="middle">Ponto A</text>
+    <rect x="284" y="307" width="200" height="76" rx="38" fill="#141315" fill-opacity=".08"/>
+    <rect x="280" y="302" width="200" height="76" rx="38" fill="#FFFFFF" stroke="#242323" stroke-width="3"/>
+    <text x="380" y="347.92" font-size="36" font-weight="700" text-anchor="middle">Ponto B</text>
+    <rect x="554" y="167" width="200" height="76" rx="38" fill="#141315" fill-opacity=".08"/>
+    <rect x="550" y="162" width="200" height="76" rx="38" fill="#FFFFFF" stroke="#242323" stroke-width="3"/>
+    <text x="650" y="207.92" font-size="36" font-weight="700" text-anchor="middle">Destino</text>
+    <rect x="760" y="85" width="230" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="756" y="80" width="230" height="104" rx="16" fill="#FFFFFF" stroke="#596064" stroke-width="3"/>
+    <text x="871" y="115.42" font-size="30" font-weight="600" text-anchor="middle" fill="#596064">Rota A</text>
+    <text x="871" y="158.66" font-size="36" font-weight="700" text-anchor="middle" fill="#596064">2 + 7 = 9</text>
+    <rect x="760" y="221" width="230" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="756" y="216" width="230" height="104" rx="16" fill="#F8EEF0" stroke="#A6292D" stroke-width="4"/>
+    <text x="871" y="251.42" font-size="30" font-weight="700" text-anchor="middle" fill="#A6292D">Rota B</text>
+    <text x="871" y="294.66" font-size="36" font-weight="700" text-anchor="middle" fill="#A6292D">5 + 2 = 7</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+\begin{frame}{Estudantes usaram GenAI do requisito ao teste}
+  \framesubtitle{Wang et al. (2026): curso de Engenharia de Software com relatório de uso a cada marco}
+  \begin{center}
+    \includesvg[width=0.92\textwidth]{content/figuras/wang-ciclo-genai}
+  \end{center}
+  \fonte{Elaboração própria com base em Wang et al. (2026).}
+\end{frame}
+
+\begin{frame}{Explicar conceitos agradou; gerar código decepcionou}
+  \framesubtitle{Impressões das 18 equipes nos marcos 3 a 5 do projeto (Wang et al., 2026)}
+  \footnotesize
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.31\textwidth}
+      \begin{bloco}[Explicar · 14 equipes]
+        Maioria satisfeita: aprender linguagens, frameworks e bibliotecas novas.
+      \end{bloco}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{blocoocre}[Refinar · 17 equipes]
+        Opiniões mistas: ajuda a depurar e revisar textos, mas ignora o contexto da disciplina.
+      \end{blocoocre}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{bloco}[Gerar · 16 equipes]
+        Maioria insatisfeita: código incorreto, dependências obsoletas e difícil de depurar.
+      \end{bloco}
+    \end{column}
+  \end{columns}
+  \vspace{1.5mm}
+  \destaque{Dependência × nota:} sem correlação estatisticamente significativa entre a dependência autodeclarada de GenAI e a nota da equipe (testes de Spearman e Mann--Whitney).
+\end{frame}
+
+\begin{frame}{Sem especificação e decomposição, o código gerado não funcionou}
+  \framesubtitle{Estudo exploratório separado: dois monitores experientes recriam um projeto do curso}
+  \footnotesize
+  \begin{center}
+    \begin{tabular}{@{}cp{0.47\textwidth}lp{0.25\textwidth}@{}}
+      \toprule
+      & \textbf{Entrada para a ferramenta} & \textbf{Esforço} & \textbf{Resultado} \\
+      \midrule
+      1 & \raggedright Descrição do aplicativo & $\approx$1 h & \raggedright Inutilizável \tabularnewline
+      2 & \raggedright Funcionalidades e estrutura do código & $\approx$5 h & \raggedright Não compilou \tabularnewline
+      3 & \raggedright Casos de uso, regras, geração por funcionalidade & $\approx$25 + 55 h & \raggedright Erros e código inchado \tabularnewline
+      4 & \raggedright Cenário 3 + design detalhado, por componente & $\approx$25 + 15 h & \raggedright Funciona; testes incompletos \tabularnewline
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \begin{blocoocre}[Conclusão dos autores]
+    Requisitos, design, decomposição das tarefas e revisão de código continuam essenciais para obter código de qualidade.
+  \end{blocoocre}
+  \fonte{Wang et al. (2026), cenários 1 a 4.}
+\end{frame}
+
+\begin{frame}{Orienta o uso de GenAI, mas não mede aprendizagem}
+  \framesubtitle{Forças e limites do estudo de Wang et al. (2026)}
+  \footnotesize
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.44\textwidth}
+      \begin{bloco}[Forças do desenho]
+        \begin{itemize}
+          \item Relatório de uso obrigatório a cada marco, com penalidade por omissão.
+          \item Dupla codificação dos relatos.
+          \item Cenários exploratórios com esforço registrado.
+        \end{itemize}
+      \end{bloco}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+      \begin{blocoocre}[Limites da evidência]
+        \begin{itemize}
+          \item 18 equipes: os autores pedem cautela com os testes.
+          \item Dependência autodeclarada e nota da equipe; sem comparação nem medida individual.
+          \item Cenários feitos por dois monitores experientes, não por estudantes.
+        \end{itemize}
+      \end{blocoocre}
+    \end{column}
+  \end{columns}
+  \vspace{1.5mm}
+  \destaque{Implicação:} a tese de que GenAI ``não prejudica a aprendizagem'' se apoia em notas e relatos.
+\end{frame}

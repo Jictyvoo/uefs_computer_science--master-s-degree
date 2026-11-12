@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456">
+  <defs>
+    <marker id="seta-596064-18" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="17" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 Z" fill="#596064"/></marker>
+  </defs>
+  <g font-family="Source Sans 3, Source Sans Pro, sans-serif" fill="#242323">
+    <rect x="0" y="0" width="1194" height="62" rx="16" fill="#EFEAF1"/>
+    <text x="597" y="37.82" font-size="31" font-weight="600" text-anchor="middle">N = 69 · 18 equipes · projeto semestral de Engenharia de Software</text>
+    <rect x="4" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="0" y="92" width="170" height="104" rx="16" fill="#FFFFFF" stroke="#AA945B" stroke-width="2.5"/>
+    <text x="85" y="133.69" font-size="28" font-weight="700" text-anchor="middle">Requisitos</text>
+    <text x="85" y="167.02" font-size="27" text-anchor="middle" fill="#596064">casos de uso</text>
+    <path d="M176 144 H198" fill="none" stroke="#596064" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-18)"/>
+    <rect x="208" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="204" y="92" width="170" height="104" rx="16" fill="#FFFFFF" stroke="#AA945B" stroke-width="2.5"/>
+    <text x="289" y="133.69" font-size="28" font-weight="700" text-anchor="middle">Design</text>
+    <text x="289" y="167.02" font-size="27" text-anchor="middle" fill="#596064">arquitetura</text>
+    <path d="M380 144 H402" fill="none" stroke="#596064" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-18)"/>
+    <rect x="412" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="408" y="92" width="170" height="104" rx="16" fill="#FFFFFF" stroke="#AA945B" stroke-width="2.5"/>
+    <text x="493" y="133.69" font-size="28" font-weight="700" text-anchor="middle">Código</text>
+    <text x="493" y="167.02" font-size="27" text-anchor="middle" fill="#596064">integração</text>
+    <path d="M584 144 H606" fill="none" stroke="#596064" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-18)"/>
+    <rect x="616" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="612" y="92" width="170" height="104" rx="16" fill="#FFFFFF" stroke="#AA945B" stroke-width="2.5"/>
+    <text x="697" y="133.69" font-size="28" font-weight="700" text-anchor="middle">Testes</text>
+    <text x="697" y="167.02" font-size="27" text-anchor="middle" fill="#596064">revisão</text>
+    <path d="M788 144 H810" fill="none" stroke="#596064" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-18)"/>
+    <rect x="820" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="816" y="92" width="170" height="104" rx="16" fill="#FFFFFF" stroke="#AA945B" stroke-width="2.5"/>
+    <text x="901" y="133.69" font-size="28" font-weight="700" text-anchor="middle">Entrega</text>
+    <text x="901" y="167.02" font-size="27" text-anchor="middle" fill="#596064">final</text>
+    <path d="M992 144 H1014" fill="none" stroke="#596064" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#seta-596064-18)"/>
+    <rect x="1024" y="97" width="170" height="104" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="1020" y="92" width="170" height="104" rx="16" fill="#F8EEF0" stroke="#A6292D" stroke-width="4"/>
+    <text x="1105" y="133.69" font-size="28" font-weight="700" text-anchor="middle" fill="#A6292D">Produto</text>
+    <text x="1105" y="167.02" font-size="27" text-anchor="middle" fill="#596064">da equipe</text>
+    <path d="M85.0 204 V246" fill="none" stroke="#A6292D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+    <path d="M289.0 204 V246" fill="none" stroke="#A6292D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+    <path d="M493.0 204 V246" fill="none" stroke="#A6292D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+    <path d="M697.0 204 V246" fill="none" stroke="#A6292D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+    <path d="M85.0 246 H697.0" fill="none" stroke="#A6292D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+    <rect x="236" y="223" width="546" height="56" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="232" y="218" width="546" height="56" rx="16" fill="#F8EEF0" stroke="#A6292D" stroke-width="3"/>
+    <text x="505" y="252.38" font-size="29" font-weight="700" text-anchor="middle" fill="#A6292D">Uso de GenAI nos marcos 3 a 5</text>
+    <rect x="4" y="313" width="585" height="140" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="0" y="308" width="585" height="140" rx="16" fill="#FFFFFF" stroke="#596064" stroke-width="3"/>
+    <text x="292.5" y="348.66" font-size="31" font-weight="700" text-anchor="middle">Achados reportados</text>
+    <text x="292.5" y="387.99" font-size="28" text-anchor="middle" fill="#596064">uso amplo e satisfação mista;</text>
+    <text x="292.5" y="422.15" font-size="28" text-anchor="middle" fill="#596064">sem correlação significativa com a nota</text>
+    <rect x="613" y="313" width="585" height="140" rx="16" fill="#141315" fill-opacity=".08"/>
+    <rect x="609" y="308" width="585" height="140" rx="16" fill="#F7F2E7" stroke="#AA945B" stroke-width="3"/>
+    <text x="901.5" y="348.66" font-size="31" font-weight="700" text-anchor="middle">Limite da inferência</text>
+    <text x="901.5" y="387.99" font-size="28" text-anchor="middle" fill="#596064">sem grupo de comparação;</text>
+    <text x="901.5" y="422.15" font-size="28" text-anchor="middle" fill="#596064">sem medida individual de aprendizagem</text>
+  </g>
+</svg>

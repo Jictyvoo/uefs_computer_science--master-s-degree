@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <g font-family="Source Sans 3, Source Sans Pro, sans-serif" fill="#242323">
+    <rect x="4" y="5" width="594" height="414" rx="20" fill="#141315" fill-opacity=".08"/>
+    <rect x="0" y="0" width="594" height="414" rx="20" fill="#FCFAFB" stroke="#A6292D" stroke-width="3"/>
+    <text x="297" y="50" font-size="33" font-weight="700" text-anchor="middle">Nota média do projeto de equipe</text>
+    <text x="297" y="84" font-size="25" text-anchor="middle" fill="#596064">escala de 0 a 10 · uma barra por oferta</text>
+    <path d="M84 324 H566" fill="none" stroke="#596064" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="68" y="332" font-size="24" text-anchor="end" fill="#596064">0</text>
+    <path d="M84 229 H566" fill="none" stroke="#CFC8BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+    <text x="68" y="237" font-size="24" text-anchor="end" fill="#596064">5</text>
+    <path d="M84 134 H566" fill="none" stroke="#CFC8BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+    <text x="68" y="142" font-size="24" text-anchor="end" fill="#596064">10</text>
+    <rect x="107" y="168.2" width="76" height="155.8" rx="6" fill="#A6292D"/>
+    <text x="145" y="158.2" font-size="30" font-weight="700" text-anchor="middle">8,2</text>
+    <text x="145" y="356" font-size="25" font-weight="600" text-anchor="middle" fill="#596064">2020</text>
+    <rect x="227" y="166.3" width="76" height="157.7" rx="6" fill="#AA945B"/>
+    <text x="265" y="156.3" font-size="30" font-weight="700" text-anchor="middle">8,3</text>
+    <text x="265" y="356" font-size="25" font-weight="600" text-anchor="middle" fill="#596064">2021</text>
+    <rect x="347" y="160.6" width="76" height="163.4" rx="6" fill="#AA945B"/>
+    <text x="385" y="150.6" font-size="30" font-weight="700" text-anchor="middle">8,6</text>
+    <text x="385" y="356" font-size="25" font-weight="600" text-anchor="middle" fill="#596064">2022</text>
+    <rect x="467" y="164.4" width="76" height="159.6" rx="6" fill="#AA945B"/>
+    <text x="505" y="154.4" font-size="30" font-weight="700" text-anchor="middle">8,4</text>
+    <text x="505" y="356" font-size="25" font-weight="600" text-anchor="middle" fill="#596064">2023</text>
+    <text x="297" y="396" font-size="23" font-style="italic" text-anchor="middle" fill="#596064">Média de equipe; não mede aprendizagem individual.</text>
+  </g>
+</svg>
