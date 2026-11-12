@@ -1,0 +1,98 @@
+\documentclass[sigconf,nonacm]{acmart}
+
+\settopmatter{printacmref=false,printfolios=true}
+
+\usepackage[brazilian]{babel}
+
+\usepackage[T1]{fontenc}
+
+\renewcommand{\refname}{Referências}
+
+\title{LLMs e uma nova camada de abstração no ensino de programação}
+
+\author{João Victor Oliveira Couto}
+
+\affiliation{\institution{Universidade Estadual de Feira de Santana}\city{Feira de Santana}\country{Brasil}}
+
+\author{Alexandre Carneiro Ribeiro}
+
+\affiliation{\institution{Universidade Estadual de Feira de Santana}\city{Feira de Santana}\country{Brasil}}
+
+\renewcommand{\shortauthors}{Couto e Ribeiro}
+
+\acmConference[PGCC022]{Projeto de Pesquisa em Educação em Computação}{2026}{UEFS, Feira de Santana, Brasil}
+
+\begin{document}
+
+\begin{abstract}
+
+\textbf{1.} LLMs capazes de gerar código a partir de descrições em linguagem natural permitem investigar uma possível mudança no nível de abstração das tarefas de programação: parte do trabalho pode sair da implementação manual e concentrar-se em especificar, projetar e validar soluções. A analogia com a passagem de Assembly para linguagens de alto nível orienta a hipótese, mas não implica uma evolução linear nem o desaparecimento do conhecimento de programação. Este estudo examinará se e como um assistente de geração de código desloca as atividades realizadas por graduandos e quais fundamentos continuam necessários para compreender e modificar o resultado. Em um delineamento exploratório de métodos mistos, estudantes resolverão tarefas pareadas com e sem assistência. Serão comparados processo, funcionamento do programa e compreensão demonstrada em explicações, testes e modificações feitas sem IA. A análise permitirá avaliar a hipótese de deslocamento para atividades de maior abstração e discutir implicações delimitadas para o ensino, sem confundir código produzido com aprendizagem ou competência.
+
+\end{abstract}
+
+\maketitle
+
+\setcounter{section}{1}
+
+\section{Introdução}
+
+O desenvolvimento de software oferece diferentes níveis e formas de abstração. Assembly, C, Python, bibliotecas e frameworks coexistem; cada alternativa oculta alguns detalhes e exige outros conhecimentos. Por isso, a analogia Assembly-C ajuda a formular uma questão, mas não descreve uma substituição histórica simples. A hipótese deste projeto é que LLMs que geram código podem introduzir uma interface de nível mais alto entre o problema e a implementação: o estudante descreve uma solução e passa a dedicar mais esforço à decomposição, especificação, projeto e avaliação. Nesse cenário, a escrita convencional de código pode funcionar como uma camada de implementação mais baixa, sem se tornar dispensável.
+
+Essa hipótese não significa que saber programar perdeu valor. Para verificar se o programa atende aos requisitos, explicar seu comportamento, localizar defeitos e fazer alterações, ainda pode ser necessário compreender conceitos e estruturas de programação. Estudos recentes já investigam uso de IA por iniciantes, compreensão de código e formação de competências \cite{prather2024widening}\cite{rahe2025students}\cite{qiao2026faster}\cite{shen2026skill}. Os resultados mostram que produtividade e compreensão não são equivalentes. Há também experiências de IA em ensino de design e arquitetura e estudos de competências profissionais \cite{jackson2025design}\cite{cassee2026judgment}\cite{kam2025developers}.
+
+O problema de pesquisa é determinar se, em tarefas de graduação, a geração de código por LLM desloca o trabalho estudantil para atividades de maior abstração e quais conhecimentos convencionais continuam necessários. A proposta compara tarefas pareadas com e sem um assistente, observando diretamente atividades realizadas e compreensão demonstrada. Assim, a analogia histórica será examinada como hipótese sobre o trabalho e o ensino de programação, e não como afirmação de que uma camada substituiu as demais.
+
+\section{Objetivo e Questões de Pesquisa}
+
+\textbf{Objetivo geral.} Examinar se e como o uso de um LLM para gerar código desloca as atividades de estudantes de graduação da implementação manual para a especificação, o projeto e a validação, identificando os conhecimentos de programação necessários para compreender e modificar os resultados.
+
+\textbf{Pergunta de pesquisa.} Em tarefas de programação na graduação, em que medida o uso de LLMs desloca o trabalho da implementação manual para a especificação, o projeto e a validação, e quais fundamentos de programação continuam necessários para compreender e modificar o código gerado?
+
+\textbf{Objetivos específicos.} (1) Comparar atividades e decisões realizadas nas condições com e sem assistência; (2) avaliar funcionamento, compreensão, explicação e modificação independente do código; (3) discutir o que os resultados indicam sobre o lugar dos fundamentos de programação no ensino.
+
+\textbf{Hipótese de trabalho.} Com a geração de código por LLM, parte do esforço tende a migrar da escrita direta para atividades de maior abstração, como decompor o problema, especificar restrições e avaliar a solução. A escrita convencional pode, então, ocupar uma camada de implementação abaixo da especificação e avaliação, por analogia funcional - não histórica - com níveis de linguagens. Ela ainda pode ser necessária para interpretar, testar e alterar o código. A hipótese será examinada pelos dados e poderá ser refutada ou qualificada.
+
+\section{Contribuições Esperadas}
+
+O estudo produzirá: (1) evidência situada sobre a distribuição do trabalho entre especificação, projeto, implementação e validação; (2) uma análise conjunta da correção do programa e da compreensão demonstrada pelo estudante; e (3) implicações pedagógicas iniciais sobre como articular fundamentos de programação com atividades de especificação e avaliação de código gerado. As conclusões serão delimitadas à turma, às tarefas e à ferramenta estudadas.
+
+\section{Fundamentos}
+
+\subsection{Abstração e evolução das ferramentas}
+Abstrações permitem expressar soluções sem lidar diretamente com todos os detalhes da execução. A passagem entre Assembly, C e Python não é uma escada de substituição: linguagens diferentes coexistem e mantêm usos distintos. Neste projeto, a analogia serve para perguntar se LLMs acrescentam uma interface de nível mais alto entre intenção e código, deslocando atividades sem eliminar camadas anteriores.
+
+\subsection{Tipos de ferramenta baseada em LLM}
+Ferramentas de completação de código, assistentes conversacionais e agentes autônomos diferem em interface e autonomia. O estudo focaliza um assistente capaz de gerar e revisar trechos de código a partir de uma descrição, sem execução autônoma de tarefas. Essa delimitação permite observar a contribuição do LLM sem confundi-la com a de um agente que controla o ambiente de desenvolvimento.
+
+\subsection{Competências de programação}
+O produto executável e a compreensão são dimensões diferentes. Para identificar onde ocorre o trabalho, a análise distinguirá (i) especificação e decomposição do problema, (ii) projeto da solução, (iii) construção e modificação de código e (iv) testes, explicação e validação. Estudos sobre programação iniciante e compreensão mostram que assistência pode facilitar a execução sem assegurar aprendizagem \cite{prather2024widening}\cite{qiao2026faster}. Portanto, o estudo medirá separadamente resultado funcional e capacidade de explicar e modificar o programa.
+
+\section{Metodologia}
+
+Será realizado um estudo exploratório de métodos mistos, com comparação intra-participantes. A turma prevista é de graduação em Computação ou Engenharia de Software na UEFS, condicionada ao acesso institucional; estima-se inicialmente 20-30 participantes, conforme o número de estudantes elegíveis.
+
+Cada participante resolverá duas tarefas equivalentes na mesma linguagem: uma sem LLM e outra com um assistente de geração de código. As versões das tarefas e a ordem das condições serão contrabalançadas. Um piloto verificará dificuldade e conteúdo. Ferramenta, modelo, tempo e documentação disponível serão padronizados. A comparação permite observar, no mesmo estudante, se o apoio desloca o esforço entre especificação, projeto, implementação e validação.
+
+Os dados incluirão experiência prévia, duração e etapas da atividade, versões do código, testes e resultado funcional. Após cada tarefa, o estudante explicará o programa e fará uma pequena alteração sem assistência. Uma rubrica avaliará decomposição, decisões de projeto, implementação, verificação, compreensão e capacidade de modificar o código. O foco da coleta é o processo de resolução e o conhecimento demonstrado.
+
+A análise quantitativa descreverá diferenças pareadas em tempo, funcionamento e compreensão. A análise qualitativa classificará episódios de trabalho nas quatro dimensões de abstração e examinará onde conceitos de programação foram mobilizados. Os pesquisadores codificarão uma amostra comum e resolverão divergências por discussão. A combinação dos resultados permitirá avaliar a hipótese sem reduzir a abstração a uma escala universal.
+
+A participação será voluntária, sem impacto em notas, com consentimento, pseudonimização e armazenamento restrito. A coleta dependerá das autorizações institucionais e éticas aplicáveis. Uma turma, tarefas curtas e uma ferramenta específica limitam a generalização e serão consideradas na interpretação.
+
+\section{Trabalhos Relacionados}
+
+Estudos de educação em computação já examinam como iniciantes usam assistentes e como a experiência prévia influencia o trabalho com código \cite{prather2024widening}\cite{rahe2025students}. Pesquisas com desenvolvedores também mostram que desempenho apoiado por IA pode divergir da compreensão demonstrada \cite{qiao2026faster} e que a aprendizagem depende do modo de uso \cite{shen2026skill}. Esses resultados justificam medir tanto o produto quanto as atividades e os conhecimentos mobilizados.
+
+Experiências em disciplinas de design e projetos de arquitetura ampliam a discussão para além da escrita de código \cite{jackson2025design}\cite{cassee2026judgment}. Estudos com profissionais descrevem competências necessárias no desenvolvimento apoiado por IA \cite{kam2025developers}. Em conjunto, essa literatura mostra que o campo já investiga aprendizagem, design e competências; a contribuição proposta é examinar explicitamente a hipótese de mudança do nível de abstração em tarefas de programação de graduandos, comparando atividade e compreensão com e sem geração de código. A revisão sistemática e a triagem registradas no plano de busca complementarão esse enquadramento.
+
+\section{Sumário/Conclusões}
+
+O estudo testa se a geração de código por LLM desloca o trabalho de graduandos da implementação manual para a especificação, o projeto e a validação. A comparação de tarefas com e sem assistência, acompanhada da explicação e modificação independente do código, permite observar esse possível deslocamento e verificar quais fundamentos permanecem necessários. A analogia com Assembly e linguagens de alto nível orienta a investigação, sem sugerir substituição histórica. Os resultados poderão apoiar decisões sobre o equilíbrio entre implementação, compreensão e avaliação de soluções no ensino de programação.
+
+\clearpage
+
+\bibliographystyle{ACM-Reference-Format}
+
+\bibliography{referencias}
+
+\end{document}
