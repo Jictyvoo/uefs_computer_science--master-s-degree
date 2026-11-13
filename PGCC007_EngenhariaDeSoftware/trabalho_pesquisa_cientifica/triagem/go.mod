@@ -1,0 +1,3 @@
+module PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem
+
+go 1.27
