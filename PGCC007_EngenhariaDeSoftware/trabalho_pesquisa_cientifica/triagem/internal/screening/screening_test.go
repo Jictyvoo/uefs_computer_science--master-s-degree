@@ -1,5 +1,7 @@
 package screening
 
+import "errors"
+
 func testCriteria() Criteria {
 	return Criteria{
 		Inclusion: []Criterion{{Code: "secondary-se", Label: "Estudo secundario em ES", Guidance: "include"}},
@@ -20,3 +22,5 @@ func rejected(code CriterionCode) Verdict {
 func accepted(confidence Confidence) Verdict {
 	return Verdict{Status: StatusAccepted, Confidence: confidence, Rationale: "motivo"}
 }
+
+var errFailingWriter = errors.New("write failed")

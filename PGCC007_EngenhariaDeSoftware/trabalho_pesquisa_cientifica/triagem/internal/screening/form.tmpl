@@ -1,0 +1,40 @@
+Screening of the article at spreadsheet row {{.Article.Row}} for a systematic
+literature review. The decision rests only on the metadata below.
+
+## Article
+- Title: {{.Article.Title}}
+- Authors: {{.Article.Authors}}
+- Year: {{.Article.Year}}
+- Venue: {{or .Article.Venue "-"}}
+- Publisher / source: {{or .Article.Publisher "-"}} / {{.Article.Source}}
+- Document type: {{or .Article.DocumentType "-"}}
+- Pages: {{or .Article.Pages "-"}}{{if .Article.PageCount}} ({{.Article.PageCount}} pages){{end}}
+- Language field: {{or .Article.Language "-"}}
+- DOI: {{or .Article.DOI "-"}}
+- URL: {{or .Article.URL "-"}}
+- Keywords: {{or .Article.AuthorKeywords .Article.Keywords "-"}}
+
+### Abstract
+{{or .Article.Abstract "(no abstract available)"}}
+
+## Inclusion criteria (all must hold to accept)
+{{range .Criteria.Inclusion}}- {{.Code}} "{{.Label}}": {{.Guidance}}
+{{end}}
+## Exclusion criteria (reject when any holds)
+When more than one applies, choose the FIRST one in this list.
+{{range .Criteria.Exclusion}}- {{.Code}} "{{.Label}}": {{.Guidance}}
+{{end}}{{if .IsExternal}}
+## Confidence
+- high: title/abstract state it explicitly.
+- medium: reasonable inference from the abstract.
+- low: the metadata is not enough to decide; the article goes back for review.
+
+## Answer
+Give the decision, the confidence and a one-sentence rationale in Portuguese
+naming the evidence, e.g. "Resumo descreve um mapeamento sistematico sobre testes.".
+The decision is "accepted", or the code of the exclusion criterion that applies.
+
+As one JSON object:
+
+{"decisao": "accepted|{{range $index, $criterion := .Criteria.Exclusion}}{{if $index}}|{{end}}{{$criterion.Code}}{{end}}", "confianca": "high|medium|low", "justificativa": "..."}
+{{end}}
