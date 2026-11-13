@@ -12,3 +12,11 @@ func testCriteria() Criteria {
 		},
 	}
 }
+
+func rejected(code CriterionCode) Verdict {
+	return Verdict{Status: StatusRejected, Criterion: code, Confidence: ConfidenceHigh, Rationale: "motivo"}
+}
+
+func accepted(confidence Confidence) Verdict {
+	return Verdict{Status: StatusAccepted, Confidence: confidence, Rationale: "motivo"}
+}
