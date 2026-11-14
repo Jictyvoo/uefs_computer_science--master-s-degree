@@ -1,7 +1,9 @@
 package main
 
 import (
+	"context"
 	"errors"
+	"io"
 	"os"
 	"path/filepath"
 	"strings"
@@ -43,8 +45,20 @@ func newFixture(t *testing.T) string {
 
 func runCommand(t *testing.T, configPath string, args ...string) (string, error) {
 	t.Helper()
+	return runWithInput(t, configPath, "", args...)
+}
+
+func runWithInput(t *testing.T, configPath, input string, args ...string) (string, error) {
+	t.Helper()
+	return runContext(context.Background(), t, configPath, strings.NewReader(input), args...)
+}
+
+func runContext(
+	ctx context.Context, t *testing.T, configPath string, stdin io.Reader, args ...string,
+) (string, error) {
+	t.Helper()
 	var output strings.Builder
-	err := run(append([]string{"-config", configPath}, args...), &output)
+	err := run(ctx, append([]string{"-config", configPath}, args...), stdin, &output)
 	return output.String(), err
 }
 
@@ -84,7 +98,7 @@ func TestRunMissingConfig(t *testing.T) {
 	t.Parallel()
 
 	var output strings.Builder
-	err := run([]string{"-config", filepath.Join(t.TempDir(), "absent.json"), "pending"}, &output)
+	err := run(context.Background(), []string{"-config", filepath.Join(t.TempDir(), "absent.json"), "pending"}, strings.NewReader(""), &output)
 	if !errors.Is(err, os.ErrNotExist) {
 		t.Fatalf("run() = %v, want not exist", err)
 	}

@@ -20,7 +20,7 @@ func (application app) record(args []string) error {
 	flags := flag.NewFlagSet("record", flag.ContinueOnError)
 	var input recordInput
 	flags.IntVar(&input.row, "row", 0, "spreadsheet row")
-	flags.StringVar(&input.role, "role", string(screening.RoleInitial), "initial | revision | rule | proposal | validation | consensus")
+	flags.StringVar(&input.role, "role", string(screening.RoleInitial), roleChoices)
 	flags.StringVar(&input.status, "status", "", "accepted | rejected")
 	flags.StringVar(&input.criterion, "criterion", "", "exclusion criterion code, only when rejected")
 	flags.StringVar(&input.confidence, "confidence", "", "high | medium | low")

@@ -9,6 +9,8 @@ go build -o bin/triagem ./cmd/triagem
 ./bin/triagem pending                         # linhas ainda sem decisão
 ./bin/triagem show                            # ficha do próximo artigo pendente
 ./bin/triagem show -row 3300                  # ficha de um artigo específico
+./bin/triagem screen -reviewer joao           # tela de triagem, artigo por artigo
+./bin/triagem screen -reviewer revisor-b -- ./revisor-externo
 ```
 
 ## Critérios
@@ -37,11 +39,103 @@ Parsifal.
 - `protocol` cobre protocolo ou desenho de revisão ainda não executada e
   resultados preliminares sem síntese.
 
+## Tela de triagem e revisor externo
+
+`screen` percorre as linhas sem decisão do papel escolhido (`-role`, padrão
+`initial`) e grava cada veredicto com o nome de `-reviewer`. `-row N` limita a
+sessão a uma linha. Os dois modos usam a mesma ficha e as mesmas perguntas:
+
+- sem comando, a tela mostra os metadados, o resumo e os critérios e pergunta a
+  decisão (aceito ou o critério de exclusão), a confiança e a justificativa; fim da
+  entrada encerra a sessão e mantém o que já foi gravado;
+- com um comando depois de `--`, cada ficha vai pela entrada padrão do comando,
+  acompanhada do formato da resposta, e a saída precisa terminar com um objeto JSON
+  com `decisao`, `confianca` e `justificativa`. `-timeout` limita cada execução
+  (padrão 15 minutos). Comando que falha, estoura o tempo ou não devolve uma resposta
+  válida deixa a linha pendente.
+
+Várias sessões podem rodar ao mesmo tempo: cada linha fica travada
+(`dados/decisoes/<linha>.lock`) enquanto está em revisão, e uma linha decidida por
+outra sessão é pulada. Se uma sessão for morta sem liberar a trava, apague o
+arquivo `.lock`. Ctrl-C, `SIGTERM` e `SIGHUP` encerram a sessão com código de saída
+diferente de zero depois do resumo.
+
+## Fluxo
+
+1. Cada artigo recebe um veredicto inicial pela tela de triagem ou por `record`
+   (status, critério, confiança e justificativa).
+2. Uma segunda passada, com critérios mais estritos, reavalia os veredictos de
+   confiança média e todos os aceitos e grava o resultado com `-role revision`,
+   sem apagar o veredicto anterior.
+3. `audit` cruza cada veredicto com sinais determinísticos extraídos dos metadados
+   (contagem de páginas, idioma por palavras funcionais, vocabulário de revisão e de
+   método no título e resumo, protocolo, parte empírica, capítulo de livro, ensino,
+   ausência de termos de ES) e grava `saida/auditoria.csv`. A saída lista as linhas
+   com conflito ainda não resolvidas na validação, que voltam para uma revisão
+   direcionada. `audit -apply` grava como `-role rule` as correções objetivas
+   (duplicado na planilha inteira por DOI ou título, idioma, 4 páginas ou menos).
+   Um conflito já reavaliado é marcado com `record -resolves <conflito>` e deixa de
+   aparecer na fila, mas continua em `auditoria.csv` (coluna `issues`).
+4. `review` lista as dúvidas (confiança baixa) e sorteia uma amostra reprodutível
+   (`-sample 8 -seed 1`) para validação, metade com aceitos.
+5. A validação é gravada sem apagar o veredicto anterior, pela tela
+   (`screen -role validation`) ou por `record`:
+   ```bash
+   ./bin/triagem record -row 3326 -role validation -status rejected -criterion not-se \
+     -reviewer joao -rationale "Foco em computacao quantica, nao em ES."
+   ```
+6. `compare -partner ../caminho/planilha-da-dupla.xlsx` cruza as decisões por DOI
+   (ou título) com as colunas `status` e `Critério de exclusão` da planilha da dupla
+   e imprime a concordância de status e o kappa de Cohen. Rótulos diferentes usados
+   pela dupla são mapeados pelos `aliases` de cada critério, e os nomes em
+   `reviewers` (`own` e `partner`) identificam cada lado nas colunas.
+   `saida/comparacao.csv` segue a aba de comparação da planilha de triagem em dupla:
+   status e critério de cada revisor, concordância de status e de critério,
+   situação (`OK`, `Consenso feito`, `Precisa consenso` ou `Aguardando` quando a
+   dupla não classificou o artigo) e status, critério e justificativa do consenso.
+   `saida/divergencias.csv` lista só os artigos em que a dupla discordou do status
+   ou do critério: linha, id no Parsifal, DOI, título, veredicto pré-consenso de
+   cada lado e veredicto final.
+7. A proposta de consenso é gravada com `-role proposal`, que não altera o
+   veredicto final. O consenso acordado é registrado com `-role consensus`; o
+   registro pré-consenso (inicial, revisão, regra e validação) permanece no arquivo
+   da linha.
+8. `export` gera:
+   - `saida/triagem.csv`: veredictos inicial, de revisão, de validação, de consenso,
+     pré-consenso e final;
+   - `saida/escolhas.csv`: decisão final de cada artigo com os metadados da planilha
+     (título, autores, ano, veículo, editora, páginas, DOI, URL, palavras-chave e
+     resumo), o id do artigo no Parsifal, o critério de exclusão e a justificativa;
+   - `saida/colunas_status_criterio.tsv`: 650 linhas com status, critério e comentário
+     finais, no formato das colunas Y:AA da planilha a partir da linha 3251.
+   O comentário é a justificativa registrada no Parsifal, ajustável com
+   `comment -row N -text "..."` ou `record -comment`.
+
+As decisões ficam em `dados/decisoes/<linha>.json`, uma por artigo, com o id do
+artigo no Parsifal (`parsifal_id`) e escrita atômica para permitir várias sessões
+em paralelo. A precedência é consenso, depois validação, depois regra, depois
+revisão, depois o veredicto inicial; a proposta fica fora dessa cadeia. Um arquivo
+com chaves que esta versão não conhece é recusado com erro e não é reescrito.
+
+Regras firmadas na validação e incorporadas aos critérios:
+
+- survey ou revisão (periódico ou conferência) cuja contribuição inteira é
+  sintetizar a literatura de um tema de ES conta como estudo secundário, mesmo sem
+  método declarado;
+- capítulo de livro com visão geral, protocolo de revisão, estudo misto (revisão e
+  entrevistas ou estudo de caso com peso semelhante) e revisão que apenas apoia
+  outra contribuição (proposta, tipificação, guia, framework) não são estudo
+  secundário;
+- ensino de programação ou de computação em geral, IA/ML (inclusive Green AI),
+  sistemas de informação, BPM, IHC/UX, governança de TI e adoção organizacional de
+  tecnologia, e governança, saúde ou negócio de ecossistemas de software não são
+  engenharia de software; desenvolvimento low-code é.
+
 ## Estrutura
 
-- `cmd/triagem`: CLI (comandos e configuração).
-- `internal/reviewer`: protocolo de revisão comum: ficha com perguntas e leitura
-  da resposta em JSON.
+- `cmd/triagem`: CLI (comandos, configuração e a sessão da tela de triagem).
+- `internal/reviewer`: protocolo de revisão comum: ficha com perguntas, tela no
+  terminal e comando externo (ficha pela entrada padrão, resposta em JSON).
 - `internal/screening`: artigo, critérios, veredictos, ficha, leitura da resposta,
   amostragem e exportação.
 - `internal/screening/concordance`: pareamento com a planilha da dupla, kappa de
@@ -49,7 +143,7 @@ Parsifal.
 - `internal/spreadsheet`: leitura do `.xlsx` (zip + XML) como iterador de linhas.
 - `internal/audit`: sinais determinísticos (regex e metadados), índice de
   duplicados e conflitos com os veredictos.
-- `internal/decisionstore`: persistência das decisões em JSON.
+- `internal/decisionstore`: persistência das decisões em JSON e trava por linha.
 - `planilhas`: planilha completa e o recorte `João-articles.xlsx` (linhas 3253 a 3900).
 
 Planilhas, decisões e as saídas em `saida/` ficam fora do repositório; os dados

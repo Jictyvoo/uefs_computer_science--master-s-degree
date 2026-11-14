@@ -11,6 +11,8 @@ import (
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/screening"
 )
 
+const roleChoices = "initial | revision | rule | proposal | validation | consensus"
+
 var (
 	ErrNothingPending     = errors.New("every row in range already has a decision")
 	ErrMissingConfidence  = errors.New("initial, revision, rule and proposal verdicts need a confidence")

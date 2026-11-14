@@ -1,6 +1,7 @@
 package main
 
 import (
+	"context"
 	"errors"
 	"flag"
 	"fmt"
@@ -8,7 +9,9 @@ import (
 	"iter"
 	"log/slog"
 	"os"
+	"os/signal"
 	"path/filepath"
+	"syscall"
 
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/decisionstore"
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/screening"
@@ -24,19 +27,26 @@ var (
 type app struct {
 	config config
 	store  decisionstore.Store
+	stdin  io.Reader
 	stdout io.Writer
 }
 
 func main() {
 	slog.SetDefault(slog.New(slog.NewTextHandler(os.Stderr, nil)))
-	err := run(os.Args[1:], os.Stdout)
+	ctx, stop := interruptContext(context.Background())
+	err := run(ctx, os.Args[1:], os.Stdin, os.Stdout)
+	stop()
 	if err != nil {
 		slog.Error("triagem failed", slog.String("error", err.Error()))
 		os.Exit(1)
 	}
 }
 
-func run(args []string, stdout io.Writer) error {
+func interruptContext(parent context.Context) (context.Context, context.CancelFunc) {
+	return signal.NotifyContext(parent, os.Interrupt, syscall.SIGTERM, syscall.SIGHUP)
+}
+
+func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) error {
 	global := flag.NewFlagSet("triagem", flag.ContinueOnError)
 	configPath := global.String("config", "config.json", "path to config.json")
 	if err := global.Parse(args); err != nil {
@@ -54,11 +64,12 @@ func run(args []string, stdout io.Writer) error {
 	if err != nil {
 		return err
 	}
-	application := app{config: loaded, store: store, stdout: stdout}
+	application := app{config: loaded, store: store, stdin: stdin, stdout: stdout}
 
 	handlers := map[string]func([]string) error{
 		"pending": application.pending,
 		"show":    application.show,
+		"screen":  func(rest []string) error { return application.screen(ctx, rest) },
 		"record":  application.record,
 		"review":  application.review,
 		"export":  application.export,
