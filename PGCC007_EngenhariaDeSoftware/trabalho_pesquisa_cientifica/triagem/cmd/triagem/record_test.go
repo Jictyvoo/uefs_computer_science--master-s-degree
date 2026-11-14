@@ -2,6 +2,7 @@ package main
 
 import (
 	"errors"
+	"slices"
 	"strings"
 	"testing"
 
@@ -67,5 +68,31 @@ func TestRecordKeepsEarlierVerdicts(t *testing.T) {
 	}
 	if !strings.Contains(output, "decided 1 of 3 rows") || !strings.Contains(output, "Rejected lang") {
 		t.Fatalf("export summary = %q", output)
+	}
+}
+
+func TestRecordCommentAndResolves(t *testing.T) {
+	t.Parallel()
+
+	configPath := newFixture(t)
+	steps := [][]string{
+		{
+			"record", "-row", "3", "-status", "accepted", "-confidence", "high", "-rationale", "a",
+			"-comment", " Mapeamento sistematico ", "-resolves", "missed-short, accepted-protocol,",
+		},
+		{"record", "-row", "3", "-status", "accepted", "-role", "proposal", "-confidence", "low", "-rationale", "b", "-resolves", "missed-short"},
+		{"comment", "-row", "3", "-text", "Revisao terciaria"},
+	}
+	for _, step := range steps {
+		if _, err := runCommand(t, configPath, step...); err != nil {
+			t.Fatalf("%v = %v", step, err)
+		}
+	}
+	record := readRecord(t, configPath, "3")
+	if record.Comment != "Revisao terciaria" || !slices.Equal(record.Resolved, []string{"missed-short", "accepted-protocol"}) {
+		t.Fatalf("record = %+v", record)
+	}
+	if record.Proposal.Confidence != screening.ConfidenceLow || record.Final().Rationale != "a" {
+		t.Fatalf("proposal leaked into final: %+v", record)
 	}
 }

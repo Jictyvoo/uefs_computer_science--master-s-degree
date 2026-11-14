@@ -63,6 +63,7 @@ func run(args []string, stdout io.Writer) error {
 		"review":  application.review,
 		"export":  application.export,
 		"compare": application.compare,
+		"audit":   application.audit,
 		"comment": application.comment,
 	}
 	handler, isKnown := handlers[global.Arg(0)]
