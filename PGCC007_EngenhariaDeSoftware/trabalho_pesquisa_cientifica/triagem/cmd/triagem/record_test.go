@@ -2,6 +2,7 @@ package main
 
 import (
 	"errors"
+	"strings"
 	"testing"
 
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/screening"
@@ -43,5 +44,28 @@ func TestRecordValidation(t *testing.T) {
 				t.Fatalf("record = %v, want %v", err, testCase.wantErr)
 			}
 		})
+	}
+}
+
+func TestRecordKeepsEarlierVerdicts(t *testing.T) {
+	t.Parallel()
+
+	configPath := newFixture(t)
+	steps := [][]string{
+		{"record", "-row", "4", "-status", "rejected", "-criterion", "not-secondary", "-confidence", "low", "-rationale", "a"},
+		{"record", "-row", "4", "-status", "accepted", "-role", "validation", "-rationale", "b"},
+		{"record", "-row", "4", "-status", "rejected", "-criterion", "lang", "-role", "consensus", "-rationale", "c"},
+	}
+	for _, step := range steps {
+		if _, err := runCommand(t, configPath, step...); err != nil {
+			t.Fatalf("%v = %v", step, err)
+		}
+	}
+	output, err := runCommand(t, configPath, "export")
+	if err != nil {
+		t.Fatalf("export = %v", err)
+	}
+	if !strings.Contains(output, "decided 1 of 3 rows") || !strings.Contains(output, "Rejected lang") {
+		t.Fatalf("export summary = %q", output)
 	}
 }

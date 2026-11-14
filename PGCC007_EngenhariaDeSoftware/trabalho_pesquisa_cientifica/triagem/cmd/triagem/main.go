@@ -60,6 +60,9 @@ func run(args []string, stdout io.Writer) error {
 		"pending": application.pending,
 		"show":    application.show,
 		"record":  application.record,
+		"review":  application.review,
+		"export":  application.export,
+		"compare": application.compare,
 		"comment": application.comment,
 	}
 	handler, isKnown := handlers[global.Arg(0)]
