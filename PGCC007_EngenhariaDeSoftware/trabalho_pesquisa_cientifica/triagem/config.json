@@ -1,0 +1,66 @@
+{
+  "spreadsheet": "planilhas/articles.xlsx",
+  "rows": {
+    "first": 3251,
+    "last": 3900
+  },
+  "decisions_dir": "dados/decisoes",
+  "output_dir": "saida",
+  "reviewers": {"own": "jictyvoo", "partner": "Daniel"},
+  "criteria": {
+    "inclusion": [
+      {
+        "code": "secondary-se",
+        "label": "Estudo secundário em Engenharia de Software",
+        "guidance": "The article is a secondary study whose main contribution is a review of existing literature, and its subject is clearly software engineering."
+      }
+    ],
+    "exclusion": [
+      {
+        "code": "duplicate",
+        "label": "Duplicado ou versão anterior",
+        "guidance": "The same study appears in another row (same DOI or same title), or this paper is an earlier or shorter version of a study already listed (for example a conference paper later extended in a journal). Keep the most complete version and reject the others."
+      },
+      {
+        "code": "lang",
+        "label": "Não está em inglês",
+        "guidance": "The paper is not written in English: title/abstract in another language, or the language/venue metadata says so."
+      },
+      {
+        "code": "short",
+        "label": "Artigo resumido (4 páginas)",
+        "guidance": "Short paper: the Pages field spans 4 pages or fewer. Decide only from the page count; never assume when pages are missing. Posters, extended abstracts or symposium papers with more pages go to the incomplete criterion instead.",
+        "aliases": [
+          "Artigos com 4 págias ou menos",
+          "Artigos com 4 páginas ou menos"
+        ]
+      },
+      {
+        "code": "incomplete",
+        "label": "Não é artigo completo",
+        "guidance": "Not a full research paper regardless of length: poster, extended abstract, doctoral or PhD symposium paper, keynote or invited talk summary, panel or workshop summary, editorial, preface, foreword, front or back matter. Overview or handbook chapters are not covered here; they fall under not-secondary."
+      },
+      {
+        "code": "protocol",
+        "label": "Protocolo ou revisão não concluída",
+        "guidance": "The paper presents the protocol or design of a review that has not been executed yet, or only preliminary results of an ongoing review without a synthesis. A completed review that merely describes its protocol is NOT excluded by this criterion."
+      },
+      {
+        "code": "not-secondary",
+        "label": "Não é um estudo secundário",
+        "guidance": "Not a secondary study. Secondary studies review existing literature as the main contribution: systematic literature review, systematic mapping, tertiary study, multivocal/grey literature review, scoping or rapid review, meta-analysis, and survey or review articles (journal or conference) whose whole contribution is synthesising the literature on a topic, even without a stated review method. Primary studies are NOT secondary: new technique/tool/model, experiment, case study, questionnaire or interview survey of people, position paper, tutorial or textbook-style chapter. Also NOT secondary: book or handbook chapters giving a state-of-the-art overview or narrative comparison; protocols of a review not yet done; mixed studies where a review and an empirical part (interviews, survey of people, case study) carry similar weight; and reviews that only support another main contribution (a proposal, typification, taxonomy built by the authors, guide, framework, criteria set, experiment).",
+        "aliases": [
+          "Não é uma estudo secundário"
+        ]
+      },
+      {
+        "code": "not-se",
+        "label": "Não é um tópico da engenharia de software",
+        "guidance": "The subject is outside software engineering. Software engineering covers how software is specified, designed, built, tested, verified, maintained, evolved and managed, plus the people, processes and tools doing it (low-code development included), and the education of software engineering itself. NOT SE: medicine, business, business process management, information systems and organisational studies, IT governance and organisational adoption of technology (e.g. cloud adoption), governance, health or business of software ecosystems, general computer science or programming education (teaching programming, CS curricula, generative AI in CS education), pure AI/ML including Green AI and research methodology of AI, HCI/UX/user interface topics, cybersecurity management, networks, hardware. Applying software in another domain is not SE unless the focus is the engineering of that software. When the link to SE is only plausible, reject.",
+        "aliases": [
+          "Não é da Engenharia de Software"
+        ]
+      }
+    ]
+  }
+}
