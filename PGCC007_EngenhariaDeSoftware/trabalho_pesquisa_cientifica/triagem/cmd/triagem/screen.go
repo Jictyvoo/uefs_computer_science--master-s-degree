@@ -7,11 +7,13 @@ import (
 	"strconv"
 	"strings"
 
+	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/decisionstore"
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/screening"
 )
 
 var (
 	ErrNothingPending     = errors.New("every row in range already has a decision")
+	ErrMissingConfidence  = errors.New("initial, revision, rule and proposal verdicts need a confidence")
 	ErrUnexpectedArgument = errors.New("unexpected positional argument")
 )
 
@@ -86,4 +88,27 @@ func (application app) show(args []string) error {
 		Article:  article,
 		Criteria: application.config.Criteria,
 	})
+}
+
+func (application app) saveVerdict(row int, role screening.Role, verdict screening.Verdict) error {
+	article, err := application.article(row)
+	if err != nil {
+		return err
+	}
+	return application.storeVerdict(article, role, verdict)
+}
+
+func (application app) storeVerdict(article screening.Article, role screening.Role, verdict screening.Verdict) error {
+	stored, err := application.store.Load(article.Row)
+	if err != nil && !errors.Is(err, decisionstore.ErrNotFound) {
+		return err
+	}
+	stored.Row, stored.DOI, stored.Title = article.Row, article.DOI, article.Title
+	if stored, err = stored.With(role, verdict); err != nil {
+		return err
+	}
+	if err = application.store.Save(stored); err != nil {
+		return err
+	}
+	return application.say("row %d: %s %s [%s]\n", article.Row, verdict.Status, verdict.Criterion, role)
 }

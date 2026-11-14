@@ -59,6 +59,8 @@ func run(args []string, stdout io.Writer) error {
 	handlers := map[string]func([]string) error{
 		"pending": application.pending,
 		"show":    application.show,
+		"record":  application.record,
+		"comment": application.comment,
 	}
 	handler, isKnown := handlers[global.Arg(0)]
 	if !isKnown {
