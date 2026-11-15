@@ -154,6 +154,8 @@ func (client *Client) send(ctx context.Context, build func() (*http.Request, err
 		return nil, nil, ErrNotAuthenticated
 	case response.StatusCode == http.StatusNotFound:
 		return nil, nil, ErrPageNotFound
+	case response.StatusCode == http.StatusBadRequest:
+		return nil, nil, ErrSaveRejected
 	case response.StatusCode != http.StatusOK:
 		return nil, nil, ErrUnexpectedStatus
 	}

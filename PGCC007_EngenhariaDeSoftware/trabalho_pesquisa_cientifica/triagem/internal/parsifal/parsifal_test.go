@@ -34,3 +34,12 @@ func newFakeClient(tb testing.TB, reviewPath string) (*parsifaltest.Server, *Cli
 	}
 	return server, client
 }
+
+func loggedIn(tb testing.TB) (*parsifaltest.Server, *Client) {
+	tb.Helper()
+	server, client := newFakeClient(tb, parsifaltest.ReviewPath)
+	if err := client.Login(tb.Context(), Credentials{SessionID: parsifaltest.SessionID}); err != nil {
+		tb.Fatalf("Login() = %v", err)
+	}
+	return server, client
+}

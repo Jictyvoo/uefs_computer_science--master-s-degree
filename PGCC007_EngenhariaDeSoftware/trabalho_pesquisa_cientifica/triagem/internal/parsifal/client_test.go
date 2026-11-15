@@ -83,3 +83,23 @@ func TestClientLogin(t *testing.T) {
 		})
 	}
 }
+
+func TestClientUnexpectedStatus(t *testing.T) {
+	t.Parallel()
+
+	_, client := loggedIn(t)
+	client.reviewID = "999"
+	if _, err := client.Studies(t.Context()); !errors.Is(err, ErrUnexpectedStatus) {
+		t.Fatalf("Studies() = %v, want %v", err, ErrUnexpectedStatus)
+	}
+}
+
+func TestClientSendError(t *testing.T) {
+	t.Parallel()
+
+	_, client := loggedIn(t)
+	client.base.Host = "invalid host"
+	if _, err := client.Studies(t.Context()); err == nil {
+		t.Fatal("Studies() = nil, want a request error")
+	}
+}
