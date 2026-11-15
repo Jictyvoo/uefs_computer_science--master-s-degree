@@ -2,7 +2,8 @@
 
 Triagem por título e resumo dos artigos das linhas 3251 a 3900 de
 `planilhas/articles.xlsx` (exportação do Parsifal). O intervalo, os caminhos e os
-critérios ficam em `config.json`.
+critérios ficam em `config.json`; a única dependência externa é
+`github.com/PuerkitoBio/goquery`, usada pelo envio ao Parsifal.
 
 ```bash
 go build -o bin/triagem ./cmd/triagem
@@ -131,11 +132,54 @@ Regras firmadas na validação e incorporadas aos critérios:
   tecnologia, e governança, saúde ou negócio de ecossistemas de software não são
   engenharia de software; desenvolvimento low-code é.
 
+## Envio ao Parsifal
+
+`cmd/parsifal` grava status, critério e comentário dos artigos de uma revisão do
+Parsifal a partir de um CSV, sem precisar do id de cada artigo. A ferramenta faz
+login como no navegador e envia o mesmo formulário da tela de estudos.
+
+```bash
+go build -o bin/parsifal ./cmd/parsifal
+export PARSIFAL_USERNAME="usuario-ou-email" PARSIFAL_PASSWORD="senha"
+./bin/parsifal -review https://parsif.al/<dono>/<revisao>/ -csv saida/escolhas.csv -report previa.csv
+./bin/parsifal -review https://parsif.al/<dono>/<revisao>/ -csv saida/escolhas.csv -apply
+```
+
+- Sem `-apply` nada é gravado: a saída mostra cada mudança prevista
+  (`would-update`) com o estado atual e o novo. Revise a prévia antes de aplicar.
+- As credenciais vêm só do ambiente. Em vez de usuário e senha, `PARSIFAL_SESSIONID`
+  aceita o cookie `sessionid` de uma sessão aberta no navegador.
+- Cada linha é localizada pelo id do Parsifal, quando a coluna existe e está
+  preenchida, ou pelo título sem diferença de caixa, acento e pontuação. Títulos
+  repetidos são desempatados pelo DOI; cópias marcadas como duplicadas são
+  ignoradas, exceto quando o status pedido é duplicado. Linha sem correspondência,
+  ambígua ou repetida não altera nada.
+- O status aceita `Accepted`, `Rejected`, `Duplicated` e `Unclassified` ou os
+  equivalentes em português (`Aceito`, `Rejeitado`, `Duplicado`, `Não classificado`,
+  também no feminino). O critério é o rótulo cadastrado no protocolo ou o seu id;
+  vazio, mantém o critério atual quando compatível com o status, ou usa o único
+  critério de inclusão para os aceitos. Comentário vazio preserva o existente.
+- As colunas padrão são as de `saida/escolhas.csv`. Para outra planilha, informe os
+  nomes das colunas (comparados sem diferença de caixa e acento); `-id-column ""`
+  força a busca por título:
+  ```bash
+  ./bin/parsifal -review https://parsif.al/<dono>/<revisao>/ -csv triagem.csv -delimiter ";" \
+    -id-column "" -title-column "Título" -doi-column "DOI" -status-column "Status final" \
+    -criterion-column "Critério de exclusão final" -comment-column "Justificativa"
+  ```
+- O resumo final conta as linhas por resultado: `updated`, `would-update`,
+  `unchanged`, `not-found`, `ambiguous`, `invalid` e `failed`. `-report` grava o
+  resultado de cada linha (linha, id, título, antes, depois e erro) em CSV.
+- Cada linha custa uma ou duas requisições; 650 linhas levam cerca de dois minutos.
+
 ## Estrutura
 
 - `cmd/triagem`: CLI (comandos, configuração e a sessão da tela de triagem).
+- `cmd/parsifal`: envio de um CSV de decisões ao Parsifal.
 - `internal/reviewer`: protocolo de revisão comum: ficha com perguntas, tela no
   terminal e comando externo (ficha pela entrada padrão, resposta em JSON).
+- `internal/parsifal`: cliente HTTP do Parsifal (login, artigos, formulário e
+  gravação), leitura do CSV e associação das linhas aos artigos da revisão.
 - `internal/screening`: artigo, critérios, veredictos, ficha, leitura da resposta,
   amostragem e exportação.
 - `internal/screening/concordance`: pareamento com a planilha da dupla, kappa de
