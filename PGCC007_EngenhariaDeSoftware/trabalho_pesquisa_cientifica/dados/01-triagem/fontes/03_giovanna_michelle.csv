@@ -1,0 +1,651 @@
+row,parsifal_id,title,doi,status,exclusion_criterion,justification,original_status,original_criterion
+651,,Dealing with missing values in software project datasets: A systematic mapping study,10.1007/978-3-319-33810-1_1,Accepted,,,Accepted,
+652,,A Systematic Review of Agent-Based Test Case Generation for Regression Testing,10.1007/s13369-017-2796-4,Accepted,,,Accepted,
+653,,Environmental factors influencing individual decisionmaking behavior in software projects: A systematic literature review,10.1145/2897586.2897589,Accepted,,,Accepted,
+654,,The need for multivocal literature reviews in software engineering: Complementing systematic literature reviews with grey literature,10.1145/2915970.2916008,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+655,,Do software startups innovate in the same way? A case survey study,,Accepted,,,Accepted,
+656,,Aggregating Empirical Evidence about the Benefits and Drawbacks of Software Reference Architectures,10.1109/ESEM.2015.7321184,Accepted,,,Accepted,
+657,,CEUR Workshop Proceedings,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+658,,Agile methodologies in software maintenance: A systematic review,,Accepted,,,Accepted,
+659,,Open source software evolution: A systematic literature review (part 2),10.4018/IJOSSP.2016010102,Accepted,,,Accepted,
+660,,A systematic literature review of literature reviews in software testing,10.1016/j.infsof.2016.09.002,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+661,,Crowdsourcing for requirements engineering: A simplified review,,Accepted,,,Accepted,
+662,,Motivators for adopting social computing in global software development: An empirical study,10.1002/smr.1872,Accepted,,,Accepted,
+663,,"Proceedings - International Conference of the Chilean Computer Science Society, SCCC",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+664,,Task Scheduling in Big Data Platforms: A Systematic Literature Review,10.1016/j.jss.2017.09.001,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+665,,A systematic mapping study on the combination of software architecture and agile development,10.1016/j.jss.2015.09.028,Accepted,,,Accepted,
+666,,Integrating evidence from systematic reviews with software engineering practice through evidence briefings,10.1145/2915970.2915973,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+667,,A classification and systematic review of product line feature model defects,10.1007/s11219-020-09522-1,Accepted,,,Accepted,
+668,,A qualitative study of DevOps usage in practice,10.1002/smr.1885,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+669,,Using experimental material management tools in experimental replication: A systematic mapping study,10.1007/978-3-319-73450-7_25,Accepted,,,Accepted,
+670,,"Agile software development challenges in implementation and adoption: Focusing on large and distributed settings - past experiences, emergent topics",10.4018/978-1-4666-9858-1.ch010,Accepted,,,Accepted,
+671,,Systematic literature review of vehicular traffic flow simulators,10.1109/OSSCOM.2015.7372687,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+672,,Quality assessment of systematic reviews in software engineering: A tertiary study,10.1145/2745802.2745815,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+673,,Agile and lean metrics associated with requirements engineering,10.1145/3143434.3143437,Accepted,,,Accepted,
+674,,A systematic mapping study on requirements scoping,10.1145/2915970.2915985,Accepted,,,Accepted,
+675,,Survey of software development effort estimation techniques,10.1145/3185089.3185140,Accepted,,,Accepted,
+676,,Systematic mapping study of missing values techniques in software engineering data,10.1109/SNPD.2015.7176280,Accepted,,,Accepted,
+677,,Systematic review: Cybersecurity risk taxonomy,10.1007/978-3-319-69341-5_13,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+678,,A systematic mapping study on success factors of implementing measurement processes in SMEs,10.1109/ICACS.2018.8333491,Accepted,,,Accepted,
+679,,"Continuous Integration, Delivery and Deployment: A Systematic Review on Approaches, Tools, Challenges and Practices",10.1109/ACCESS.2017.2685629,Accepted,,,Accepted,
+680,,Software engineering research in mexico: A systematic mapping study,10.14257/ijseia.2016.10.12.07,Accepted,,,Accepted,
+681,,A comparative study on linear combination rules for ensemble effort estimation,10.1109/SEAA.2017.11,Accepted,,,Accepted,
+682,,A conceptual framework of challenges and solutions for managing global software maintenance,10.1002/smr.1720,Accepted,,,Accepted,
+683,,Software product lines traceability: A systematic mapping study,10.1016/j.infsof.2016.12.004,Accepted,,,Accepted,
+684,,A systematic review of knowledge sharing challenges and practices in global software development,10.1016/j.ijinfomgt.2016.06.007,Accepted,,,Accepted,
+685,,Scholarly publication venue recommender systems: A systematic literature review,10.1108/DTA-08-2019-0135,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+686,,"Corrigendum to “CERSE-Catalog for empirical research in software engineering: A Systematic mapping study” (Information and Software Technology (2019) 105 (117–149), (S0950584917301118) (10.1016/j.infsof.2018.08.008))",10.1016/j.infsof.2019.03.011,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+687,,Multi-Objective Optimization Techniques for Software Refactoring: A Systematic Literature Review,10.1109/MACS48846.2019.9024773,Accepted,,,Accepted,
+688,,Reducing the effort for systematic reviews in software engineering,10.3233/DS-190019,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+689,,Continuous experimentation and the cyber–physical systems challenge: An overview of the literature and the industrial perspective,10.1016/j.jss.2020.110781,Accepted,,,Accepted,
+690,,"Proceedings of 16th Brazilian Symposium on Information Systems: “Information Systems on Digital Transformation and Innovation”, SBSI 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+691,,Reliability of search in systematic reviews: Towards a quality assessment framework for the automated-search strategy,10.1016/j.infsof.2018.02.002,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+692,,RETRACTED: A Systematic Analysis of Regression Test Case Selection: A Multi-Criteria-Based Approach,10.1155/2021/5834807,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+693,,Identification and prioritization of SLR search tool requirements: an SLR and a survey,10.1007/s10664-018-9626-5,Rejected,,,Rejected,
+694,,Knowledge management in human-computer interaction design: A mapping study,,Accepted,,,Accepted,
+695,,"Architecture, technologies and challenges for cyber-physical systems in industry 4.0: A systematic mapping study",10.1145/3239235.3239242,Accepted,,,Accepted,
+696,,Is Fragmentation a Threat to the Success of the Internet of Things?,10.1109/JIOT.2018.2863180,Accepted,,,Accepted,
+697,,A systematic mapping study on soft skills in software engineering,,Accepted,,,Accepted,
+698,,Survey on challenges and achievements in context-aware requirement modeling,10.1587/transinf.2019EDR0002,Accepted,,,Accepted,
+699,,What support do systematic reviews provide for evidence-informed teaching about software engineering practice?,10.37190/e-Inf200101,Rejected,,,Rejected,
+700,,A Tool-Based Perspective on Software Code Maintainability Metrics: A Systematic Literature Review,10.1155/2020/8840389,Accepted,,,Accepted,
+701,,Approaches for describing reference architectures: A systematic mapping study,,Accepted,,,Accepted,
+702,,SIOT-RIMM: Towards Secure IOT-Requirement Implementation Maturity Model,10.1145/3383219.3383286,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+703,,Stakeholder quantification and prioritisation research: A systematic literature review,10.1016/j.infsof.2018.05.008,Accepted,,,Accepted,
+704,,Systematic literature reviews in software engineering—enhancement of the study selection process using Cohen's Kappa statistic,10.1016/j.jss.2020.110657,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+705,,A Systematic Review on Software Architectures for IoT Systems and Future Direction to the Adoption of Microservices Architecture,10.1007/s42979-020-00359-w,Accepted,,,Accepted,
+706,,A systematic literature review on compliance requirements management of business processes,10.1007/s13198-020-00985-w,Accepted,,,Accepted,
+707,,A software tools catalogue to support the statistical process control on the software context,10.5220/0007759505100517,Accepted,,,Accepted,
+708,,A Systematic Mapping Study of Value-Based Software Engineering,10.1109/SEAA.2019.00067,Accepted,,,Accepted,
+709,,A ranking-based approach for supporting the initial selection of primary studies in a Systematic Literature Review,10.1109/CLEI47609.2019.235079,Rejected,,,Rejected,
+710,,Improving core topics discovery in semantic markup literature: A combined approach,10.1145/3378936.3378939,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+711,,Usability of chatbots: A systematic mapping study,10.18293/SEKE2019-029,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+712,,Intelligent software engineering in the context of agile software development: A systematic literature review,10.1016/j.infsof.2019.106241,Accepted,,,Accepted,
+713,,A systematic mapping study of infrastructure as code research,10.1016/j.infsof.2018.12.004,Accepted,,,Accepted,
+714,,Similarity-based analyses on software applications: A systematic literature review,10.1016/j.jss.2020.110669,Accepted,,,Accepted,
+715,,Reference Framework for Digital Twins within Cyber-Physical Systems,10.1109/SEsCPS.2019.00012,Accepted,,,Accepted,
+716,,Requirements Management Techniques and Tools in Small and Medium Enterprises (SMEs): A Systematic Review,10.1109/ROPEC48299.2019.9057050,Accepted,,,Accepted,
+717,,Definition of Indicators in the Execution of Educational Projects with Design Thinking Using the Systematic Literature Review,10.1109/FIE43999.2019.9028497,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+718,,"11th International Workshop on Software Engineering for Resilient Systems, SERENE 2019",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+719,,Modern code reviews - Preliminary results of a systematic mapping study,10.1145/3319008.3319354,Accepted,,,Accepted,
+720,,Deriving architectural models from requirements specifications: A systematic mapping study,10.1016/j.infsof.2019.01.004,Accepted,,,Accepted,
+721,,"Proceedings - 2018 ACM/IEEE 10th International Workshop on Modelling in Software Engineering, MiSE 2018",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+722,,Empirical study of software defect prediction: A systematic mapping,10.3390/sym11020212,Accepted,,,Accepted,
+723,,Critical factors in selection of offshore software maintenance outsourcing vendor: A systematic literature review,,Accepted,,,Accepted,
+724,,How machine learning has been applied in software engineering?,,Accepted,,,Accepted,
+725,,Agile practices for global software development vendors in the development of green and sustainable software,10.1002/smr.1964,Accepted,,,Accepted,
+726,,How do secondary studies in software engineering report automated searches? a preliminary analysis,10.1145/3210459.3210474,Accepted,,,Accepted,
+727,,Identification of quality characteristics in mobile applications,,Rejected,,,Rejected,
+728,,A Systematic-Oriented Process for Tool Selection: The Case of Green and Technical Debt Tools in Architecture Reconstruction,10.1007/978-3-030-64148-1_15,Accepted,,,Accepted,
+729,,A bibliometric assessment of software engineering scholars and institutions (2010–2017),10.1016/j.jss.2018.10.029,Accepted,,,Accepted,
+730,,Open Government Data: Analysing Benefits and Challenges,10.1109/UBMYK48245.2019.8965581,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+731,,What software reuse benefits have been transferred to the industry? A systematic mapping study,10.1016/j.infsof.2018.06.003,Accepted,,,Accepted,
+732,,Taking the emotional pulse of software engineering — A systematic literature review of empirical studies,10.1016/j.infsof.2019.08.002,Accepted,,,Accepted,
+733,,Practices of Energy Consumption for Sustainable Software Engineering,10.1109/IGCC.2018.8752151,Accepted,,,Accepted,
+734,,A systematic review of the application of maturity models in universities,10.3390/info11100466,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+735,,"Computational thinking: Enhancing STEAM and engineering education, from theory to practice",10.1002/cae.22382,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+736,,Software engineering process models for mobile app development: A systematic literature review,10.1016/j.jss.2018.08.028,Accepted,,,Accepted,
+737,,Visualizing Software Risks in Software Engineering Projects using Risk Sensitivity Analysis Approach,10.1088/1742-6596/1529/2/022074,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+738,,VISON: An ontology-based approach for software visualization tool discoverability,10.1109/VISSOFT.2019.00014,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+739,,Systematic review on evaluating planning process in agile development methods,10.12928/TELKOMNIKA.v18i6.16425,Accepted,,,Accepted,
+740,,A systematic literature review of machine learning techniques for software maintainability prediction,10.1016/j.infsof.2019.106214,Accepted,,,Accepted,
+741,,"Proceedings - 34th Brazilian Symposium on Software Engineering, SBES 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+742,,Secondary studies in the academic context: A systematic mapping and survey,10.1016/j.jss.2020.110734,Accepted,,,Accepted,
+743,,Architecting software for the Internet of Thing based systems,10.3390/fi11070153,Accepted,,,Accepted,
+744,,Enhanced safety and optimized cost for fire & gas detection system design using risk based approach methodology and computerized 3–dimenional fire & gas mapping software,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+745,,The effects of game-based learning in the acquisition of “soft skills” on undergraduate software engineering courses: A systematic literature review,10.1002/cae.22304,Accepted,,,Accepted,
+746,,Agile development in the cloud computing environment: A systematic review,10.1016/j.infsof.2018.06.014,Accepted,,,Accepted,
+747,,Developing model transformations: A systematic literature review,,Accepted,,,Accepted,
+748,,SZZ unleashed: An open implementation of the SZZ algorithm-featuring example usage in a study of just-in-time bug prediction for the jenkins project,10.1145/3340482.3342742,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+749,,Oracles of Bad Smells: A Systematic Literature Review,10.1145/3422392.3422415,Accepted,,,Accepted,
+750,,Use of Blockchain Smart Contracts in Software Engineering: A Systematic Mapping,10.1007/978-3-030-24308-1_27,Accepted,,,Accepted,
+751,,Digital transformation capability maturity model framework,10.1109/EDOC.2019.00016,Rejected,,,Rejected,
+752,,Layered obfuscation: a taxonomy of software obfuscation techniques for layered security,10.1186/s42400-020-00049-3,Accepted,,,Accepted,
+753,,The impact of controlled vocabularies on requirements engineering activities: A systematic mapping study,10.3390/app10217749,Accepted,,,Accepted,
+754,,An Evaluation of Knowledge Translation in Software Engineering,10.1109/ESEM.2019.8870165,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+755,,Landscaping systematic mapping studies in software engineering: A tertiary study,10.1016/j.jss.2018.12.018,Rejected,,,Rejected,
+756,,Investigation on test effort estimation of mobile applications: Systematic literature review and survey,10.1016/j.infsof.2019.02.003,Accepted,,,Accepted,
+757,,Proceedings of the 2020 European Symposium on Software Engineering. ESSE 2020,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+758,,Guidelines for evaluating bug-assignment research,10.1002/smr.2250,Rejected,,,Rejected,
+759,,Literature Review on Work-Based Learning,10.1109/FIE44824.2020.9274264,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+760,,Evaluating the planning process in agile development methods: A systematic literature review,10.21833/ijaas.2020.06.012,Accepted,,,Accepted,
+761,,Sustainable software engineering: A perspective of individual sustainability,10.18517/ijaseit.10.2.10190,Accepted,,,Accepted,
+762,,A Systematic Mapping Study driven by the margin of error,10.1016/j.jss.2018.06.078,Rejected,,,Rejected,
+763,,CERSE - Catalog for empirical research in software engineering: A Systematic mapping study,10.1016/j.infsof.2018.08.008,Accepted,,,Accepted,
+764,,Motivation and engagement factors of undergraduate students in computing: A systematic mapping study,10.1109/FIE.2018.8658384,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+765,,Clustering and Association Rules for Web Service Discovery and Recommendation: A Systematic Literature Review,10.1007/s42979-019-0026-8,Accepted,,,Accepted,
+766,,Software quality measurement in software engineering project: A systematic literature review,,Accepted,,,Accepted,
+767,,Requirement Elicitation for Bespoke Software Development: A Review Paper,10.1007/978-981-13-6052-7_70,Accepted,,,Accepted,
+768,,"End-user development, end-user programming and end-user software engineering: A systematic mapping study",10.1016/j.jss.2018.11.041,Accepted,,,Accepted,
+769,,Automatic code generation of user-centered serious games: A systematic literature review,10.1109/CONISOFT50191.2020.00039,Accepted,,,Accepted,
+770,,Testtdo: A top-domain software testing ontology,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+771,,Benchmarking psychosocial skills important for talent development,10.1002/cad.20318,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+772,,Data analytics maturity models: A systematic literature review,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+773,,A Systematic Literature Review on Regression Test Case Prioritization,10.14569/IJACSA.2021.0120929,Accepted,,,Accepted,
+774,,Gamification in Software Engineering: A Tertiary Study,10.1007/978-3-030-33547-2_10,Rejected,,,Rejected,
+775,,A systematic review on the code smell effect,10.1016/j.jss.2018.07.035,Accepted,,,Accepted,
+776,,What Do We Know about the Tools of Detecting Design Patterns?,10.1109/PIC.2018.8706318,Accepted,,,Accepted,
+777,,Non-functional requirements in model-driven development of service-oriented architectures,10.1016/j.scico.2018.08.001,Accepted,,,Accepted,
+778,,What should i document? A preliminary systematic mapping study into API documentation knowledge,10.1109/ESEM.2019.8870148,Accepted,,,Accepted,
+779,,What We Know about Testing Embedded Software,10.1109/MS.2018.2801541,Accepted,,,Accepted,
+780,,State of the art in hybrid strategies for context reasoning: A systematic literature review,10.1016/j.infsof.2019.01.010,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+781,,"NatVi - A Framework for Agile Software Development, Service-Oriented Architecture and Quality Assurance",10.1007/978-3-030-58817-5_33,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+782,,"2020 Turkish National Software Engineering Symposium, UYMS 2020 - Proceedings",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+783,,Tailored performance dashboards—an evaluation of the state of the art,10.7717/peerj-cs.625,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+784,,Gamification Strategies for Eliciting Software Requirements,10.1007/978-3-030-72660-7_44,Accepted,,,Accepted,
+785,,The Impact of Scope Creep on Project Success: An Empirical Investigation,10.1109/ACCESS.2020.3007098,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+786,,A study of existing use case extensions and experience: a systematic review,10.1080/23799927.2020.1815856,Accepted,,,Accepted,
+787,,The pains and gains of microservices: A Systematic grey literature review,10.1016/j.jss.2018.09.082,Accepted,,,Accepted,
+788,,"Proceedings - 46th Euromicro Conference on Software Engineering and Advanced Applications, SEAA 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+789,,Formal ontologies in information systems development: A systematic review,10.3390/info11020066,Accepted,,,Accepted,
+790,,Proceedings - International Conference on Software Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+791,,Meta-models for software quality and its evaluation: A systematic literature review,,Accepted,,,Accepted,
+792,,A critical appraisal tool for systematic literature reviews in software engineering,10.1016/j.infsof.2019.04.006,Rejected,,,Rejected,
+793,,Effort estimation in traditional and agile mobile application development & testing,10.11591/ijeecs.v12.i3.pp1265-1272,Accepted,,,Accepted,
+794,,Software architecture for mobile cloud computing systems,10.3390/fi11110238,Accepted,,,Accepted,
+795,,Team Formation in Software Engineering: A Systematic Mapping Study,10.1109/ACCESS.2020.3015017,Accepted,,,Accepted,
+796,,Methodologies and Trends in Multimedia Systems: A Systematic Literature Review,10.1007/978-3-030-21902-4_9,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+797,,Safety for mobile robotic system: A systematic mapping study from a software engineering perspective,10.1016/j.jss.2019.02.021,Accepted,,,Accepted,
+798,,Software-testing education: A systematic literature mapping,10.1016/j.jss.2020.110570,Accepted,,,Accepted,
+799,,Ehealth4MDD: A database of e-health systems for the prevention and treatment of depressive disorders,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+800,,Combining UML and ontology: An exploratory survey,10.1016/j.cosrev.2019.100223,Accepted,,,Accepted,
+801,,Extraction of useful information from unstructured data in software engineering: A systematic mapping,,Accepted,,,Accepted,
+802,,Practitioner's view of barriers to software outsourcing partnership formation: An empirical exploration,10.1002/smr.2233,Rejected,,,Rejected,
+803,,Third International Workshop on Experiences and Empirical Studies on Software Reuse (WEESR 2020),10.1145/3382025.3414949,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+804,,Knowledge sharing factors for modern code review to minimize software engineering waste,10.14569/ijacsa.2020.0110160,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+805,,Artificial intelligence in software test automation: A systematic literature review,,Accepted,,,Accepted,
+806,,The role of rapid reviews in supporting decision-making in software engineering practice,10.1145/3210459.3210462,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+807,,Towards code reviewer recommendation: A systematic review and mapping of the literature,,Accepted,,,Accepted,
+808,,Energy Efficiency in Robotics Software: A Systematic Literature Review,10.1145/3417113.3422997,Accepted,,,Accepted,
+809,,"Development, reuse, and repurposing of software artifacts in digital citizen science. Are we reinventing the wheel?",,Accepted,,,Accepted,
+810,,Software Engineering Research Community Viewpoints on Rapid Reviews,10.1109/ESEM.2019.8870144,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+811,,A systematic literature review on intelligent user interfaces: Preliminary results,10.1145/3366551.3370344,Accepted,,,Accepted,
+812,,"State of agile contracting in the software industry and the public sector, results of a systematic mapping of the literature",10.21533/pen.v9i4.2252,Accepted,,,Accepted,
+813,,Simulating resource management across the cloud-to-thing continuum: A survey and future directions,10.3390/FI12060095,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+814,,E-government inter-organizational integration: Types and success factors,10.1145/3378936.3378955,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+815,,Synthesizing qualitative research in software engineering: A critical review,10.1145/3180155.3180235,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+816,,Probabilistic modeling and simulation of vehicular cyber attacks: An application of the meta attack language,10.5220/0007247901750182,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+817,,Improvement of agile software development size & effort estimation methods,,Accepted,,,Accepted,
+818,,A Review of Ten Years of the Symposium on Search-Based Software Engineering,10.1007/978-3-030-27455-9_4,Accepted,,,Accepted,
+819,,Quest for the golden approach: An experimental evaluation of duplicate crowdtesting reports detection,10.1145/3382494.3410694,Rejected,,,Rejected,
+820,,Interplay of Machine Learning and Software Engineering for Quality Estimations,10.1109/CCCI49893.2020.9256507,Accepted,,,Accepted,
+821,,Factors Promoting Software Project Escalation: A Systematic Review,10.1109/CBI49978.2020.00037,Accepted,,,Accepted,
+822,,Practitioners' insights on machine-learning software engineering design patterns: A preliminary study,10.1109/ICSME46990.2020.00095,Rejected,,,Rejected,
+823,,Agile and quality: A systematic mapping study,10.1109/ICCSRE.2019.8807763,Accepted,,,Accepted,
+824,,Models@run.time: a guided tour of the state of the art and research challenges,10.1007/s10270-018-00712-x,Rejected,,,Rejected,
+825,,Quality of Service Evaluation of a Learning Management System using ISO/IEC 25011: A Prioritization Strategy,10.1109/CONISOFT50191.2020.00034,Rejected,,,Rejected,
+826,,Characterizing industry-academia collaborations in software engineering: evidence from 101 projects,10.1007/s10664-019-09711-y,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+827,,A systematic mapping of translation-enabling technologies for sign languages,10.3390/electronics8091047,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+828,,Quizzes (As a Tool for Self-Regulated Learning) in Software Engineering Education,10.1109/CSEET49119.2020.9206235,Accepted,,,Accepted,
+829,,Analytic Hierarchy Process of Selection in Version Control Systems: Applied to Software Development,10.1007/978-3-030-02828-2_6,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+830,,Crowdsourcing in Systematic Reviews: A Systematic Mapping and Survey,10.1109/SEAA51224.2020.00072,Accepted,,,Accepted,
+831,,Fostering Reuse by Integration: A Directed System of Systems Development Case,10.1109/ICSA-C50368.2020.00048,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+832,,Design sprint in classroom: exploring new active learning tools for project-based learning approach,10.1007/s12652-019-01285-3,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+833,,"19th International Conference on Computational Science and Its Applications, ICCSA 2019",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+834,,Educational trends in software engineering: A systematic review study,10.1109/CONIITI48476.2019.8960866,Accepted,,,Accepted,
+835,,Multiteam systems in an agile environment: a realist systematic review,10.1108/JMTM-10-2018-0355,Accepted,,,Accepted,
+836,,Guidelines for including grey literature and conducting multivocal literature reviews in software engineering,10.1016/j.infsof.2018.09.006,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+837,,SEIM 2020 - Proceedings of the 5th Conference on Software Engineering and Information Management 2020,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+838,,Migration of Monolithic Applications Towards Microservices Under the Vision of the Information Hiding Principle: A Systematic Mapping Study,10.1007/978-3-030-32022-5_9,Accepted,,,Accepted,
+839,,Introduction to the special section on Enhancing Credibility of Empirical Software Engineering,10.1016/j.infsof.2018.04.002,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+840,,"Approaches, success factors, and barriers for technology transfer in software engineering—Results of a systematic literature review",10.1002/smr.1981,Accepted,,,Accepted,
+841,,When to update systematic literature reviews in software engineering,10.1016/j.jss.2020.110607,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+842,,Security Compliance in Agile Software Development: A Systematic Mapping Study,10.1109/SEAA51224.2020.00073,Accepted,,,Accepted,
+843,,Avoiding plagiarism in systematic literature reviews: An update concern,10.1145/3382494.3422170,Rejected,,,Rejected,
+844,,A Survey on Developer-Centred Security,10.1109/EuroSPW.2019.00021,Accepted,,,Accepted,
+845,,"23rd Iberoamerican Conference on Software Engineering, CIbSE 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+846,,Emerging Concepts and Trends in Collaborative Modeling: A Survey,10.5220/0007255502400247,Accepted,,,Accepted,
+847,,A novel multi-brand robotic software interface for industrial additive manufacturing cells,10.1108/IR-11-2019-0237,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+848,,A systematic mapping study on microservices,10.1007/978-3-319-99007-1_100,Accepted,,,Accepted,
+849,,Towards the use of machine learning algorithms to enhance the effectiveness of search strings in secondary studies,10.1145/3350768.3350772,Rejected,,,Rejected,
+850,,A systematic review of requirement engineering practices in agile model,,Accepted,,,Accepted,
+851,,Trend Application of Machine Learning in Test Case Prioritization: A Review on Techniques,10.1109/ACCESS.2021.3135508,Accepted,,,Accepted,
+852,,Fault-Tolerant IoT: A Systematic Mapping Study,10.1007/978-3-030-30856-8_5,Accepted,,,Accepted,
+853,,Agile Project Management in New Product Development and Innovation Processes: Challenges and Benefits beyond Software Domain,10.1109/TEMS-ISIE.2018.8478461,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+854,,Mobile applications for elderly healthcare: A systematic mapping,10.1371/journal.pone.0236091,Accepted,,,Accepted,
+855,,Using agile methods for the development of green and sustainable software: Success factors for GSD vendors,10.1002/smr.1927,Accepted,,,Accepted,
+856,,A maturity model for DevOps,10.1504/IJASM.2020.112343,Accepted,,,Accepted,
+857,,A systematic literature review of the SBSE research community in Spain,10.1007/s13748-020-00205-3,Accepted,,,Accepted,
+858,,Large-scale machine learning systems in real-world industrial settings: A review of challenges and solutions,10.1016/j.infsof.2020.106368,Accepted,,,Accepted,
+859,,A systematic mapping addressing Hyper-Heuristics within Search-based Software Testing,10.1016/j.infsof.2019.06.012,Accepted,,,Accepted,
+860,,An analysis of measurement and metrics tools: A systematic literature review,,Accepted,,,Accepted,
+861,,Secure V2X Environment using Blockchain Technology,10.1145/3383219.3383287,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+862,,On different search methods for systematic literature reviews and maps: Experiences from a literature search on validation and verification of emergent behavior,10.1145/3210459.3210463,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+863,,"Teaching of formal methods: Evidence of its inclusion in curricula, results, and difficulties",,Accepted,,,Accepted,
+864,,Mind the Gap: Are Practitioners and Researchers in Software Testing Speaking the Same Language?,10.1109/CESSER-IP.2019.00010,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+865,,Challenges in NoSQL-based distributed data storage: A systematic literature review,10.3390/electronics8050488,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+866,,Software engineering challenges for machine learning applications: A literature review,10.3233/IDT-190160,Accepted,,,Accepted,
+867,,A software engineering team research mapping study,10.1108/TPM-08-2017-0040,Accepted,,,Accepted,
+868,,The Use of Grey Literature and Google Scholar in Software Engineering Systematic Literature Reviews,10.1109/COMPSAC48688.2020.0-121,Accepted,,,Accepted,
+869,,Analyzing the software architectures supporting HCI/HMI processes through a systematic review of the literature,10.1016/j.tele.2018.09.006,Accepted,,,Accepted,
+870,,E-Government Usability Evaluation: Insights from A Systematic Literature Review,10.1145/3305160.3305178,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+871,,Individual Sustainability Barriers and Mitigation Strategies: Systematic Literature Review Protocol,10.1109/ICOS47562.2019.8975707,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+872,,Software architectures of the convergence of cloud computing and the Internet of Things: A systematic literature review,10.1016/j.infsof.2020.106271,Accepted,,,Accepted,
+873,,The impact of Use Cases in real-world software development projects: A systematic mapping study,10.1016/j.csi.2019.103362,Accepted,,,Accepted,
+874,,Software engineering education beyond the technical a systematic literature review,,Accepted,,,Accepted,
+875,,A Systematic Literature Review on Autonomous Agile Teams,10.1109/ICCSA.2019.00014,Accepted,,,Accepted,
+876,,An Architecture for Software Engineering Gamification,10.26599/TST.2020.9010004,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+877,,A systematic literature review on DevOps capabilities and areas,10.4018/IJHCITP.2020070101,Accepted,,,Accepted,
+878,,Flipped Classroom in Software Engineering: A Systematic Mapping Study,10.1145/3422392.3422490,Accepted,,,Accepted,
+879,,Blockchain System Defensive Overview for Double-Spend and Selfish Mining Attacks: A Systematic Approach,10.1109/ACCESS.2020.3047365,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+880,,"World Conference on Information Systems and Technologies, WorldCIST 2019",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+881,,A systematic map on verification and validation of emergent behavior in software engineering research,10.1016/j.future.2020.06.049,Accepted,,,Accepted,
+882,,GSEPIM: A roadmap for software process assessment and improvement in the domain of global software development,10.1002/smr.1988,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+883,,Code smells and refactoring: A tertiary systematic review of challenges and observations,10.1016/j.jss.2020.110610,Rejected,,,Rejected,
+884,,Software Process Simulation Modeling: Systematic literature review,10.1016/j.csi.2020.103425,Accepted,,,Accepted,
+885,,"Knowledge sharing, a key sustainable practice is on risk: An insight from Modern Code Review",10.1109/ICETAS48360.2019.9117444,Accepted,,,Accepted,
+886,,Technical debt aware estimations in software engineering: A systematic mapping study,10.37190/e-Inf200102,Accepted,,,Accepted,
+887,,Flexible tools in mould and formwork making: A review,10.1504/JDR.2020.115934,Accepted,,,Accepted,
+888,,Application of methodologies and process models in big data projects,10.5220/0007729602770284,Accepted,,,Accepted,
+889,,A Review of Use Case-Based Development Effort Estimation Methods in the System Development Context,10.1007/978-3-030-30329-7_44,Accepted,,,Accepted,
+890,,Embodied Interaction and Spatial Skills: A Systematic Review of Empirical Studies,10.1093/iwcomp/iwaa023,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+891,,Attack surface definitions: A systematic literature review,10.1016/j.infsof.2018.07.008,Accepted,,,Accepted,
+892,,A conceptual perspective on interoperability in context-aware software systems,10.1016/j.infsof.2019.07.001,Accepted,,,Accepted,
+893,,Model-driven development of multi-agent systems: A systematic mapping,,Accepted,,,Accepted,
+894,,Code generation using model driven architecture: A systematic mapping study,10.1016/j.cola.2019.100935,Accepted,,,Accepted,
+895,,Research Efforts and Challenges in Crowd-based Requirements Engineering: A Review,10.14569/IJACSA.2021.0120945,Accepted,,,Accepted,
+896,,Reproducibility and credibility in empirical software engineering: A case study based on a systematic literature review of the use of the SZZ algorithm,10.1016/j.infsof.2018.03.009,Accepted,,,Accepted,
+897,,Landscape of iot patterns,10.1109/SERP4IoT.2019.00017,Rejected,,,Rejected,
+898,,A Systematic Review on Program Debugging Techniques,10.1007/978-981-13-9680-9_16,Accepted,,,Accepted,
+899,,Maintaining systematic literature reviews: Benefits and drawbacks,10.1145/3239235.3267432,Rejected,,,Rejected,
+900,,Bio-inspired Algorithms in Software Fault Prediction: A Systematic Literature Review,10.1109/ICOSST51357.2020.9332995,Accepted,,,Accepted,
+901,,Architecting Blockchain Systems: A Systematic Literature Review,10.1145/3387940.3392196,Accepted,,,Accepted,
+902,,Model-based software design and testing in blockchain smart contracts: A systematic literature review,10.1109/ACCESS.2020.3021502,Accepted,,,Accepted,
+903,,Open BOK on software engineering educational context: A systematic literature review,10.3390/SU12176858,Accepted,,,Accepted,
+904,,Systematic Mapping on Quality in Web Application Testing,10.1109/UBMYK48245.2019.8965472,Accepted,,,Accepted,
+905,,Towards a catalog of privacy related concepts,,Accepted,,,Accepted,
+906,,"Maturity models for agile, lean startup, and user-centered design in software engineering: A combined systematic literature mapping",,Accepted,,,Accepted,
+907,,Guidelines for the search strategy to update systematic literature reviews in software engineering,10.1016/j.infsof.2020.106366,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+908,,Game development from a software and creative product perspective: A quantitative literature review approach,10.1016/j.entcom.2018.02.008,Accepted,,,Accepted,
+909,,Improving Systematic Literature Review Based on Text Similarity Analysis,10.1088/1742-6596/1069/1/012059,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+910,,Systematic mapping study on techniques used in stages of a data mining process focused to weather data analysis,10.1109/CONISOFT50191.2020.00042,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+911,,Academic emotions in women who learn to program: A highly relevant factor in the software sector,10.1145/3233824.3233860,Accepted,,,Accepted,
+912,,Multivocal literature reviews in software engineering: Preliminary findings from a tertiary study,10.1109/ESEM.2019.8870142,Rejected,,,Rejected,
+913,,Quality characteristics of mobile applications: A survey in Brazilian context,10.1145/3364641.3364654,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+914,,"The Symposium on Search-Based Software Eengineering: Past, Present and Future",10.1016/j.infsof.2020.106372,Accepted,,,Accepted,
+915,,Clinical decision support systems for chronic diseases: A Systematic literature review,10.1016/j.cmpb.2020.105565,Accepted,,,Accepted,
+916,,Using reasoning markers to select the more rigorous software practitioners' online content when searching for grey literature,10.1145/3210459.3210464,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+917,,"Serious game, gamified applications, educational software: A comparative study",10.1109/ICI2ST.2019.00015,Rejected,,,Rejected,
+918,,A comparison of automated training-by-example selection algorithms for Evidence Based Software Engineering,10.1016/j.infsof.2018.02.001,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+919,,Quality attributes in patterns related to microservice architecture: A Systematic Literature Review,10.1109/CONISOFT.2019.00034,Accepted,,,Accepted,
+920,,An assessment of tools for UML class diagram modeling: Support to adaptation and integration with other tools,10.1145/3364641.3364643,Accepted,,,Accepted,
+921,,Empirical Investigation about the Factors Affecting the Cost Estimation in Global Software Development Context,10.1109/ACCESS.2021.3055858,Accepted,,,Accepted,
+922,,A Model DevOps Framework for SaaS in the Cloud,10.1007/978-981-33-4565-2_3,Accepted,,,Accepted,
+923,,Testing and verification of neural-network-based safety-critical control software: A systematic literature review,10.1016/j.infsof.2020.106296,Accepted,,,Accepted,
+924,,"Focus Areas, Themes, and Objectives of Non-Functional Requirements in DevOps: A Systematic Mapping Study",10.1109/SEAA51224.2020.00071,Accepted,,,Accepted,
+925,,Analysis of trends in scientific publications by an NLP toolkit: A case study in Software Development Methods for Enhanced Living Environment,10.1109/SDS49854.2020.9143896,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+926,,Software project scheduling problem in the context of search-based software engineering: A systematic review,10.1016/j.jss.2019.05.024,Accepted,,,Accepted,
+927,,Software system deployment process: A systematic mapping study,,Accepted,,,Accepted,
+928,,Proposal to Avoid Issues in the DevOps Implementation: A Systematic Literature Review,10.1007/978-3-030-16181-1_63,Accepted,,,Accepted,
+929,,Automated selection and quality assessment of primary studies: A systematic literature review,10.1145/3356901,Accepted,,,Accepted,
+930,,A systematic mapping study on crowdsourced requirements engineering using user feedback,10.1002/smr.2199,Accepted,,,Accepted,
+931,,"2019 8th International Conference on Software Process Improvement, CIMPS 2019 - Applications in Software Engineering",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+932,,Model-driven architecture based testing: A systematic literature review,10.1016/j.infsof.2018.05.004,Accepted,,,Accepted,
+933,,On the performance of hybrid search strategies for systematic literature reviews in software engineering,10.1016/j.infsof.2020.106294,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+934,,Cultural influence on requirements engineering activities: a systematic literature review and analysis,10.1007/s00766-019-00326-9,Accepted,,,Accepted,
+935,,Software startup engineering: A systematic mapping study,10.1016/j.jss.2018.06.043,Accepted,,,Accepted,
+936,,Identification of Skills for the Formation of Agile High Performance Teams: A Systematic Mapping,10.1007/978-3-030-02828-2_11,Accepted,,,Accepted,
+937,,The Role of Technology to Teaching and Learning Sign Languages: A Systematic Mapping,10.1109/FIE44824.2020.9274169,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+938,,A systematic literature review of modern software visualization,10.1007/s12650-020-00647-w,Accepted,,,Accepted,
+939,,Taxonomy of performance testing tools: A systematic literature review,10.1145/3341105.3374006,Accepted,,,Accepted,
+940,,Gestural Interface to Support Car Drivers Interacting with Smartphone: A Systematic Literature Review,10.1007/978-3-030-63322-6_65,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+941,,Systematic mapping on the use of games for software engineering education,,Accepted,,,Accepted,
+942,,Qualitative assessment of systematic literatures in software engineering,,Rejected,,,Rejected,
+943,,"14th International Conference on Research Challenges in Information Sciences, RCIS 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+944,,Special Issue on the Foundations of Software Science and Computation Structures,10.1007/s10699-019-09587-7,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+945,,Leveraging creativity in requirements elicitation within agile software development: A systematic literature review,10.1016/j.jss.2019.110396,Accepted,,,Accepted,
+946,,Software Engineering for Big Data Application Development: Systematic Literature Survey Using Snowballing,,Accepted,,,Accepted,
+947,,Enactment of Adaptation in Data Stream Processing with Latency Implications-A Systematic Literature Review,10.18420/SE2020_09,Accepted,,,Accepted,
+948,,A systematic literature review on crowdsourcing in software engineering,10.1016/j.jss.2019.04.027,Rejected,,,Rejected,
+949,,The relationship between personality and decision-making: A Systematic literature review,10.1016/j.infsof.2019.03.010,Rejected,,,Rejected,
+950,,"Proceedings - 2020 ACM/IEEE 42nd International Conference on Software Engineering: Companion, ICSE-Companion 2020",,Accepted,,,Accepted,
+951,,Risk factors in software development projects: a systematic literature review,10.1007/s11219-018-9427-5,Accepted,,,Accepted,
+952,,A systematic review of studies on use case points and expert-based estimation of software development effort,10.1002/smr.2245,Accepted,,,Accepted,
+953,,Understanding Process Models Using the Eye-Tracking: A Systematic Mapping,10.1007/978-3-030-29238-6_7,Accepted,,,Accepted,
+954,,Tool support for green android development: A systematic mapping study,,Accepted,,,Accepted,
+955,,A systematic literature review on the detection of smells and their evolution in object-oriented and service-oriented systems,10.1002/spe.2639,Accepted,,,Accepted,
+956,,Emergent behavior in system-of-systems: A systematic mapping study,10.1145/3350768.3350779,Accepted,,,Accepted,
+957,,OntoExper-SPL: An ontology for software product line experiments,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+958,,An SLR-Tool: Search Process in Practice : To conduct and manage Systematic Literature Review (SLR),10.1145/3377812.3382137,Rejected,,,Rejected,
+959,,Digital Twin for Cybersecurity Incident Prediction: A Multivocal Literature Review,10.1145/3387940.3392199,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+960,,"18th International Conference on Software Engineering and Formal Methods, SEFM 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+961,,A survey on software coupling relations and tools,10.1016/j.infsof.2018.11.008,Accepted,,,Accepted,
+962,,Agile project management challenges and mapping solutions: A systematic literature review,10.1145/3378936.3378949,Accepted,,,Accepted,
+963,,"10th International Conference on Computer Supported Education, CSEDU 2018",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+964,,Analyzing Families of Experiments in SE: A Systematic Mapping Study,10.1109/TSE.2018.2864633,Accepted,,,Accepted,
+965,,Crowdsourced software testing: A systematic literature review,10.1016/j.infsof.2020.106363,Accepted,,,Accepted,
+966,,Empirical software product line engineering: A systematic literature review,10.1016/j.infsof.2020.106389,Accepted,,,Accepted,
+967,,Themes and Difficulties in Distributed Agile Email Activity: A Qualititative Team-Based Study,10.1145/3383219.3383250,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+968,,On the need to update systematic literature reviews,10.1016/j.infsof.2019.01.005,Accepted,,,Accepted,
+969,,Revisiting the bad smell and refactoring relationship: A systematic literature review,,Accepted,,,Accepted,
+970,,Continuous Development and Testing of Access and Usage Control: A Systematic Literature Review,10.1145/3393822.3432330,Accepted,,,Accepted,
+971,,How Office Layouts Influence Software Development?,10.1145/3422392.3422441,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+972,,A Systematic Mapping Study on Software Architectures Description Based on ISO/IEC/IEEE 42010:2011,10.1007/978-3-030-24308-1_2,Accepted,,,Accepted,
+973,,A Systematic Review of Interaction in Search-Based Software Engineering,10.1109/TSE.2018.2803055,Accepted,,,Accepted,
+974,,Does Project Associated Situational Factors have Impact on Sustainability of Modern Code Review Workforce?,10.1109/ICETAS48360.2019.9117541,Accepted,,,Accepted,
+975,,Search. Review. Repeat? An empirical study of threats to replicating SLR searches,10.1007/s10664-019-09763-0,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+976,,Code camps and hackathons in education - Literature review and lessons learned,,Accepted,,,Accepted,
+977,,A framework for modelling structural association amongst barriers to software outsourcing partnership formation: An interpretive structural modelling approach,10.1002/smr.2243,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+978,,Reducing efforts of software engineering systematic literature reviews updates using text classification,10.1016/j.infsof.2020.106395,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+979,,"Software Configuration Engineering in Practice Interviews, Survey, and Systematic Literature Review",10.1109/TSE.2018.2867847,Accepted,,,Accepted,
+980,,Empirical research on concurrent software testing: A systematic mapping study,10.1016/j.infsof.2018.08.017,Accepted,,,Accepted,
+981,,Adaptive monitoring: A systematic mapping,10.1016/j.infsof.2018.08.013,Rejected,,,Rejected,
+982,,Methodologies for designing healthcare analytics solutions: A literature analysis,10.1177/1460458219895386,Rejected,,,Rejected,
+983,,Programming languages for data-Intensive HPC applications: A systematic mapping study,10.1016/j.parco.2019.102584,Rejected,,,Rejected,
+984,,"8th International Conference on Software Process Improvement, CIMPS 2019",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+985,,Multi software product lines: A systematic mapping study,,Accepted,,,Accepted,
+986,,FLOSS in software engineering education: An update of a systematic mapping study,10.1145/3266237.3266249,Accepted,,,Accepted,
+987,,Impact of developers sentiments on practices and artifacts in open source software projects: A systematic literature review,,Accepted,,,Accepted,
+988,,Software engineering principles address current problems in the systematic review ecosystem,10.1016/j.jclinepi.2018.12.014,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+989,,A proposal of intellectual capital maturity model (ICMM) evaluation,10.1108/JIC-12-2016-0130,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+990,,"Exploring Explainability: A Definition, a Model, and a Knowledge Catalogue",10.1109/RE51729.2021.00025,Accepted,,,Accepted,
+991,,The use of bibliography enriched features for automatic citation screening,10.1016/j.jbi.2019.103202,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+992,,Competencies Development based on Thinking-based Learning in Software Engineering: An Action-Research,10.1145/3422392.3422481,Accepted,,,Accepted,
+993,,Evaluating strategies for forward snowballing application to support secondary studies updates - Emergent results,10.1145/3266237.3266240,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+994,,The Use of Software Tools in Linked Data Publication and Consumption: A Systematic Literature Review,10.4018/978-1-7998-7297-9.ch092,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+995,,Agile Global Software Development: A Systematic Literature Review,10.1145/3422392.3422411,Accepted,,,Accepted,
+996,,Gamification design frameworks: A systematic mapping study,10.1109/ICMCS.2018.8525900,Accepted,,,Accepted,
+997,,Plastic waste as a significant threat to environment - A systematic literature review,10.1515/reveh-2017-0035,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+998,,Spreadsheet smells: A systematic mapping study,10.1109/FIT47737.2019.00071,Accepted,,,Accepted,
+999,,Understanding requirements prioritisation: Literature survey and critical evaluation,10.1049/iet-sen.2019.0215,Accepted,,,Accepted,
+1000,,Operational profile and software testing: Aligning user interest and test strategy,10.1109/ICST.2019.00062,Rejected,,,Rejected,
+1001,,4GL code generation: A systematic review,10.14569/IJACSA.2020.0110623,Accepted,,,Accepted,
+1002,,Search Strategy to Update Systematic Literature Reviews in Software Engineering,10.1109/SEAA.2019.00061,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1003,,Global software development governance: Challenges and solutions,10.1002/smr.2266,Accepted,,,Accepted,
+1004,,Educational Value of Systematic Mapping Studies: A Replication Study; [Valor Educativo de los Estudios Sistemáticos de Mapeo: una Replicación de un Estudio],10.24215/16666038.19.e12,Rejected,Não está em inglês,,Rejected,Não está em inglês
+1005,,Thirteen years of SysML: a systematic mapping study,10.1007/s10270-019-00735-y,Accepted,,,Accepted,
+1006,,Poster: Startup software development education: A systematic mapping study,10.1145/3183440.3195055,Rejected,Artigo resumido (4 páginas),,Rejected,Artigos com 4 págias ou menos
+1007,,FAST2: An intelligent assistant for finding relevant papers,10.1016/j.eswa.2018.11.021,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1008,,Time pressure in software engineering: A systematic review,10.1016/j.infsof.2020.106257,Accepted,,,Accepted,
+1009,,A survey on modeling dynamic business processes,10.7717/PEERJ-CS.609,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1010,,A Systematic Review on Software Testing Ontologies,10.1007/978-3-030-29238-6_11,Accepted,,,Accepted,
+1011,,An evaluation of the introduction of games-based construction learning in upper primary education using a developed game codification scheme for scratch,10.1108/JARHE-02-2018-0031,Rejected,,,Rejected,
+1012,,Development of a human error taxonomy for software requirements: A systematic literature review,10.1016/j.infsof.2018.06.011,Accepted,,,Accepted,
+1013,,A Systematic Mapping Study of Privacy by Design in Software Engineering,10.19153/cleiej.22.1.4,Accepted,,,Accepted,
+1014,,Approach of agile methodologies in the development of web-based software,10.3390/info10100314,Accepted,,,Accepted,
+1015,,Thoth: A Web-based Tool to Support Systematic Reviews,10.1109/ESEM.2019.8870160,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1016,,"Advanced Information Systems Engineering Workshops - CAiSE 2019 International Workshops, Proceedings",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1017,,Audience and content areas of online software engineering education and training: A systematic review,,Accepted,,,Accepted,
+1018,,Virtual assistants for learning: A systematic literature review,10.5220/0009417600970103,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1019,,Situational factors for modern code review to support software engineers' sustainability,10.14569/ijacsa.2020.0110161,Accepted,,,Accepted,
+1020,,Aspects of software quality applied to the process of agile software development: a systematic literature review,10.1007/s13198-019-00840-7,Accepted,,,Accepted,
+1021,,Teaching BDD in Active Learning Environments: A Multi-study Analysis,10.5220/0011057300003182,Accepted,,,Accepted,
+1022,,A systematic literature review on the use of big data for sustainable tourism,10.1080/13683500.2021.1974358,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1023,,A Systematic Mapping Study on Software Quality Control Techniques for Assessing Privacy in Information Systems,10.1109/ACCESS.2020.2988408,Accepted,,,Accepted,
+1024,,Freelancers in the software development process: A systematic mapping study,10.3390/pr8101215,Accepted,,,Accepted,
+1025,,Gamification in software engineering education: A systematic mapping,10.1016/j.jss.2018.03.065,Accepted,,,Accepted,
+1026,,Buying the unreal: Drivers of virtual item purchase in video games,10.1145/3378936.3378948,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1027,,Assessing software defection prediction performance: Why using the Matthews correlation coefficient matters,10.1145/3383219.3383232,Accepted,,,Accepted,
+1028,,Model-based testing for software safety: a systematic mapping study,10.1007/s11219-017-9386-2,Accepted,,,Accepted,
+1029,,Semantic enterprise application integration at service layer: A systematic mapping,,Accepted,,,Accepted,
+1030,,"What Software Engineering ""best Practices"" are we Teaching Students - A Systematic Literature Review",10.1109/FIE.2018.8658576,Accepted,,,Accepted,
+1031,,Model-driven software engineering for construction engineering: Quo vadis?,10.5381/JOT.2020.19.2.A2,Rejected,,,Rejected,
+1032,,Microservice transition and its granularity problem: A systematic mapping study,10.1002/spe.2869,Accepted,,,Accepted,
+1033,,Threat analysis of software systems: A systematic literature review,10.1016/j.jss.2018.06.073,Accepted,,,Accepted,
+1034,,A mapping study about data lakes: An improved definition and possible architectures,10.18293/SEKE2019-129,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1035,,Ethnographic research in software engineering: A critical review and checklist,10.1145/3338906.3338976,Accepted,,,Accepted,
+1036,,A survey of model transformation design patterns in practice,10.1016/j.jss.2018.03.001,Accepted,,,Accepted,
+1037,,The role and value of replication in empirical software engineering results,10.1016/j.infsof.2018.01.006,Accepted,,,Accepted,
+1038,,A systematic literature review of model-driven security engineering for cyber–physical systems,10.1016/j.jss.2020.110697,Accepted,,,Accepted,
+1039,,Software Testing Effort Estimation and Related Problems,10.1145/3442694,Accepted,,,Accepted,
+1040,,Business process variant analysis: Survey and classification,10.1016/j.knosys.2020.106557,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1041,,A systematic literature review to explore traceability and lifecycle relationship,10.1080/00207543.2020.1771455,Rejected,,,Rejected,
+1042,,"Proceedings - 2020 8th Edition of the International Conference in Software Engineering Research and Innovation, CONISOFT 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1043,,Software project management approaches for global software development: A systematic mapping study,10.26599/TST.2018.9010029,Accepted,,,Accepted,
+1044,,A systematic literature review of software effort prediction using machine learning methods,10.1002/smr.2211,Accepted,,,Accepted,
+1045,,Aligning software engineering education with industrial needs: A meta-analysis,10.1016/j.jss.2019.06.044,Accepted,,,Accepted,
+1046,,A systematic mapping study on internet of things challenges,10.1109/SERP4IoT.2019.00009,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1047,,"Is there a ""golden"" feature set for static warning identification?: An experimental evaluation",10.1145/3239235.3239523,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1048,,Adopting Agile Software Development Methodologies in Big Data Projects - A Systematic Literature Review of Experience Reports,10.1109/BigData50022.2020.9378118,Accepted,,,Accepted,
+1049,,Improving Multi-domain Stakeholder Communication of Embedded Safety-critical Development using Agile Practices: Expert Review,10.5220/0008977900490056,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1050,,Closing the Gap between Software Engineering Education and Industrial Needs,10.1109/MS.2018.2880823,Rejected,,,Rejected,
+1051,,"Visual Programming Environments for End-User Development of intelligent and social robots, a systematic review",10.1016/j.cola.2020.100970,Rejected,,,Rejected,
+1052,,A conceptual model of agile software development in a safety-critical context: A systematic literature review,10.1016/j.infsof.2018.06.004,Accepted,,,Accepted,
+1053,,An adventure serious game for teaching effort estimation in software engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1054,,Knowledge Management for Promoting Update of Systematic Literature Reviews: An Experience Report,10.1109/SEAA51224.2020.00080,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1055,,Testing as a service (TaaS): A systematic literature map,10.1145/3341105.3374004,Accepted,,,Accepted,
+1056,,"TKTP 2023 - Proceedings of the Annual Symposium of Computer Science 2023, co-located with the International Conference on Evaluation and Assessmentin Software Engineering, EASE 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1057,,Towards evidence-based decision-making for identification and usage of assets in composite software: A research roadmap,10.1002/smr.2345,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1058,,Challenges and solutions when adopting DevSecOps: A systematic review,10.1016/j.infsof.2021.106700,Accepted,,,Accepted,
+1059,,WHAT IS YOUR CODE CLONE DETECTION and EVOLUTION RESEARCH MADE OF?,10.31577/cai_2021_3_690,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1060,,Burnout in software engineering: A systematic mapping study,10.1016/j.infsof.2022.107116,Accepted,,,Accepted,
+1061,,A Review to Find Elicitation Methods for Business Process Automation Software,10.3390/software2020008,Accepted,,,Accepted,
+1062,,"Proceedings - 2023 IEEE/ACM 4th Workshop on Gender Equity, Diversity, and Inclusion in Software Engineering, GEICSE 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1063,,A systematic process for Mining Software Repositories: Results from a systematic literature review,10.1016/j.infsof.2021.106791,Accepted,,,Accepted,
+1064,,Practitioners’ experiences with model-driven engineering: a meta-review,10.1007/s10270-022-01020-1,Rejected,,,Rejected,
+1065,,AUTOMATION OF TEST CASE PRIORITIZATION: A SYSTEMATIC LITERATURE REVIEW AND CURRENT TRENDS,,Accepted,,,Accepted,
+1066,,Is Usability Evaluation of DSL Still a Trending Topic?,10.1007/978-3-030-78462-1_23,Accepted,,,Accepted,
+1067,,Recommender systems in model-driven engineering: A systematic mapping review,10.1007/s10270-021-00905-x,Accepted,,,Accepted,
+1068,,SCAS-AI: A Strategy to Semi-Automate the Initial Selection Task in Systematic Literature Reviews,10.1109/SEAA56994.2022.00080,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1069,,A Systematic Mapping of Variables Studied in Research Related to Education in Informatics And Computing,10.16920/jeet/2022/v36i2/22159,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1070,,A Systematic Mapping Study of Search-Based Software Engineering for Enterprise Application Integration,10.1142/S0218194022500140,Accepted,,,Accepted,
+1071,,Software engineering meets deep learning: A mapping study,10.1145/3412841.3442029,Accepted,,,Accepted,
+1072,,What works in online education: Best practices from four EU countries,,Rejected,,,Rejected,
+1073,,Model-Driven Integration and the OSLC Standard: A Mapping of Applied Studies,10.1145/3555776.3577761,Accepted,,,Accepted,
+1074,,Applications of Causality and Causal Inference in Software Engineering,10.1109/SERA57763.2023.10197835,Accepted,,,Accepted,
+1075,,Quality Assessment in Systematic Literature Reviews: A Software Engineering Perspective,10.1016/j.infsof.2020.106397,Rejected,,,Rejected,
+1076,,Taking DevOps mainstream: a critical review and conceptual framework,10.1080/0960085X.2021.1997100,Accepted,,,Accepted,
+1077,,Context checklist for industrial software engineering research and practice,10.1016/j.csi.2021.103541,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1078,,"A systematic literature review on Technical Debt prioritization: Strategies, processes, factors, and tools",10.1016/j.jss.2020.110827,Accepted,,,Accepted,
+1079,,Software Artifact Mining in Software Engineering Conferences: A Meta-Analysis,10.1145/3544902.3546239,Accepted,,,Accepted,
+1080,,ISO/IEC 29110 and Software Engineering Education: A Systematic Mapping Study,10.1134/S0361768822080229,Accepted,,,Accepted,
+1081,,Systematic literature review of Fintech: Implementation to create sustainability in enterprise of developing countries,10.1063/5.0113919,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1082,,M-Learning and Student-Centered Design: A Systematic Review of the Literature,10.1007/978-3-030-63329-5_24,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1083,,Practical applicability of user experience capability/maturity models in the development processes of free and open-source software: a systematic literature review,10.1080/0144929X.2022.2032348,Accepted,,,Accepted,
+1084,,"Proceedings - 2021 47th Latin American Computing Conference, CLEI 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1085,,Business simulation games analysis supported by human-computer interfaces: A systematic review,10.3390/s21144810,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1086,,SEGRESS: Software Engineering Guidelines for REporting Secondary Studies,10.1109/TSE.2022.3174092,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1087,,Measurement of interpersonal trust in virtual software teams: A systematic literature review; [Medición de confianza interpersonal en equipos virtuales de software: Una revisión sistemática de la literatura],10.4067/S0718-33052021000400788,Accepted,,,Accepted,
+1088,,Reclassify and Readjust Software Risk Taxonomy in Software Development Activities Context,10.1109/ICOIACT55506.2022.9972017,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1089,,Software assistants in software engineering: A systematic mapping study,10.1002/spe.3170,Accepted,,,Accepted,
+1090,,Blockchain-Oriented Software Development Issues: A Literature Review,10.1007/978-3-030-90318-3_6,Accepted,,,Accepted,
+1091,,Evaluation of Sampling Methods for Scatterplots,10.1109/TVCG.2020.3030432,Rejected,,,Rejected,
+1092,,What makes a data-GIF understandable?,10.1109/TVCG.2020.3030396,Rejected,,,Rejected,
+1093,,Trends and Research in Digital Game Project Management: A Systematic Literature Review,10.5753/jis.2023.3196,Accepted,,,Accepted,
+1094,,The external and data loose coupling for the integration of software units: a systematic mapping study,10.7717/PEERJ-CS.796,Accepted,,,Accepted,
+1095,,Programmer Experience: - An HCI Prespective,10.1109/ComTech52583.2021.9616689,Accepted,,,Accepted,
+1096,,Software Engineering and Distributed Computing in image processing intelligent systems: A systematic literature review,10.18687/LACCEI2021.1.1.175,Accepted,,,Accepted,
+1097,,Requirements elicitation techniques in mobile applications: A systematic literature review,10.4018/IJITPM.2021070101,Accepted,,,Accepted,
+1098,,"International Semi-Virtual Workshop on Software Engineering in IoT, Big Data, Cloud and Mobile Computing, SE-ICBM 2020",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1099,,"Proceedings - 2022 ACM/IEEE 44th International Conference on Software Engineering: New Ideas and Emerging Results, ICSE-NIER 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1100,,Risk Identification of Data Science Projects: A Literature Review,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1101,,Making Literature Reviews Work: A Multidisciplinary Guide to Systematic Approaches,10.1007/978-3-030-90025-0,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1102,,Applying Inter-Rater Reliability and Agreement in collaborative Grounded Theory studies in software engineering,10.1016/j.jss.2022.111520,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1103,,Building Effective Software Development Teams Based on the Personality of Its Members,10.1007/978-3-031-15559-8_48,Accepted,,,Accepted,
+1104,,CSEDU 2021 - Proceedings of the 13th International Conference on Computer Supported Education,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1105,,Machine learning in software defect prediction: A business-driven systematic mapping study,10.1016/j.infsof.2022.107128,Accepted,,,Accepted,
+1106,,Teaching Method for Software Measurement Process Based on Gamification or Serious Games: A Systematic Review of the Literature,10.1155/2021/8873997,Accepted,,,Accepted,
+1107,,Understanding and addressing quality attributes of microservices architecture: A Systematic literature review,10.1016/j.infsof.2020.106449,Accepted,,,Accepted,
+1108,,Systematic literature review on software architecture of educational websites,10.1049/sfw2.12024,Accepted,,,Accepted,
+1109,,Ambient intelligence governance review: from service-oriented to self-service,10.7717/PEERJ-CS.788,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1110,,Participative Learning Experience Design Through Group Concept Mapping,10.1007/978-3-031-41637-8_42,Rejected,,,Rejected,
+1111,,Predictive Analytics and Software Defect Severity: A Systematic Review and Future Directions,10.1155/2023/6221388,Accepted,,,Accepted,
+1112,,A systematic mapping study on integration proposals of the personas technique in agile methodologies,10.3390/s21186298,Accepted,,,Accepted,
+1113,,"Proceedings - 2021 9th International Conference in Software Engineering Research and Innovation, CONISOFT 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1114,,"Proceedings - 2023 IEEE/ACIS 21st International Conference on Software Engineering Research, Management and Applications, SERA 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1115,,An Empirical Study on the Use of CDIO in Software Engineering Education,10.1109/TE.2022.3163911,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1116,,From Descriptive to Predictive: Forecasting Emerging Research Areas in Software Traceability Using NLP from Systematic Studies,10.5220/0011964100003464,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1117,,Performance evaluation metrics for multi-objective evolutionary algorithms in search-based software engineering: Systematic literature review,10.3390/app11073117,Accepted,,,Accepted,
+1118,,Empirical Strategies in Software Engineering Research: A Literature Survey,10.1109/ICI2ST51859.2021.00025,Accepted,,,Accepted,
+1119,,Interest identification from browser tab titles: A systematic literature review,10.1016/j.chbr.2022.100187,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1120,,Police-hospital data linkage for traffic injury surveillance,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1121,,Documentation Practices in Agile Software Development: A Systematic Literature Review,10.1109/SERA57763.2023.10197828,Accepted,,,Accepted,
+1122,,Initiatives and challenges of using gamification in software engineering: A Systematic Mapping,10.1016/j.jss.2020.110870,Accepted,,,Accepted,
+1123,,A systematic mapping study of developer social network research,10.1016/j.jss.2020.110802,Accepted,,,Accepted,
+1124,,Systematic Mapping on Software Reuse Teaching,10.1109/ICICS52457.2021.9464556,Accepted,,,Accepted,
+1125,,Towards sustainability of systematic literature reviews,10.1145/3475716.3484192,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1126,,CIbSE 2021 - XXIV Ibero-American Conference on Software Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1127,,Dynamic Testing Techniques of Non-functional Requirements in Mobile Apps: A Systematic Mapping Study,10.1145/3507903,Accepted,,,Accepted,
+1128,,User trustworthiness in online social networks: A systematic review,10.1016/j.asoc.2021.107159,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1129,,Computing Education & Technological Trends: A Systematic Review Study,,Accepted,,,Accepted,
+1130,,A Meta-Summary of Challenges in Building Products with ML Components - Collecting Experiences from 4758+ Practitioners,10.1109/CAIN58948.2023.00034,Accepted,,,Accepted,
+1131,,"A systematic literature review of blockchain and smart contract development: Techniques, tools, and open challenges",10.1016/j.jss.2020.110891,Accepted,,,Accepted,
+1132,,Accessibility Evaluation of E-Government Web Applications: A Systematic Review,10.1007/978-3-030-78224-5_15,Rejected,,,Rejected,
+1133,,Microservice security: a systematic literature review,10.7717/PEERJ-CS.779,Accepted,,,Accepted,
+1134,,Short communication: Evolution of secondary studies in software engineering,10.1016/j.infsof.2022.106840,Rejected,,,Rejected,
+1135,,Stakeholders' Transparency Requirements in the software engineering process,10.1109/IECON49645.2022.9968475,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1136,,Medical Recommender Systems: a Systematic Literature Review,10.1109/ENC60556.2023.10508695,Accepted,,,Accepted,
+1137,,Automated Assessment of Conceptual Models in Education: A Systematic Literature Review,10.18417/emisa.18.2,Accepted,,,Accepted,
+1138,,How are software datasets constructed in Empirical Software Engineering studies? A systematic mapping study,10.1109/SEAA56994.2022.00075,Accepted,,,Accepted,
+1139,,Web Systems for the Development of Computational Thinking in Software Engineering Students: A Systematic Literature Review,10.1109/CONISOFT58849.2023.00026,Accepted,,,Accepted,
+1140,,Educational Software based on Augmented Reality: A Systematic Literature Review,10.18517/ijaseit.11.4.13671,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1141,,Improving bioinformatics software quality through incorporation of software engineering practices,10.7717/PEERJ-CS.839,Accepted,,,Accepted,
+1142,,Automatic Transformation of Natural to Unified Modeling Language: A Systematic Review,10.1109/SERA54885.2022.9806783,Accepted,,,Accepted,
+1143,,Evolution of Software Development Effort and Cost Estimation Techniques: Five Decades Study Using Automated Text Mining Approach,10.1155/2022/5782587,Rejected,,,Rejected,
+1144,,On the Prediction of Software Merge Conflicts: A Systematic Review and Meta-analysis,10.1145/3592813.3592931,Accepted,,,Accepted,
+1145,,Systematic literature review on global software development based software cost estimation models and cost drivers,10.11591/ijeecs.v32.i3.pp1485-1494,Accepted,,,Accepted,
+1146,,Human Aspects in Software Development: A Systematic Mapping Study,10.1007/978-3-031-20218-6_1,Accepted,,,Accepted,
+1147,,MO-DM Tool: Improving teams' engagement with Motivation-Oriented Decision-Making,10.1145/3555228.3555272,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1148,,Migration of existing software systems to mobile computing platforms: a systematic mapping study,10.1007/s11704-019-8166-5,Accepted,,,Accepted,
+1149,,A Mobile Application Prototype Designed to Support Physical Therapy Assessment Learning Processes,10.3991/ijim.v17i16.39523,Rejected,,,Rejected,
+1150,,A systematic literature review on trust in the software ecosystem,10.1007/s10664-022-10238-y,Accepted,,,Accepted,
+1151,,CISETC 2023 - Proceedings of the International Congress on Education and Technology in Sciences,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1152,,Diversity in Software Design and Construction Teaching: A Systematic Literature Review,10.3390/educsci13030303,Accepted,,,Accepted,
+1153,,Systematic mapping study on the machine learning lifecycle,10.1109/WAIN52551.2021.00017,Accepted,,,Accepted,
+1154,,Stop Building Castles on a Swamp! The Crisis of Reproducing Automatic Search in Evidence-Based Software Engineering,10.1109/ICSE-NIER52604.2021.00012,Rejected,,,Rejected,
+1155,,Good practices and deficiencies in conceptual modelling: A systematic literature review,10.1080/17477778.2020.1764875,Rejected,,,Rejected,
+1156,,Using AI to develop a framework to prevent employees from missing project deadlines in software projects - case study of a global human capital management (HCM) software company,10.1016/j.advengsoft.2022.103143,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1157,,Software Defect Prediction Using Machine Learning - A Systematic Literature Review,10.1109/ICCWAMTIP60502.2023.10387043,Accepted,,,Accepted,
+1158,,API Deprecation: A Systematic Mapping Study,,Rejected,Artigo resumido (4 páginas),,Rejected,Artigos com 4 págias ou menos
+1159,,On the use of artificial intelligence to deal with privacy in IoT systems: A systematic literature review,10.1016/j.jss.2022.111475,Accepted,,,Accepted,
+1160,,"Proceedings - 4th International Workshop on Software Engineering Research and Practice for the IoT, SERP4IoT 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1161,,Requirements Engineering for Internet of Things (loT) Software Systems Development: A Systematic Mapping Study,10.3390/app12157582,Accepted,,,Accepted,
+1162,,"Proceedings - 2023 11th International Conference in Software Engineering Research and Innovation, CONISOFT 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1163,,Proactively managing clones inside an IDE: a systematic literature review,10.1080/1206212X.2020.1720952,Accepted,,,Accepted,
+1164,,Systematic Literature Review on IT Strategic Workspaces: Approach to Develop an Ideal Environment,10.1109/ICCED60214.2023.10425467,Rejected,,,Rejected,
+1165,,A Systematic Mapping Study of Information Retrieval Approaches Applied to Requirements Trace Recovery,10.18293/SEKE2022-098,Accepted,,,Accepted,
+1166,,Research in the area of software quality: A mapping study of the last decade,10.1109/ENC53357.2021.9534818,Accepted,,,Accepted,
+1167,,Practicing Equity Diversity Inclusion (EDI) in Software Development Teams: A Systematic Literature Survey,10.1109/ACCESS.2023.3312681,Accepted,,,Accepted,
+1168,,Prioritizing tasks in software development: A systematic literature review,10.1371/journal.pone.0283838,Accepted,,,Accepted,
+1169,,Readiness model for DevOps implementation in software organizations,10.1002/smr.2323,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1170,,Identification and Analysis of Factors Influencing Turnover Intention of Pakistan IT Professionals: An Empirical Study,10.1109/ACCESS.2022.3181753,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1171,,Quantum computing challenges in the software industry. A fuzzy AHP-based approach,10.1016/j.infsof.2022.106896,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1172,,Exploring the intersection between software industry and Software Engineering education - A systematic mapping of Software Engineering Trends,10.1016/j.jss.2020.110736,Accepted,,,Accepted,
+1173,,Architecting Digital Twins,10.1109/ACCESS.2022.3172964,Accepted,,,Accepted,
+1174,,"iSOFT - Proceedings of the 14th Innovations in Software Engineering Conference (Formerly known as India Software Engineering Conference), ISEC 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1175,,Natural Language Processing for Requirements Engineering,10.1145/3444689,Accepted,,,Accepted,
+1176,,Augmented Reality for Programming Teaching: An Exploratory Study,10.1109/EDUCON54358.2023.10125256,Rejected,,,Rejected,
+1177,,A Systematic Literature Review on Rapid Control Prototyping Applications,10.1109/RITA.2023.3250559,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1178,,Operationalizing Machine Learning Models - A Systematic Literature Review,10.1145/3526073.3527584,Accepted,,,Accepted,
+1179,,Construct Validity in Software Engineering,10.1109/TSE.2022.3176725,Rejected,,,Rejected,
+1180,,Teaching Methods in Software Engineering A Systematic Review,10.1109/MS.2022.3152629,Rejected,,,Rejected,
+1181,,"Proceedings - 2023 30th Asia-Pacific Software Engineering Conference, APSEC 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1182,,A New Way of Cataloging Research through Grounded Theory,10.3390/app13105889,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1183,,Machine Learning for Detecting Data Exfiltration,10.1145/3442181,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1184,,Ethics: What is the Research Scenario in the Brazilian Symposium SBQS?,10.1145/3493244.3493249,Accepted,,,Accepted,
+1185,,Data Preparation for Software Vulnerability Prediction: A Systematic Literature Review,10.1109/TSE.2022.3171202,Accepted,,,Accepted,
+1186,,Economical Requirements Elicitation Techniques during COVID-19: A Systematic Literature Review,10.32604/cmc.2021.013263,Accepted,,,Accepted,
+1187,,Ensemble Effort Estimation: An updated and extended systematic literature review,10.1016/j.jss.2022.111542,Accepted,,,Accepted,
+1188,,The application of continuous practices in higher computer science education - A systematic literature review,10.23919/MIPRO52101.2021.9597101,Accepted,,,Accepted,
+1189,,Software development model in Small and Medium Enterprises: A still uncertain process,10.23919/CISTI54924.2022.9820075,Accepted,,,Accepted,
+1190,,Software engineering research on the Robot Operating System: A systematic mapping study,10.1016/j.jss.2022.111574,Accepted,,,Accepted,
+1191,,CIbSE 2022 - XXV Ibero-American Conference on Software Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1192,,"Proceedings of the ACM International Conference on Evaluation and Assessment in Software Engineering, EASE 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1193,,"2022 1st International Conference on Software Engineering and Information Technology, ICoSEIT 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1194,,Building an Electronic Resource of Systematic Reviews in Computing,10.1109/ICOCO59262.2023.10397762,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1195,,Applications of Monte-Carlo Tree Search in Software Engineering,10.1109/ICMEAE58636.2022.00032,Accepted,,,Accepted,
+1196,,A software engineering perspective on engineering machine learning systems: State of the art and challenges,10.1016/j.jss.2021.111031,Accepted,,,Accepted,
+1197,,A Hybrid Systematic Review Approach on Complexity Issues in Data-Driven Fuzzy Inference Systems Development,10.15388/21-INFOR444,Accepted,,,Accepted,
+1198,,Functional and Technical Aspects of Self-management mHealth Apps: Systematic App Search and Literature Review,10.2196/29767,Accepted,,,Accepted,
+1199,,Industry-Academy Collaboration in Agile Methodology: a Systematic Literature Review,10.23919/CISTI54924.2022.9820166,Accepted,,,Accepted,
+1200,,Educational Software Requirements Elicitation Techniques: Including Children with Autistic Spectrum Condition,10.5220/0011078200003182,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1201,,How Tertiary Studies perform Quality Assessment of Secondary Studies in Software Engineering,,Rejected,,,Rejected,
+1202,,Challenges in using Machine Learning to Support Software Engineering,,Accepted,,,Accepted,
+1203,,Understanding Developers' Contribution Motivation in Stack Overflow: A Systematic Review,10.1109/APSEC60848.2023.00046,Accepted,,,Accepted,
+1204,,"Data management in microservices: State of the practice, challenges, and research directions",10.14778/3484224.3484232,Accepted,,,Accepted,
+1205,,Evidence-informed software engineering and the systematic literature review,10.1201/b16812-87,Accepted,,,Accepted,
+1206,,Outsourcing with distributed teams in large-scale agile environments,,Accepted,,,Accepted,
+1207,,Reviewing Dynamic Feature Location Techniques: Basic Elements and Challenges,10.1109/3ICT53449.2021.9581921,Accepted,,,Accepted,
+1208,,Brain and autonomic nervous system activity measurement in software engineering: A systematic literature review,10.1016/j.jss.2021.110946,Accepted,,,Accepted,
+1209,,"Academic search engines: Constraints, bugs, and recommendations",10.1145/3548659.3561310,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1210,,Machine Learning in Software Development Life Cycle: A Comprehensive Review,10.5220/0011040600003176,Accepted,,,Accepted,
+1211,,"Proceedings - 3rd Workshop on Gender Equality, Diversity, and Inclusion in Software Engineering, GEICSE 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1212,,Sustainable software engineering-have we neglected the software engineer's perspective?,10.1109/ASEW52652.2021.00059,Rejected,,,Rejected,
+1213,,Benefits and Challenges of the Behavior-Driven Development: A Systematic Literature Review,10.1109/CONISOFT58849.2023.00016,Accepted,,,Accepted,
+1214,,Current Trends in Blended and Online Learning,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1215,,Assessing attitudes towards evidence-based software engineering in a government agency,10.1016/j.infsof.2022.107101,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1216,,"Correction to: Analysing app reviews for software engineering: a systematic literature review (Empirical Software Engineering, (2022), 27, 2, (43), 10.1007/s10664-021-10065-7)",10.1007/s10664-022-10135-4,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1217,,Sentiment analysis for software quality assessment,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1218,,Software as storytelling: A systematic literature review,10.1016/j.cosrev.2022.100517,Accepted,,,Accepted,
+1219,,Security Assurance Model of Software Development for Global Software Development Vendors,10.1109/ACCESS.2022.3178301,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1220,,A systematic mapping study and practitioner insights on the use of software engineering practices to develop MVPs,10.1016/j.infsof.2022.107144,Accepted,,,Accepted,
+1221,,Bioinspired Algorithms in Software Testing: A Systematic Literature Review,10.1109/ICMEAE58636.2022.00033,Accepted,,,Accepted,
+1222,,A new measure to assess the systematicity of the abstracts of reviews self-identifying as systematic reviews,10.1109/APSEC57359.2022.00088,Rejected,,,Rejected,
+1223,,Systematic literature review of validation methods for AI systems,10.1016/j.jss.2021.111050,Rejected,,,Rejected,
+1224,,"Software engineering techniques for statically analyzing mobile apps: research trends, characteristics, and potential for industrial adoption",10.1186/s13174-021-00134-x,Accepted,,,Accepted,
+1225,,Assessing expert system-assisted literature reviews with a case study,10.1016/j.eswa.2022.116958,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1226,,SEKE 2022 - Proceedings of the 34th International Conference on Software Engineering and Knowledge Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1227,,"A Review of Gamification under Various Users, Fields & Applications",10.14445/22315381/IJETT-V71I1P229,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1228,,A Systematic Review of Metamodelling in Software Engineering,10.1007/978-3-030-47411-9_1,Accepted,,,Accepted,
+1229,,Systematic Literature Review on Cost-Efficient Deep Learning,10.1109/ACCESS.2023.3275431,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1230,,Blockchain technology and software engineering practices: a systematic review of literature using topic modelling approach,10.1007/s13198-022-01823-x,Accepted,,,Accepted,
+1231,,Enterprise architecture measurement: A systematic literature review,,Rejected,,,Rejected,
+1232,,"Proceedings - Workshop on Software Engineering for Responsible AI, SE4RAI 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1233,,Mobile app privacy in software engineering research: A systematic mapping study,10.1016/j.infsof.2020.106466,Accepted,,,Accepted,
+1234,,Applying Artificial Intelligence for Talent Retention: a Systematic Literature Review,10.23919/CISTI58278.2023.10211299,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1235,,Evaluation of chatbots usability experimentation,10.18293/SEKE2021-053,Rejected,,,Rejected,
+1236,,An Agile Compliance Framework for the European Cooperation for Space Standardization,10.1109/AERO55745.2023.10115917,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1237,,An Investigation of Currently Used Aspects in Model Transformation Development,10.1007/978-3-030-75418-1_19,Accepted,,,Accepted,
+1238,,Reliable requirements engineering practices for covid-19 using blockchain,10.3390/su13126748,Accepted,,,Accepted,
+1239,,The screening phase in systematic reviews: Can we speed up the process?,10.1016/bs.adcom.2021.01.006,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1240,,Taxonomical Classification and Systematic Review on Microservices,10.14445/22315381/IJETT-V70I3P225,Accepted,,,Accepted,
+1241,,Value-oriented quality metrics in software development: Practical relevance from a software engineering perspective,10.1049/sfw2.12051,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1242,,A systematic mapping study of source code representation for deep learning in software engineering,10.1049/sfw2.12064,Accepted,,,Accepted,
+1243,,Explainable Rules and Heuristics in AI Algorithm Recommendation Approaches—A Systematic Literature Review and Mapping Study,10.32604/cmes.2023.023897,Accepted,,,Accepted,
+1244,,ESSE 2022 - 2022 3rd European Symposium on Software Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1245,,Big Data Maturity Assessment Models: A Systematic Literature Review,10.3390/bdcc7010002,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1246,,Musculoskeletal Ergonomic Implications in Smartphone Users: A Systematic Review,10.1007/978-3-030-74611-7_117,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1247,,Application of Artificial Intelligence in Software Development Life Cycle: A Systematic Mapping Study,10.1007/978-981-19-9512-5_60,Accepted,,,Accepted,
+1248,,Software Project Management Education: A Systematic Review,10.21015/vtse.v9i3.702,Accepted,,,Accepted,
+1249,,Community smells—The sources of social debt: A systematic literature review,10.1016/j.infsof.2022.107078,Accepted,,,Accepted,
+1250,,Towards Development of a Mobile Application to Evaluate Mental Health: Systematic Literature Review,10.1007/978-3-030-63329-5_16,Accepted,,,Accepted,
+1251,,Challenges in Combining Agile Development and CMMI: A Systematic Literature Review,10.1145/3457784.3457803,Accepted,,,Accepted,
+1252,,Guidelines for Promoting Software Product Line Experiments,10.1145/3483899.3483909,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1253,,Systematic Literature Review on Security Risks and its Practices in Secure Software Development,10.1109/ACCESS.2022.3140181,Accepted,,,Accepted,
+1254,,Systematic Mapping Study on Security Approaches in Secure Software Engineering,10.1109/ACCESS.2021.3052311,Accepted,,,Accepted,
+1255,,On the utilization of non-quality assessed literature in software engineering research,10.1002/smr.2464,Rejected,,,Rejected,
+1256,,Software Reusability Estimation Using Machine Learning Techniques—A Systematic Literature Review,10.1007/978-981-15-7804-5_5,Rejected,,,Rejected,
+1257,,Reusability and discovery models in software systems: a systematic literature review,10.5381/jot.2022.21.4.a3,Accepted,,,Accepted,
+1258,,"2023 26th ACIS International Winter Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing, SNPD-Winter 2023",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1259,,How Should Software Engineering Secondary Studies Include Grey Material?,10.1109/TSE.2022.3165938,Rejected,,,Rejected,
+1260,,Testing anticipatory systems: A systematic mapping study on the state of the art,10.1016/j.jss.2022.111387,Accepted,,,Accepted,
+1261,,Coloured Petri nets for abstract test generation in software engineering,10.1002/stvr.1837,Accepted,,,Accepted,
+1262,,A reference architecture for validating security across multi-cloud computing systems,10.1145/3463274.3463345,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1263,,"Proceedings - 2021 IEEE/ACM 1st Workshop on AI Engineering - Software Engineering for AI, WAIN 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1264,,Using Natural Language Processing to Build Graphical Abstracts to be used in Studies Selection Activity in Secondary Studies,10.1109/SEAA53835.2021.00009,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1265,,Ubiquitous healthcare: a systematic mapping study,10.1007/s12652-020-02513-x,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1266,,Decision-Making Taxonomy of DevOps Success Factors Using Preference Ranking Organization Method of Enrichment Evaluation,10.1155/2022/2600160,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1267,,Learning software configuration spaces: A systematic literature review,10.1016/j.jss.2021.111044,Accepted,,,Accepted,
+1268,,Ai for iot application: An systematic review,10.4018/978-1-6684-6519-6.ch008,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1269,,Grey Literature in Software Engineering: A critical review,10.1016/j.infsof.2021.106609,Rejected,,,Rejected,
+1270,,A Systematic Review and Thematic Analysis of Community-Collaborative Approaches to Computing Research,10.1145/3491102.3517716,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1271,,Sentiment analysis tools in software engineering: A systematic mapping study,10.1016/j.infsof.2022.107018,Accepted,,,Accepted,
+1272,,"Cross-Language Plagiarism Detection: Methods, Tools, and Challenges: A Systematic Review",10.18517/ijaseit.12.2.14711,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1273,,4D Simulation Research in Construction: A Systematic Mapping Study,10.1007/s11831-022-09873-x,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1274,,A systematic mapping study addressing the reliability of mobile applications: The need to move beyond testing reliability,10.1016/j.jss.2021.111166,Accepted,,,Accepted,
+1275,,On the Concept of Transparency: A Systematic Literature Review,10.1109/ACCESS.2022.3200487,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1276,,A standard framework for gamification evaluation in education and training of software engineering: An evaluation from a proof of concept,10.1109/FIE49875.2021.9637232,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1277,,The Internet of Things and Architectures of Big Data Analytics: Challenges of Intersection at Different Domains,10.1109/ACCESS.2022.3140409,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1278,,Evaluation of IoT Measurement Solutions from a Metrology Perspective,10.32604/CSSE.2023.039736,Rejected,,,Rejected,
+1279,,Immersive Technology Systematic Review and Challenges,10.1109/ICETSIS55481.2022.9888855,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1280,,GIRE: Gender-Inclusive Requirements Engineering,10.1016/j.datak.2022.102108,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1281,,"Proceedings - 2021 47th Euromicro Conference on Software Engineering and Advanced Applications, SEAA 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1282,,Gamification in Engineering Education during COVID-19: A Systematic Review on Design Considerations and Success Factors in its Implementation,10.26803/ijlter.22.6.17,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1283,,Use and Misuse of the Term 'Experiment' in Mining Software Repositories Research,10.1109/TSE.2021.3113558,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1284,,A Research Landscape of Software Engineering Education,10.1109/APSEC53868.2021.00026,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1285,,Systematic Mapping Study on RFID Technology,10.1109/ACCESS.2022.3140475,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1286,,"6th International Conference on Internet of Things, ICIOT 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1287,,Applying and Researching DevOps: A Tertiary Study,10.1109/ACCESS.2022.3171803,Rejected,,,Rejected,
+1288,,A Systematic Literature Review on Robust Swarm Intelligence Algorithms in Search-Based Software Engineering,10.1155/2023/4577581,Accepted,,,Accepted,
+1289,,A Systematic Literature Review on the Evaluation of Business Simulation Games Using PRISMA,,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1290,,"Blended Learning Models, Curricula, and Gamification in Project Management Education",10.1109/ACCESS.2022.3180355,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+1291,,Proceedings of EASE 2021 - Evaluation and Assessment in Software Engineering,,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1292,,"13th International Conference on Software Business, ICSOB 2022",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1293,,"A bibliometric assessment of software engineering themes, scholars and institutions (2013–2020)",10.1016/j.jss.2021.111029,Accepted,,,Accepted,
+1294,,Methodological Principles for Reproducible Performance Evaluation in Cloud Computing,10.1109/TSE.2019.2927908,Rejected,,,Rejected,
+1295,,Model-Driven User Interface Development: A Systematic Mapping,10.1007/978-3-031-24709-5_9,Accepted,,,Accepted,
+1296,,Developing Mobile Applications Via Model Driven Development: A Systematic Literature Review,10.1016/j.infsof.2021.106693,Accepted,,,Accepted,
+1297,,"Proceedings of 2021 International Conference on Data and Software Engineering: Data and Software Engineering for Supporting Sustainable Development Goals, ICoDSE 2021",,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+1298,,Using biometric data in software engineering: a systematic mapping study,10.1080/0144929X.2020.1734086,Accepted,,,Accepted,
+1299,,Functional Requirement-Based Test Case Prioritization in Regression Testing: A Systematic Literature Review,10.1007/s42979-021-00821-3,Accepted,,,Accepted,
+1300,,Challenges to project management in distributed software development: A systematic literature review,10.1002/9781119821779.ch12,Accepted,,,Accepted,
