@@ -1,0 +1,485 @@
+row,parsifal_id,title,doi,status,exclusion_criterion,justification,original_status,original_criterion
+3901,,Lost in Gamification Design: A Scientometric Analysis,10.1007/978-3-031-60692-2_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3902,,Evaluation of Generative AI-Assisted Software Design and Engineering: A User-Centered Approach,10.1007/978-3-031-60606-9_3,Accepted,,,Accepted,
+3903,,Literature Reviews,10.1007/978-3-031-60533-8_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3904,,Socio-Technical Grounded Theory: An Overview,10.1007/978-3-031-60533-8_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3905,,Future Directions in Qualitative Research,10.1007/978-3-031-60533-8_14,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3906,,Theory Development,10.1007/978-3-031-60533-8_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3907,,About This Book,10.1007/978-3-031-60533-8_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3908,,Design Mobile Exergames to Large-Scalely Promote Adolescent Physical Activity Based on Interval Training Theory,10.1007/978-3-031-60458-4_4,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3909,,Making Explicit the Problem and Context to Address in Project-Based Software Engineering Courses,10.1007/978-3-031-60125-5_26,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3910,,Hybrid Conceptual Modelling of Social and Socio-technical Systems Within Organisations: A Qualitative Semi-systematic Review,10.1007/978-3-031-59999-6_3,Accepted,,,Accepted,
+3911,,Blockchain Technology,10.1007/978-3-031-59770-1_7,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3912,,Usability of Voice Assistants in Healthcare: A Systematic Literature Review,10.1007/978-3-031-59717-6_25,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3913,,Enabling Interdisciplinary Research in Open Science: Open Science Data Network,10.1007/978-3-031-59465-6_2,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3914,,UX Data Visualization: Supporting Software Professionals in Exploring Users’ Interaction Data,10.1007/978-3-031-59235-5_17,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3915,,Security Assurance in the Software Development Process: A Systematic Literature Review,10.1007/978-3-031-59107-5_2,Accepted,,,Accepted,
+3916,,Approach for Feature Models Definition in Software Product Lines Based on Collaborative Work,10.1007/978-3-031-57982-0_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3917,,Generative AI-Driven Digital Assistance for E-Learning: A Novel Paradigm for Personalized Recommendations,10.1007/978-3-031-57402-3_10,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3918,,Opportunities and Limitations of AI in Human-Centered Design a Research Preview,10.1007/978-3-031-57327-9_9,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3919,,Candidate Solutions for Defining Explainability Requirements of AI Systems,10.1007/978-3-031-57327-9_8,Accepted,,,Accepted,
+3920,,Operationalizing Machine Learning Using Requirements-Grounded MLOps,10.1007/978-3-031-57327-9_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3921,,Towards a Comprehensive Ontology for Requirements Engineering for AI-Powered Systems,10.1007/978-3-031-57327-9_14,Accepted,,,Accepted,
+3922,,Natural2CTL: A Dataset for Natural Language Requirements and Their CTL Formal Equivalents,10.1007/978-3-031-57327-9_13,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3923,,Designing NLP-Based Solutions for Requirements Variability Management: Experiences from a Design Science Study at Visma,10.1007/978-3-031-57327-9_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3924,,A Tertiary Study on AI for Requirements Engineering,10.1007/978-3-031-57327-9_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3925,,How Explainable Is Your System? Towards a Quality Model for Explainability,10.1007/978-3-031-57327-9_1,Accepted,,,Accepted,
+3926,,ML-Enabled Systems Model Deployment and Monitoring: Status Quo and Problems,10.1007/978-3-031-56281-5_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3927,,Requirements Engineering Using Generative AI: Prompts and Prompting Patterns,10.1007/978-3-031-55642-5_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3928,,DAnTE: A Taxonomy for the Automation Degree of Software Engineering Tasks,10.1007/978-3-031-55642-5_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3929,,Personalized Persuasive Technologies in Health and Wellness: From Theory to Practice,10.1007/978-3-031-55109-3_10,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3930,,Vulnerabilities Introduced by LLMs Through Code Suggestions,10.1007/978-3-031-54827-7_9,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3931,,Enhancing Security Awareness and Education for LLMs,10.1007/978-3-031-54827-7_18,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3932,,Feeling the Elephant: Insiders’ Perspectives on the Metaverse,10.1007/978-3-031-53227-6_30,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3933,,Investigating the Barriers that Women Face in Software Development Teams Focusing on the Context of Proprietary Software Ecosystems,10.1007/978-3-031-53227-6_12,Accepted,,,Accepted,
+3934,,Review of the Literature on AI-Enhanced Augmented Reality in Education,10.1007/978-3-031-52005-1_2,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3935,,Quality Assurance and Documentation Related to Architectures,10.1007/978-3-031-51335-0_14,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3936,,The Architecture is the Blueprint for the Code,10.1007/978-3-031-51335-0_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3937,,Nexus Between Psychological Safety and Non-Technical Debt in Large-Scale Agile Enterprise Resource Planning Systems Development,10.1007/978-3-031-51075-5_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3938,,Model-Based Testing Approach for Financial Technology Platforms: An Industrial Implementation,10.1007/978-3-031-50423-5_8,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3939,,An Analysis of the Barriers Preventing the Implementation of MLOps,10.1007/978-3-031-50188-3_10,Accepted,,,Accepted,
+3940,,Strategic Roadmap for Digital Transformation Based on Measuring Industry 4.0 Maturity and Readiness,10.1007/978-3-031-49339-3_21,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3941,,"The Journey to Serverless Migration: An Empirical Analysis of Intentions, Strategies, and Challenges",10.1007/978-3-031-49266-2_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3942,,Social Sustainability Approaches for Software Development: A Systematic Literature Review,10.1007/978-3-031-49266-2_33,Accepted,,,Accepted,
+3943,,On Fixing Bugs: Do Personality Traits Matter?,10.1007/978-3-031-49266-2_31,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3944,,Design Patterns Understanding and Use in the Automotive Industry: An Interview Study,10.1007/978-3-031-49266-2_21,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3945,,Assessing IDEA Diagrams for Supporting Analysis of Capabilities and Issues in Technical Debt Management,10.1007/978-3-031-49266-2_17,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3946,,What Data Scientists (Care To) Recall,10.1007/978-3-031-49266-2_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3947,,A Literature Survey of Assertions in Software Testing,10.1007/978-3-031-49252-5_8,Accepted,,,Accepted,
+3948,,How Do NATO Members Define Cyber Operations?,10.1007/978-3-031-49212-9_2,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3949,,Navigating the Landscape of AI Ethics and Responsibility,10.1007/978-3-031-49008-8_8,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3950,,Software Quality in the IOT in Health Sector and Commerce Sector,10.1007/978-3-031-48858-0_2,Accepted,,,Accepted,
+3951,,Consolidation of Ground Truth Sets for Weakness Detection in Smart Contracts,10.1007/978-3-031-48806-1_28,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3952,,Fantastic MASs and Where to Find Them: First Results and Lesson Learned,10.1007/978-3-031-48539-8_16,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3953,,Engineering Self-adaptive Microservice Applications: An Experience Report,10.1007/978-3-031-48421-6_16,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3954,,Quality Assessment and Assurance of Machine Learning Systems: A Comprehensive Approach,10.1007/978-3-031-48325-7_20,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3955,,How Inclusive Is Conceptual Modeling? A Systematic Review of Literature and Tools for Disability-Aware Conceptual Modeling,10.1007/978-3-031-47262-6_4,Accepted,,,Accepted,
+3956,,Use of Competency Questions in Ontology Engineering: A Survey,10.1007/978-3-031-47262-6_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3957,,A Safari for Deviating GoF Pattern Definitions and Examples on the Web,10.1007/978-3-031-47262-6_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3958,,Empirical Exploration of Open-Source Issues for Predicting Privacy Compliance,10.1007/978-3-031-47112-4_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3959,,Team Productivity Factors in Agile Software Development: An Exploratory Survey with Practitioners,10.1007/978-3-031-46813-1_18,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3960,,Challenges to Use Role Playing in Software Engineering Education: A Rapid Review,10.1007/978-3-031-46813-1_17,Accepted,,,Accepted,
+3961,,A Domain-Specific Language and Model-Based Engine for Implementing IoT Dashboard Web Applications,10.1007/978-3-031-45438-7_28,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3962,,Comparison of Smart Contract Platforms from the Perspective of Developers,10.1007/978-3-031-44920-8_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3963,,Scaling Agility in Large Software Development Projects: A Systematic Literature Review,10.1007/978-3-031-44721-1_59,Accepted,,,Accepted,
+3964,,Usefulness of Automatic Static Analysis Tools: Evidence from Four Case Studies,10.1007/978-3-031-44412-8_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3965,,Model-Driven Engineering of Microservice Architectures—The LEMMA Approach,10.1007/978-3-031-44412-8_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3966,,From Design to Reality: An Overview of the MontiThings Ecosystem for Model-Driven IoT Applications,10.1007/978-3-031-44412-8_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3967,,Elevating Software Quality Through Product Discovery Techniques: Key Findings from a Grey Literature Review,10.1007/978-3-031-43703-8_4,Accepted,,,Accepted,
+3968,,Scientific Workflow Management for Software Quality Assessment Replication: An Open Source Architecture,10.1007/978-3-031-43703-8_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3969,,Measuring Acceptance and Benefits of AI-Based Resilience Services,10.1007/978-3-031-43666-6_9,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3970,,Evaluating Knowledge Graphs with Hybrid Intelligence,10.1007/978-3-031-43458-7_49,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3971,,The Influence of Online Ratings and Reviews in Consumer Buying Behavior: A Systematic Literature Review,10.1007/978-3-031-42788-6_8,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3972,,Formalization Quality in Isabelle,10.1007/978-3-031-42753-4_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3973,,Carving Sustainability into Architecture Knowledge Practice,10.1007/978-3-031-42592-9_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3974,,Analysing Interoperability in Digital Twin Software Architectures for Manufacturing,10.1007/978-3-031-42592-9_12,Accepted,,,Accepted,
+3975,,Mapping the Evolutionary Journey of TRIZ and Pioneering Its Next S-Curve in the Age of AI-Aided Invention,10.1007/978-3-031-42532-5_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3976,,Managing Ethical Requirements Elicitation,10.1007/978-3-031-42307-9_19,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3977,,Exploring the Experiences of People Who Inherited Digital Assets from Deceased Users: A Search for Better Computing Solutions,10.1007/978-3-031-42286-7_28,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3978,,"A Taxonomy of Vulnerabilities, Attacks, and Security Solutions in Industrial PLCs",10.1007/978-3-031-42212-6_1,Accepted,,,Accepted,
+3979,,A Descriptive and Historical Review of STEM + C Research: A Bibliometric Study,10.1007/978-3-031-40501-3_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3980,,Design Science Research in Information Systems as Educational Technology in Teaching and Learning Environments: A Systematic Literature Review,10.1007/978-3-031-40113-8_38,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3981,,Key Principles Pertinent to User Experience Design for Conversational User Interfaces: A Conceptual Learning Model,10.1007/978-3-031-40113-8_17,Accepted,,,Accepted,
+3982,,Successful Practices in Industry-Academy Collaboration in the Context of Software Agility: A Systematic Literature Review,10.1007/978-3-031-39386-0_14,Accepted,,,Accepted,
+3983,,Rescuing Relevant Features from Active Aging Surveys: A Data Mining Perspective,10.1007/978-3-031-37496-8_8,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3984,,A Family of Digital T Workflows and Architectures: Exploring Two Cases,10.1007/978-3-031-37228-5_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3985,,Evaluating the Effectiveness of Privacy and Security Promotion Strategies,10.1007/978-3-031-37120-2_9,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3986,,A Survey of Semantic Web Based Recommender Systems for E-Learning,10.1007/978-3-031-37105-9_33,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+3987,,Introducing Estimators—Abstraction for Easy ML Employment in Self-adaptive Architectures,10.1007/978-3-031-36889-9_25,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3988,,A Classification of Software-Architectural Uncertainty Regarding Confidentiality,10.1007/978-3-031-36840-0_8,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3989,,From Conceptual Specification to OO Specification,10.1007/978-3-031-36757-1_11,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3990,,Software Project Management Approaches Used in the Context of Agile Development: A Systematic Literature Mapping,10.1007/978-3-031-36597-3_4,Accepted,,,Accepted,
+3991,,Assessing Sustainability Impacts of Systems: SuSAF and the SDGs,10.1007/978-3-031-36597-3_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3992,,Infrastructure-as-Code Ecosystems,10.1007/978-3-031-36060-2_9,Accepted,,,Accepted,
+3993,,The GitHub Development Workflow Automation Ecosystems,10.1007/978-3-031-36060-2_8,Accepted,,,Accepted,
+3994,,Emotion Analysis in Software Ecosystems,10.1007/978-3-031-36060-2_5,Accepted,,,Accepted,
+3995,,"Machine Learning for Managing Modeling Ecosystems: Techniques, Applications, and a Research Vision",10.1007/978-3-031-36060-2_10,Accepted,,,Accepted,
+3996,,An Introduction to Software Ecosystems,10.1007/978-3-031-36060-2_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3997,,Usability Evaluation Techniques for Virtual Environments: An Exploratory Study,10.1007/978-3-031-35927-9_31,Accepted,,,Accepted,
+3998,,"The Foundational Ontology ThingFO: Architectural Aspects, Concepts, and Applicability",10.1007/978-3-031-35924-8_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+3999,,Research on the Capability Maturity Model of Data Security in the Era of Digital Transformation,10.1007/978-3-031-35822-7_11,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4000,,Comparing Two Sets of Usability Heuristics in a User Experience Evaluation: A Case Study in an E-Commerce Mobile Application,10.1007/978-3-031-35702-2_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4001,,A Comparison Between Performing a Heuristic Evaluation Based on a Formal Process Using a System and the Traditional Way: A Case Study,10.1007/978-3-031-35702-2_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4002,,Teamwork in Software Development and What Personality Has to Do with It - An Overview,10.1007/978-3-031-35634-6_10,Accepted,,,Accepted,
+4003,,Method for Assessing the Potential Impact of Changes in Software Requirements of Agile Methodologies Based Projects,10.1007/978-3-031-35129-7_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4004,,Disjoint Routing Algorithms: A Systematic Literature Review,10.1007/978-3-031-34896-9_11,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4005,,Where Are the Readings Behind Your Concept Maps? Annotation-driven Concept Mapping,10.1007/978-3-031-34560-9_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4006,,Systematic Mapping of the Literature on the Conceptual Modeling of Industry 4.0,10.1007/978-3-031-34147-2_15,Accepted,,,Accepted,
+4007,,Software Sustainability Requirements for Knowledge Management Systems in the Cultural Heritage Domain,10.1007/978-3-031-34045-1_25,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4008,,Exploring the Context with Factors of Cloud Computing to Digital Transformation and Innovation,10.1007/978-3-031-34045-1_11,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4009,,A Novel Technique to Assess Agile Systems for Stability,10.1007/978-3-031-33976-9_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4010,,Describing and Organizing Semantic Web and Machine Learning Systems in the SWeMLS-KG,10.1007/978-3-031-33455-9_22,Accepted,,,Accepted,
+4011,,Code-Venture: A Mobile Serious Game for Introductory Programming,10.1007/978-3-031-33338-5_8,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4012,,Future Directions in Games for Serious Contexts: A Conversation About Transferability,10.1007/978-3-031-33338-5_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4013,,ENTRUST: Co-design and Validation of a Serious Game for Assessing Clinical Decision-Making and Readiness for Entrustment,10.1007/978-3-031-33338-5_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4014,,Performance on Software Architecture Design to Serious Games for Mobile Devices,10.1007/978-3-031-33338-5_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4015,,User Experience Evaluation Methods for Games in Serious Contexts,10.1007/978-3-031-33338-5_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4016,,Grand Challenges in Software Engineering for Games in Serious Contexts,10.1007/978-3-031-33338-5_13,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4017,,Designing a Serious Game for Cybersecurity Education,10.1007/978-3-031-33338-5_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4018,,Applying Leaderboards for Quality Improvement in Software Development Projects,10.1007/978-3-031-33338-5_11,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4019,,A Framework for the Gamification of GUI Testing,10.1007/978-3-031-33338-5_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4020,,Enterprise Modeling for Machine Learning: Case-Based Analysis and Initial Framework Proposal,10.1007/978-3-031-33080-3_33,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4021,,Addressing Trust Issues in Supply-Chain Management Systems Through Blockchain Software Patterns,10.1007/978-3-031-33080-3_17,Accepted,,,Accepted,
+4022,,Automated Assessment in Computer Science: A Bibliometric Analysis of the Literature,10.1007/978-3-031-33023-0_11,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4023,,z-Commerce: Designing a Data-Minimizing One-Click Checkout Solution,10.1007/978-3-031-32808-4_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4024,,Crowdsourcing as a Future Collaborative Computing Paradigm,10.1007/978-3-031-32397-3_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4025,,A Catalog of Source Code Metrics – A Tertiary Study,10.1007/978-3-031-31488-9_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4026,,Attainable Game-Based-Artifacts—A Introspection of the Intersection of Fun and Function,10.1007/978-3-031-30595-5_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4027,,What is the State-Of-The-Art Contribution of the Higher Education System to the Digital Economy: A Systematic Mapping Study on Changes and Challenges,10.1007/978-3-031-30258-9_37,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4028,,Eliciting Security Requirements – An Experience Report,10.1007/978-3-031-29786-1_25,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4029,,A Product Owner’s Navigation in Power Imbalance Between Business and IT: An Experience Report,10.1007/978-3-031-29786-1_24,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4030,,Automatically Classifying Kano Model Factors in App Reviews,10.1007/978-3-031-29786-1_17,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4031,,A Requirements Engineering Perspective to AI-Based Systems Development: A Vision Paper,10.1007/978-3-031-29786-1_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4032,,Requirements Engineering for Automotive Perception Systems: An Interview Study,10.1007/978-3-031-29786-1_13,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4033,,Requirements Engineering Issues Experienced by Software Practitioners: A Study on Stack Exchange,10.1007/978-3-031-29786-1_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4034,,Continuously Adapting Software,10.1007/978-3-031-29053-4_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4035,,Towards the Success of DevOps Environments in Software Organizations: A Conceptual Model Approach,10.1007/978-3-031-28472-4_5,Accepted,,,Accepted,
+4036,,Internet of Things Applications for Cold Chain Vaccine Tracking: A Systematic Literature Review,10.1007/978-3-031-28332-1_37,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4037,,Quality Assessment of Open Educational Resources: A Systematic Review,10.1007/978-3-031-28332-1_35,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4038,,Making Sense of Failure Logs in an Industrial DevOps Environment,10.1007/978-3-031-28332-1_25,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4039,,Supporting Technical Adaptation and Implementation of Digital Twins in Manufacturing,10.1007/978-3-031-28332-1_21,Accepted,,,Accepted,
+4040,,Business Model for Indie Studios in Game Software Ecosystems,10.1007/978-3-031-27639-2_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4041,,Towards Engineering AI Planning Functionalities as Services,10.1007/978-3-031-26507-5_18,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4042,,"AI and ML in School Level Computing Education: Who, What and Where?",10.1007/978-3-031-26438-2_16,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4043,,What is Computing Education Research (CER)?,10.1007/978-3-031-25336-2_2,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4044,,Computing Education Research in the UK & Ireland,10.1007/978-3-031-25336-2_19,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4045,,Computing Education Research in the Global South,10.1007/978-3-031-25336-2_15,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4046,,Representing Technical Standards as Knowledge Graph to Guide the Design of Industrial Systems,10.1007/978-3-031-25312-6_71,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4047,,Towards a Requirements Co-engineering Improvement Framework: Supporting Digital Delivery Methods in Complex Infrastructure Projects,10.1007/978-3-031-25182-5_26,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4048,,Model-Driven Engineering Applied to User Interfaces. A Systematic Literature Review,10.1007/978-3-031-24985-3_42,Accepted,,,Accepted,
+4049,,Psychological Models and Instruments Employed to Identify Personality Traits of Software Developers: A Systematic Mapping Study,10.1007/978-3-031-24709-5_11,Accepted,,,Accepted,
+4050,,ARCORE: A Requirements Dataset for Service Identification,10.1007/978-3-031-24094-2_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4051,,Model and Program Transformation,10.1007/978-3-031-23669-3_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4052,,Feature Modeling,10.1007/978-3-031-23669-3_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4053,,Software Product Lines,10.1007/978-3-031-23669-3_11,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4054,,Developing a Checklist for Evaluating Virtual Learning Environments Through the Analysis of Evaluation Reports from an Educational Organization,10.1007/978-3-031-22131-6_28,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4055,,The Use of Multiple Criteria Decision Aiding Methods in Recommender Systems: A Literature Review,10.1007/978-3-031-21686-2_37,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4056,,Leverage Software Containers Adoption by Decreasing Cyber Risks and Systemizing Refactoring of Monolithic Applications,10.1007/978-3-031-21388-5_55,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4057,,Developing a Critical Success Factor Model for DevOps,10.1007/978-3-031-21388-5_53,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4058,,Architectural Degradation and Technical Debt Dashboards,10.1007/978-3-031-21388-5_49,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4059,,A/B Testing in the Small: An Empirical Exploration of Controlled Experimentation on Internal Tools,10.1007/978-3-031-21388-5_31,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4060,,Rapid Delivery of Software: The Effect of Alignment on Time to Market,10.1007/978-3-031-21388-5_24,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4061,,“To Clean Code or Not to Clean Code” A Survey Among Practitioners,10.1007/978-3-031-21388-5_21,Accepted,,,Accepted,
+4062,,Managing the Root Causes of “Internal API Hell”: An Experience Report,10.1007/978-3-031-21388-5_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4063,,The Evolution of Software Startup Research: A Survey of Literature,10.1007/978-3-031-20706-8_21,Accepted,,,Accepted,
+4064,,Definition of the Enterprise Integration Platforms as a Service—Towards a Common Understanding,10.1007/978-3-031-20706-8_12,Accepted,,,Accepted,
+4065,,Towards a Perspective to Analyze Emergent Systems in Health Domain,10.1007/978-3-031-20627-6_21,Accepted,,,Accepted,
+4066,,Current Opportunities and Challenges of Digital Game-Based Learning,10.1007/978-3-031-20212-4_38,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4067,,NATIONAL CYBER RESILIENCE AND ROLES FOR PUBLIC AND PRIVATE SECTOR STAKEHOLDERS,10.1007/978-3-031-20137-0_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4068,,Alignment Techniques in Domain-Specific Models,10.1007/978-3-031-19961-5_4,Accepted,,,Accepted,
+4069,,Capturing Dependencies Within Machine Learning via a Formal Process Model,10.1007/978-3-031-19759-8_16,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4070,,"LICOR: Beyond the Design System. A Proposal to Empower Teams to Develop Software in Compliance with the Principles of Accessibility, Usability, and Privacy by Design in the Extreme Contexts and Challenging Domains Post-COVID-19",10.1007/978-3-031-19679-9_18,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4071,,Team Productivity in Agile Software Development: A Systematic Mapping Study,10.1007/978-3-031-19647-8_32,Accepted,,,Accepted,
+4072,,A Hybrid Methodology Based on CRISP-DM and TDSP for the Execution of Preprocessing Tasks in Mexican Environmental Laws,10.1007/978-3-031-19496-2_6,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4073,,Maintainability Metrics for PLA Evaluation Based on ISO/IEC 25010,10.1007/978-3-031-18556-4_9,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4074,,Model-Based Testing of Software Product Lines,10.1007/978-3-031-18556-4_8,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4075,,Model-Based Inspections of Software Product Lines,10.1007/978-3-031-18556-4_7,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4076,,The SMarty Approach for UML-Based Software Product Lines,10.1007/978-3-031-18556-4_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4077,,Software Product Line Architectures,10.1007/978-3-031-18556-4_3,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4078,,Experimentally Based Evaluations of the SMarty Approach,10.1007/978-3-031-18556-4_20,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4079,,Variability Implementation and UML-Based Software Product Lines,10.1007/978-3-031-18556-4_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4080,,Controlled Experimentation of Software Product Lines,10.1007/978-3-031-18556-4_19,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4081,,Reengineering UML Class Diagram Variants into a Product Line Architecture,10.1007/978-3-031-18556-4_18,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4082,,Variability Representation in Software Process with the SMartySPEM Approach,10.1007/978-3-031-18556-4_17,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4083,,PlugSPL: An Environment to Support SPL Life Cycle,10.1007/978-3-031-18556-4_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4084,,PLeTs: A Software Product Line for Testing Tools,10.1007/978-3-031-18556-4_14,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4085,,M-SPLearning: A Software Product Line for Mobile Learning Applications,10.1007/978-3-031-18556-4_13,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4086,,Preventing Feature Interaction with Optimization Algorithms,10.1007/978-3-031-18556-4_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4087,,Optimizing Product-Line Architectures with MOA4PLA,10.1007/978-3-031-18556-4_11,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4088,,Principles of Software Product Lines,10.1007/978-3-031-18556-4_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4089,,Combining the Best of Two Worlds: Microservices and Micro Frontends as Basis for a New Plugin Architecture,10.1007/978-3-031-18304-1_1,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4090,,Design and Modeling in Pervasive Information Systems,10.1007/978-3-031-18176-4_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4091,,Mitigating Sovereign Data Exchange Challenges: A Mapping to Apply Privacy- and Authenticity-Enhancing Technologies,10.1007/978-3-031-17926-6_4,Accepted,,,Accepted,
+4092,,Guidelines for the Development of Common Ground-Based Relational Agents for Elderly,10.1007/978-3-031-17902-0_25,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4093,,A Survey on the Usability and User Experience of the Open Community Web Portals,10.1007/978-3-031-17615-9_28,Accepted,,,Accepted,
+4094,,Identifying Requirements and Quality Attributes from the Point of View of Users of Mobile Digital Libraries,10.1007/978-3-031-17615-9_27,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4095,,Human-Centric Ontology Evaluation: Process and Tool Support,10.1007/978-3-031-17105-5_14,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4096,,Weighted Altmetric Scores to Facilitate Literature Analyses,10.1007/978-3-031-16802-4_46,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4097,,A Systematic Survey of Architectural Approaches and Trade-Offs in Data De-identification,10.1007/978-3-031-16697-6_5,Accepted,,,Accepted,
+4098,,Identifying the Socio-Human Inputs and Implications in Robotic Process Automation (RPA): A Systematic Mapping Study,10.1007/978-3-031-16168-1_12,Accepted,,,Accepted,
+4099,,Assessment of a Gamified Automotive Software Development Environment,10.1007/978-3-031-15559-8_8,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4100,,A Neural Blockchain for Requirements Traceability: BC4RT Prototype,10.1007/978-3-031-15559-8_4,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4101,,Exploring Aspects of Agile Software Development Risk – Results from a MLR,10.1007/978-3-031-15559-8_35,Accepted,,,Accepted,
+4102,,Investigating the Use of Artificial Intelligence (AI) in Educational Settings: A Systematic Review,10.1007/978-3-031-15559-8_1,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4103,,Extracting Software Requirements from Unstructured Documents,10.1007/978-3-031-15168-2_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4104,,Building the MSR Tool Kaiaulu: Design Principles and Experiences,10.1007/978-3-031-15116-3_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4105,,Foundations and Research Agenda for Simulation of Smart Ecosystems Architectures,10.1007/978-3-031-15116-3_15,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4106,,"From Digitization to Digital Collaborative Service Designs: A Systematic Literature Review on the Categories, Concepts and Constructs of Industry 5.0",10.1007/978-3-031-14844-6_14,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4107,,A Systematic Literature Review on Relationship Between Internet Usage Behavior and Internet QoS in Campus,10.1007/978-3-031-14391-5_17,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4108,,A Lifecycle Framework for Semantic Web Machine Learning Systems,10.1007/978-3-031-14343-4_33,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4109,,Introducing Data Science Techniques into a Company Producing Electrical Appliances,10.1007/978-3-031-14343-4_20,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4110,,Architectural Decisions in AI-Based Systems: An Ontological View,10.1007/978-3-031-14179-9_2,Accepted,,,Accepted,
+4111,,Challenges and Potential Benefits of Adopting Product Line Engineering in Start-Ups: A Preliminary Study,10.1007/978-3-031-11686-5_18,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4112,,Extraction and Evolution of a Software Product Line from Existing Web-Based Systems,10.1007/978-3-031-11686-5_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4113,,Metrics of Sustainability and Energy Efficiency of Software Products and Process,10.1007/978-3-031-11658-2_2,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4114,,Grading Programming Assignments with an Automated Grading and Feedback Assistant,10.1007/978-3-031-11647-6_6,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4115,,A Context-Aware Approach to Personalized Feedback for Novice Programmers,10.1007/978-3-031-11647-6_10,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4116,,Errors in the Process of Modeling Business Processes,10.1007/978-3-031-11510-3_13,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4117,,Trends for the DevOps Security. A Systematic Literature Review,10.1007/978-3-031-11510-3_12,Accepted,,,Accepted,
+4118,,Simulation Games,10.1007/978-3-031-11085-6_5,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4119,,Philosophy and Modeling and Simulation,10.1007/978-3-031-11085-6_16,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4120,,Chapter 10 Requirements Engineering Challenges and Practices in Large-Scale Agile System Development,10.1007/978-3-031-10873-0_14,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4121,,Chapter 9 SimSAX: A Measure of Project Similarity Based on Symbolic Approximation Method and Software Defect Inflow,10.1007/978-3-031-10873-0_12,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4122,,Chapter 7 MESRAM – A Method for Assessing Robustness of Measurement Programs in Large Software Development Organizations and Its Industrial Evaluation,10.1007/978-3-031-10873-0_10,Rejected,Não é um estudo secundário,,Rejected,Não é um Estudo Secundário
+4123,,A Systematic Literature Review About Multi-objective Optimization for Distributed Manufacturing Scheduling in the Industry 4.0,10.1007/978-3-031-10562-3_12,Rejected,Não é um tópico da engenharia de software,,Rejected,Not is software engineering / production
+4124,,A Systematic Literature Review on Numerical Weather Prediction Models and Provenance Data,10.1007/978-3-031-10542-5_42,Accepted,,,Accepted,
+4125,,Integrated Models-Driven Framework to Generate Various Online and Print Tests,10.1007/978-3-031-10539-5_23,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4212,,Knowledge Sharing in Agile Settings: State of the Practice of Organizational Training,10.1007/978-3-030-85521-5_24,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4213,,30 Years of Automated GUI Testing: A Bibliometric Analysis,10.1007/978-3-030-85347-1_34,Accepted,,,Accepted,
+4214,,What We Talk About When We Talk About Software Test Flakiness,10.1007/978-3-030-85347-1_3,Accepted,,,Accepted,
+4219,,Safety Case Maintenance: A Systematic Literature Review,10.1007/978-3-030-83903-1_8,Accepted,,,Accepted,
+4227,,Model-Driven Engineering: A State of Affairs and Research Agenda,10.1007/978-3-030-79186-5_22,Accepted,,,Accepted,
+4230,,A Systematic Review of Data-Driven Approaches to Item Difficulty Prediction,10.1007/978-3-030-78292-4_3,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é da Engenharia de Software
+4231,,A Systematic Review of User-Centered Design Techniques Applied to the Design of Mobile Application User Interfaces,10.1007/978-3-030-78221-4_7,Accepted,,,Accepted,
+4232,,Web Analytics for User Experience: A Systematic Literature Review,10.1007/978-3-030-78221-4_21,Accepted,,,Accepted,
+4233,,Challenges and Opportunities on the Application of Heuristic Evaluations: A Systematic Literature Review,10.1007/978-3-030-78221-4_17,Accepted,,,Accepted,
+4267,,Technical Research Priorities for Big Data,10.1007/978-3-030-68176-0_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4268,,Startups Transitioning from Early to Growth Phase - A Pilot Study of Technical Debt Perception,10.1007/978-3-030-67292-8_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4269,,Communication of Changes in Continuous Software Development,10.1007/978-3-030-67292-8_7,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4272,,Reducing the Uncertainty of Agile Software Development Using a Random Forest Classification Algorithm,10.1007/978-3-030-67084-9_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4273,,Product Roadmapping Processes for an Uncertain Market Environment: A Grey Literature Review,10.1007/978-3-030-67084-9_7,Accepted,,,Accepted,
+4274,,A Systematic Literature Review on Implementing Non-functional Requirements in Agile Software Development: Issues and Facilitating Practices,10.1007/978-3-030-67084-9_6,Accepted,,,Accepted,
+4275,,Achieving Agility in IT Project Portfolios – A Systematic Literature Review,10.1007/978-3-030-67084-9_5,Accepted,,,Accepted,
+4276,,Challenges in Integrating SCRUM and the User-Centered Design Framework: A Systematic Review,10.1007/978-3-030-66919-5_6,Accepted,,,Accepted,
+4277,,Preparing Primary School Teachers for Teaching Computational Thinking: A Systematic Review,10.1007/978-3-030-66906-5_19,Accepted,,,Accepted,
+4278,,Data Analytics for Smart Decision-Making and Resilient Systems,10.1007/978-3-030-66661-3_13,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4279,,Mutation Testing for RoboChart,10.1007/978-3-030-66494-7_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4280,,An Exploratory Study on How Software Reuse is Discussed in Stack Overflow,10.1007/978-3-030-64694-3_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4281,,ReViz: A Tool for Automatically Generating Citation Graphs and Variants,10.1007/978-3-030-64452-9_10,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4282,,Compliance Requirements in Large-Scale Software Development: An Industrial Case Study,10.1007/978-3-030-64148-1_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4283,,"Dimensions of Consistency in GSD: Social Factors, Structures and Interactions",10.1007/978-3-030-64148-1_20,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4284,,Agile Leadership and Agile Management on Organizational Level - A Systematic Literature Review,10.1007/978-3-030-64148-1_2,Accepted,,,Accepted,
+4285,,From a Data Science Driven Process to a Continuous Delivery Process for Machine Learning Systems,10.1007/978-3-030-64148-1_12,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4286,,A Systematic Literature Review on Agile Coaching and the Role of the Agile Coach,10.1007/978-3-030-64148-1_1,Accepted,,,Accepted,
+4287,,Software Defect Prediction with Spiking Neural Networks,10.1007/978-3-030-63823-8_75,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4288,,Pointer Attack: Lessons Learned in Computer Concept Gamification,10.1007/978-3-030-63464-3_17,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4290,,Towards an Ontology Network on Human-Computer Interaction,10.1007/978-3-030-62522-1_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4291,,Goal-Based Strategy Exploration,10.1007/978-3-030-62136-0_9,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4292,,Engineering of Collaborative Embedded Systems,10.1007/978-3-030-62136-0_2,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4293,,Supporting the Creation of Digital Twins for CESs,10.1007/978-3-030-62136-0_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4294,,Language Engineering for Heterogeneous Collaborative Embedded Systems,10.1007/978-3-030-62136-0_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4295,,Creating Trust in Collaborative Embedded Systems,10.1007/978-3-030-62136-0_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4296,,Dynamic Software Project Scheduling Problem with PSO and Dynamic Strategies Based on Memory,10.1007/978-3-030-61377-8_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4297,,Inferring Performance from Code: A Review,10.1007/978-3-030-61362-4_17,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4298,,Heuristic Evaluation for the Assessment of Inclusive Tools in the Autism Treatment,10.1007/978-3-030-60149-2_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4299,,Optimized User Experience Design for Augmentative and Alternative Communication via Mobile Technology: Using Gamification to Enhance Access and Learning for Users with Severe Autism,10.1007/978-3-030-60149-2_32,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4300,,Microservices Backlog - A Model of Granularity Specification and Microservice Identification,10.1007/978-3-030-59592-0_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4301,,Threat Poker: Gamification of Secure Agile,10.1007/978-3-030-59291-2_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4302,,A Decision Support System for Pattern-Driven Software Architecture,10.1007/978-3-030-59155-7_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4303,,Mode Switching from a Security Perspective: First Findings of a Systematic Literature Review,10.1007/978-3-030-59028-4_6,Accepted,,,Accepted,
+4304,,Architectural Technical Debt: A Grounded Theory,10.1007/978-3-030-58923-3_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4305,,Towards Specific Software Engineering Practices for Early-Stage Startups,10.1007/978-3-030-58858-8_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4306,,An Approach for Software-Intensive Business Innovation Based on Experimentation in Non-software-Intensive Companies,10.1007/978-3-030-58858-8_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4307,,A Path for the Implementation of Best Practices for Software Requirements Management Process Using a Multimodel Environment,10.1007/978-3-030-58817-5_58,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4308,,BizDevOps: A Multivocal Literature Review,10.1007/978-3-030-58817-5_50,Accepted,,,Accepted,
+4309,,Requirements Re-usability in Global Software Development: A Systematic Mapping Study,10.1007/978-3-030-58811-3_68,Accepted,,,Accepted,
+4310,,Applying Machine Learning in Technical Debt Management: Future Opportunities and Challenges,10.1007/978-3-030-58793-2_5,Accepted,,,Accepted,
+4311,,On the Source Code Structure of Quantum Code: Insights from Q# and QDK,10.1007/978-3-030-58793-2_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4312,,Towards Guidelines for Assessing Qualities of Machine Learning Systems,10.1007/978-3-030-58793-2_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4313,,Measuring the Maturity of BizDevOps,10.1007/978-3-030-58793-2_16,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4314,,Systematic Literature Review of DevOps Models,10.1007/978-3-030-58793-2_15,Accepted,,,Accepted,
+4315,,Same but Different: Consistently Developing and Evolving Software Architecture Models and Their Implementation,10.1007/978-3-030-58617-1_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4316,,"Software Developers’ Work Habits and Expertise: Empirical Studies on Sketching, Code Plagiarism, and Expertise Development",10.1007/978-3-030-58617-1_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4319,,Technical Debt Management: A Systematic Literature Review and Research Agenda for Digital Government,10.1007/978-3-030-57599-1_10,Accepted,,,Accepted,
+4320,,Scenario-Based Requirements Elicitation for User-Centric Explainable AI,10.1007/978-3-030-57321-8_18,Accepted,,,Accepted,
+4321,,Integrating Approaches in Software Development: A Case Analysis in a Small Software Company,10.1007/978-3-030-56441-4_7,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4322,,What Motivates VSEs to Adopt an International Standard Such as ISO/IEC 29110? An Exploratory Analysis,10.1007/978-3-030-56441-4_55,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4324,,Gamified Strategy Oriented to Decrease SPI Change Resistance: A Case Study,10.1007/978-3-030-56441-4_23,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4325,,On the Development of a Model to Support the Combined Use of Agile Software Development with User-Centered Design and Lean Startup,10.1007/978-3-030-56441-4_16,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4327,,From Bounded Reachability Analysis of Linear Hybrid Automata to Verification of Industrial CPS and IoT,10.1007/978-3-030-55089-9_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4328,,Adoption of Requirements Engineering Methods in Game Development: A Literature and Postmortem Analysis,10.1007/978-3-030-53294-9_32,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4329,,Standardization,10.1007/978-3-030-53125-6_15,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4331,,Understanding the Augmented and Virtual Reality Business Ecosystem: An e3-value Approach,10.1007/978-3-030-52306-0_15,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4333,,Teaching Container-Based DevOps Practices,10.1007/978-3-030-50578-3_34,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4335,,Evaluation of Customer eXperience and Behaviour: A Literature Review,10.1007/978-3-030-49576-3_13,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4338,,A Combined Method for Usage of NLP Libraries Towards Analyzing Software Documents,10.1007/978-3-030-49435-3_32,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4339,,Modeling and Analyzing Architectural Diversity of Open Platforms,10.1007/978-3-030-49435-3_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4340,,Crypto-Trading. Rechargeable Token-Based Smart Energy Market Enabled by Blockchain and IoT Technology,10.1007/978-3-030-48340-1_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4342,,Exploring Sustainability in Real Cases of Emerging Small-to-Medium Enterprises Ecosystems,10.1007/978-3-030-46130-0_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4343,,Analysis and Refactoring of Software Systems Using Performance Antipattern Profiles,10.1007/978-3-030-45234-6_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4344,,Model-Based Tool Support for Service Design,10.1007/978-3-030-45234-6_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4345,,Explicit Alignment of Requirements and Architecture in Agile Development,10.1007/978-3-030-44429-7_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4346,,Improving Models and Understanding Model Changes,10.1007/978-3-030-43916-3_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4348,,Investigating the Impact of Developers Sentiments on Software Projects,10.1007/978-3-030-43020-7_34,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4350,,Variability Support in DSL Development,10.1007/978-3-030-42152-6_2,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4351,,DSL as Variable Software,10.1007/978-3-030-42152-6_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4352,,A Process Reference Model for UX,10.1007/978-3-030-41590-7_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4354,,CPS-PMBOK: How to Better Manage Cyber-Physical System Development Projects,10.1007/978-3-030-40783-4_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4355,,An Analysis of Automated Technical Debt Measurement,10.1007/978-3-030-40783-4_12,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4356,,Function Point Tree-Based Function Point Analysis: Improving Reproducibility Whilst Maintaining Accuracy in Function Point Counting,10.1007/978-3-030-40783-4_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4357,,Software Systems Quality Assurance and Evaluation,10.1007/978-3-030-39730-2_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4358,,Exploiting Agile Practices to Teach Computational Thinking,10.1007/978-3-030-39306-9_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4359,,DEMO Enhanced Method Engineering,10.1007/978-3-030-38854-6_20,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4360,,Quantitative Analysis of the Scrum Framework,10.1007/978-3-030-37534-8_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4361,,Guidelines to Evaluate the Usability and User Experience of Learning Support Platforms: A Systematic Review,10.1007/978-3-030-37386-3_18,Accepted,,,Accepted,
+4362,,Having Fun Doing Research on Agile Methods,10.1007/978-3-030-36701-5_12,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4363,,A Survey on Agile Practices and Challenges of a Global Software Development Team,10.1007/978-3-030-36701-5_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4364,,"The Roles of Incubators, Accelerators, Co-working Spaces, Mentors, and Events in the Startup Development Process",10.1007/978-3-030-35983-6_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4365,,Early-Stage Software Startups: Main Challenges and Possible Answers,10.1007/978-3-030-35983-6_8,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4366,,Startup Metrics That Tech Entrepreneurs Need to Know,10.1007/978-3-030-35983-6_7,Accepted,,,Accepted,
+4367,,Software Startup ESSENCE: How Should Software Startups Work?,10.1007/978-3-030-35983-6_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4368,,An Analytical Framework for Planning Minimum Viable Products,10.1007/978-3-030-35983-6_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4369,,The Perception and Management of Technical Debt in Software Startups,10.1007/978-3-030-35983-6_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4370,,"Yes, We Can! Building a Capable Initial Team for a Software Startup",10.1007/978-3-030-35983-6_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4371,,Brazilian Startups and the Current Software Engineering Challenges: The Case of Tecnopuc,10.1007/978-3-030-35983-6_20,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4372,,Pivoting in Software Startups,10.1007/978-3-030-35983-6_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4373,,Triggers of Business Success of IT Startup Owners in Russia,10.1007/978-3-030-35983-6_19,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4374,,The Rise and Fall of a Database-as-a-Service Latvian Unicorn,10.1007/978-3-030-35983-6_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4375,,"Key Influencing Factors in Early-Stage Hardware Startups: A Trilateral Model of Speed, Resource, and Quality",10.1007/978-3-030-35983-6_17,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4376,,Teaching “Through” Entrepreneurship: An Experience Report,10.1007/978-3-030-35983-6_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4377,,Software Startup Education: A Transition from Theory to Practice,10.1007/978-3-030-35983-6_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4378,,Thailand’s Software Startup Ecosystem,10.1007/978-3-030-35983-6_12,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4379,,"Code Reviews, Software Inspections, and Code Walkthroughs: Systematic Mapping Study of Research Topics",10.1007/978-3-030-35510-4_8,Accepted,,,Accepted,
+4380,,Together We Are Stronger: Evidence-Based Reflections on Industry-Academia Collaboration in Software Testing,10.1007/978-3-030-35510-4_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4381,,Understanding How and When Human Factors Are Used in the Software Process: A Text-Mining Based Literature Review,10.1007/978-3-030-35333-9_54,Accepted,,,Accepted,
+4382,,Comparison of Agile Maturity Models,10.1007/978-3-030-35333-9_52,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4383,,Do Internal Software Quality Tools Measure Validated Metrics?,10.1007/978-3-030-35333-9_50,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4384,,Enablers and Inhibitors of Experimentation in Early-Stage Software Startups,10.1007/978-3-030-35333-9_39,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4385,,Agile in the Era of Digitalization: A Finnish Survey Study,10.1007/978-3-030-35333-9_28,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4386,,On the Benefits of Corporate Hackathons for Software Ecosystems – A Systematic Mapping Study,10.1007/978-3-030-35333-9_27,Accepted,,,Accepted,
+4387,,Challenges of Scaled Agile for Safety-Critical Systems,10.1007/978-3-030-35333-9_26,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4388,,Excellence in Exploratory Testing: Success Factors in Large-Scale Industry Projects,10.1007/978-3-030-35333-9_21,Accepted,,,Accepted,
+4389,,Containers in Software Development: A Systematic Mapping Study,10.1007/978-3-030-35333-9_13,Accepted,,,Accepted,
+4390,,Contributing Features-Based Schemes for Software Defect Prediction,10.1007/978-3-030-34885-4_27,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4391,,Designing Gamified Interventions for Autism Spectrum Disorder: A Systematic Review,10.1007/978-3-030-34644-7_28,Accepted,,,Accepted,
+4392,,The Fabric of Visualization,10.1007/978-3-030-34444-3_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4393,,"Development Activities, Tools and Techniques of Secure Microservices Compositions",10.1007/978-3-030-34339-2_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4394,,A SECO Meta-model,10.1007/978-3-030-33742-1_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4396,,A Board Game to Teach Team Composition in Software Startups,10.1007/978-3-030-33742-1_25,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4397,,Improving a Startup Learning Framework Through an Expert Panel,10.1007/978-3-030-33742-1_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4398,,The Role of the Customer in an Agile Project: A Multi-case Study,10.1007/978-3-030-33742-1_17,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4399,,Change Management Practices for Continuous Delivery - A Systematic Literature Mapping,10.1007/978-3-030-33742-1_14,Accepted,,,Accepted,
+4400,,Security Challenges in Software Engineering for the Cloud: A Systematic Review,10.1007/978-3-030-33624-0_6,Accepted,,,Accepted,
+4401,,Requirements Engineering for Large-Scale Big Data Applications,10.1007/978-3-030-33624-0_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4402,,Convolutional Neural Network for Core Sections Identification in Scientific Research Publications,10.1007/978-3-030-33607-3_29,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4403,,Characterizing Conceptual Modeling Research,10.1007/978-3-030-33246-4_3,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4404,,What Today’s Serious Cyber Attacks on Cars Tell Us: Consequences for Automotive Security and Dependability,10.1007/978-3-030-32872-6_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4405,,Reporting Action Research Studies,10.1007/978-3-030-32610-4_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4406,,Optimization in Software Engineering: A Pragmatic Approach,10.1007/978-3-030-32489-6_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4407,,Data Science and Empirical Software Engineering,10.1007/978-3-030-32489-6_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4408,,Challenges in Survey Research,10.1007/978-3-030-32489-6_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4409,,Guidelines for Case Survey Research in Software Engineering,10.1007/978-3-030-32489-6_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4410,,Guidelines for Conducting Software Engineering Research,10.1007/978-3-030-32489-6_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4411,,Third Generation Industrial Co-production in Software Engineering,10.1007/978-3-030-32489-6_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4412,,Open Science in Software Engineering,10.1007/978-3-030-32489-6_17,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4413,,Research Synthesis in Software Engineering,10.1007/978-3-030-32489-6_16,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4414,,Guidelines for Managing Threats to Validity of Secondary Studies in Software Engineering,10.1007/978-3-030-32489-6_15,Accepted,,,Accepted,
+4415,,Benefitting from the Grey Literature in Software Engineering Research,10.1007/978-3-030-32489-6_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4417,,Automating Systematic Literature Review,10.1007/978-3-030-32489-6_12,Accepted,,,Accepted,
+4418,,Bayesian Data Analysis in Empirical Software Engineering: The Case of Missing Data,10.1007/978-3-030-32489-6_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4419,,The Role of Simulation-Based Studies in Software Engineering Research,10.1007/978-3-030-32489-6_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4420,,The Evolution of Empirical Methods in Software Engineering,10.1007/978-3-030-32489-6_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4421,,Migration to Microservices: Barriers and Solutions,10.1007/978-3-030-32475-9_20,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4422,,A Formal Approach to Microservice Architecture Deployment,10.1007/978-3-030-31646-4_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4423,,Modeling Microservice Conversations with RESTalk,10.1007/978-3-030-31646-4_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4424,,Microservices Anti-patterns: A Taxonomy,10.1007/978-3-030-31646-4_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4425,,Size Matters: Microservices Research and Applications,10.1007/978-3-030-31646-4_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4426,,DevOps and Its Philosophy: Education Matters!,10.1007/978-3-030-31646-4_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4427,,Towards the Digital Factory: A Microservices-Based Middleware for Real-to-Digital Synchronization,10.1007/978-3-030-31646-4_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4428,,A Hybrid Approach to Microservices Load Balancing,10.1007/978-3-030-31646-4_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4429,,Microservices: The Evolution and Extinction of Web Services?,10.1007/978-3-030-31646-4_1,Accepted,,,Accepted,
+4430,,TestDCat: Catalog of Test Debt Subtypes and Management Activities,10.1007/978-3-030-31280-0_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4432,,"Developing Logistic Software Platforms: E-Market Place, a Case Study",10.1007/978-3-030-31140-7_24,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4434,,Fault-Tolerant IoT,10.1007/978-3-030-30856-8_5,Accepted,,,Accepted,
+4435,,Regulating Blockchain Smart Contracts with Agent-Based Markets,10.1007/978-3-030-30241-2_34,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4436,,Mining Source Code for Component Reuse,10.1007/978-3-030-30106-4_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4437,,Modeling Software Requirements,10.1007/978-3-030-30106-4_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4438,,Supporting Architectural Decision Making on Data Management in Microservice Architectures,10.1007/978-3-030-29983-5_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4439,,MegaM@Rt2 Project: Mega-Modelling at Runtime - Intermediate Results and Research Challenges,10.1007/978-3-030-29852-4_33,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4440,,"Measurements for Energy Efficient, Adaptable, Mobile Systems - A Research Agenda",10.1007/978-3-030-29852-4_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4441,,Software Development and Customer Satisfaction: A Systematic Literature Review,10.1007/978-3-030-29852-4_11,Accepted,,,Accepted,
+4442,,DevSecOps Metrics,10.1007/978-3-030-29608-7_7,Accepted,,,Accepted,
+4443,,Communication and Documentation Practices in Agile Requirements Engineering: A Survey in Polish Software Industry,10.1007/978-3-030-29608-7_12,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4444,,Identifying Security Risks of Digital Transformation - An Engineering Perspective,10.1007/978-3-030-29374-1_55,Accepted,,,Accepted,
+4446,,On the Use of Non-technical Requirements for the Evaluation of FOSS Software Components,10.1007/978-3-030-29238-6_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4447,,Continuous Architecting with Microservices and DevOps: A Systematic Mapping Study,10.1007/978-3-030-29193-8_7,Accepted,,,Accepted,
+4448,,Modular Programming and Reasoning for Living with Uncertainty,10.1007/978-3-030-29157-0_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4449,,UML Profiling for Software Systems in Medical Device Manufacturing,10.1007/978-3-030-28957-7_22,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4450,,Maturity in IT Service Management: A Longitudinal Study,10.1007/978-3-030-28005-5_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4451,,Examining Unequal Gender Distribution in Software Engineering,10.1007/978-3-030-28005-5_51,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4452,,A Gamified Proposal for Software Risk Analysis in Agile Methodologies,10.1007/978-3-030-28005-5_21,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4453,,An Experience of Use a Serious Game for Teaching Software Process Improvement,10.1007/978-3-030-28005-5_19,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4454,,Designing a Data Protection Process Assessment Model Based on the GDPR,10.1007/978-3-030-28005-5_11,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4455,,Designing a Maturity Model for a Distributed Software Organization. An Experience Report,10.1007/978-3-030-28005-5_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4456,,"Investigating the Capability of Agile Processes to Support Medical Devices Regulations: The Case of XP, Scrum, and FDD with EU MDR Regulations",10.1007/978-3-030-26766-7_53,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4459,,Efficient and Flexible Test Automation in Production Systems Engineering,10.1007/978-3-030-25312-7_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4460,,On Testing Data-Intensive Software Systems,10.1007/978-3-030-25312-7_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4461,,On the Need for Data-Based Model-Driven Engineering,10.1007/978-3-030-25312-7_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4462,,The Current State of the Holistic Privacy and Security Modelling Approach in Business Process and Software Architecture Modelling,10.1007/978-3-030-25109-3_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4463,,Customer Feedback Prioritization Technique: A Case Study on Lean Startup,10.1007/978-3-030-24308-1_6,Accepted,,,Accepted,
+4464,,A Students’ Perspective of Native and Cross-Platform Approaches for Mobile Application Development,10.1007/978-3-030-24308-1_47,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4465,,A Systematic Literature Review for Service-Oriented Architecture and Agile Development,10.1007/978-3-030-24308-1_11,Accepted,,,Accepted,
+4466,,Code Smells Enabled by Artificial Intelligence: A Systematic Mapping,10.1007/978-3-030-24305-0_31,Accepted,,,Accepted,
+4470,,Mind Maps in Requirements Engineering: A Systematic Mapping,10.1007/978-3-030-23570-3_25,Accepted,,,Accepted,
+4471,,Quali-Quantitative Review of the Use of Multimodal Interfaces for Cognitive Enhancement in People Who Are Blind,10.1007/978-3-030-23563-5_22,Accepted,,,Accepted,
+4472,,Web Accessibility Evaluation Methods: A Systematic Review,10.1007/978-3-030-23535-2_17,Accepted,,,Accepted,
+4474,,Social Position and Gender Perspectives of eLearning Systems: A Study of Social Sustainability,10.1007/978-3-030-22993-1_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4475,,Characterizing End-User Development Solutions: A Systematic Literature Review,10.1007/978-3-030-22646-6_14,Accepted,,,Accepted,
+4479,,Neuro-Symbolic Hybrid Systems for Industry 4.0: A Systematic Mapping Study,10.1007/978-3-030-21451-7_39,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é um tópico da engenharia de software
+4480,,A Systematic Mapping Study on Game Elements and Serious Games for Learning Programming,10.1007/978-3-030-21151-6_17,Accepted,,,Accepted,
+4481,,What Are the Perception Gaps Between FLOSS Developers and SE Researchers?,10.1007/978-3-030-20883-7_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4482,,Does FLOSS in Software Engineering Education Narrow the Theory-Practice Gap? A Study Grounded on Students’ Perception,10.1007/978-3-030-20883-7_14,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4483,,Proposal for a Model of a Computer Systems Implantation Process (MoProIMP),10.1007/978-3-030-20787-8_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4485,,Cybersecurity Standards Applicable to the Electricity Sector,10.1007/978-3-030-19538-0_3,Accepted,,,Accepted,
+4486,,Artifact-Facilitated Communication in Agile User-Centered Design,10.1007/978-3-030-19034-7_7,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4487,,Agile Methods Knowledge Representation for Systematic Practices Adoption,10.1007/978-3-030-19034-7_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4489,,Next-Generation Architecture and Autonomous Cyber-Defense,10.1007/978-3-030-18214-4_10,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4490,,SAM: A Security Abstraction Model for Automotive Software Systems,10.1007/978-3-030-16874-2_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4491,,Impact of Gamification on Trace Link Vetting: A Controlled Experiment,10.1007/978-3-030-15538-4_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4492,,A Proposal to Improve the Earned Value Management Technique Using Quality Data in Software Projects,10.1007/978-3-030-14070-0_84,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4493,,Strategies Reported in the Literature to Migrate to Microservices Based Architecture,10.1007/978-3-030-14070-0_81,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4495,,Maintaining Security in Software Evolution,10.1007/978-3-030-13499-0_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4496,,Tacit Knowledge in Software Evolution,10.1007/978-3-030-13499-0_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4497,,Security Knowledge Management in Open Source Software Communities,10.1007/978-3-030-12942-2_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4498,,Status Report on Automotive Software Development,10.1007/978-3-030-12157-0_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4499,,Measuring the Complexity of DMN Decision Models,10.1007/978-3-030-11641-5_41,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4500,,Agile Requirement Engineering Maturity Framework for Industry 4.0,10.1007/978-3-030-11395-7_31,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4502,,Definition and Visualization of Virtual Meta-model Extensions with a Facet Framework,10.1007/978-3-030-11030-7_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4503,,An Efficient Algorithm for Combining Verification and Validation Methods,10.1007/978-3-030-10801-4_26,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4504,,"Automation in Systematic, Scoping and Rapid Reviews by an NLP Toolkit: A Case Study in Enhanced Living Environments",10.1007/978-3-030-10752-9_1,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4505,,DevOps is Simply Interaction Between Development and Operations,10.1007/978-3-030-06019-0_7,Accepted,,,Accepted,
+4506,,From Monolith to Microservices: A Classification of Refactoring Approaches,10.1007/978-3-030-06019-0_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4507,,Rationalizing the Need of Architecture-Driven Testing of Interactive Systems,10.1007/978-3-030-05909-5_10,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4508,,From Startup to Scaleup: An Interview Study of the Development of User Experience Work in a Data-Intensive Company,10.1007/978-3-030-05909-5_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4509,,Improving Defect Localization by Classifying the Affected Asset Using Machine Learning,10.1007/978-3-030-05767-1_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4510,,A Systematic Mapping Study of Specification Languages in Cloud Services Development,10.1007/978-3-030-05532-5_6,Accepted,,,Accepted,
+4512,,Data Scientist: A Systematic Review of the Literature,10.1007/978-3-030-05532-5_35,Rejected,Não é um tópico da engenharia de software,,Rejected,Não é um tópico da engenharia de software
+4513,,Systematic Mapping Study of Architectural Trends in Latin America,10.1007/978-3-030-05532-5_23,Accepted,,,Accepted,
+4514,,A Systematic Mapping Study on Security Requirements Engineering Frameworks for Cyber-Physical Systems,10.1007/978-3-030-05345-1_37,Accepted,,,Accepted,
+4516,,3rd Workshop on Hybrid Development Approaches in Software System Development,10.1007/978-3-030-03673-7_34,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4517,,Benefits and Challenges of Adopting the Scaled Agile Framework (SAFe): Preliminary Results from a Multivocal Literature Review,10.1007/978-3-030-03673-7_24,Accepted,,,Accepted,
+4518,,Global Software Development: Practices for Cultural Differences,10.1007/978-3-030-03673-7_22,Accepted,,,Accepted,
+4519,,Agile Manifesto and Practices Selection for Tailoring Software Development: A Systematic Literature Review,10.1007/978-3-030-03673-7_2,Accepted,,,Accepted,
+4520,,Test Case Prioritization Using Test Similarities,10.1007/978-3-030-03673-7_18,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4522,,On Preferences of Novice Software Engineering Students: Temperament Style and Attitudes Towards Programming Activities,10.1007/978-3-030-02750-6_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4523,,Business Modeling and Flexibility in Software-Intensive Product Development - A Systematic Literature Review,10.1007/978-3-030-02131-3_26,Accepted,,,Accepted,
+4524,,What is a Minimum Viable (Video) Game?,10.1007/978-3-030-02131-3_20,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4525,,Towards a Data Sonification Design Framework,10.1007/978-3-030-01497-1_5,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4526,,Evaluation of the Cognitive Effectiveness of the CORAS Modelling Language,10.1007/978-3-030-01391-2_21,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4529,,Description and Analysis of Design Decisions: An Ontological Approach,10.1007/978-3-030-00940-3_13,Accepted,,,Accepted,
+4530,,IoT Architectural Styles,10.1007/978-3-030-00761-4_5,Accepted,,,Accepted,
+4531,,Adapting SPICE for Development of a Reference Model for Building Information Modeling - BIM-CAREM,10.1007/978-3-030-00623-5_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4532,,Evolving PRO2PI Methodology Considering Recent Challenges and Changes in the SPI Context,10.1007/978-3-030-00623-5_7,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4533,,A Systematic Literature Review on the Gamification Monitoring Phase: How SPI Standards Can Contribute to Gamification Maturity,10.1007/978-3-030-00623-5_3,Accepted,,,Accepted,
+4534,,Systematic Mapping Study on Process Mining in Agile Software Development,10.1007/978-3-030-00623-5_20,Accepted,,,Accepted,
+4535,,Techniques Based on Data Science for Software Processes: A Systematic Literature Review,10.1007/978-3-030-00623-5_2,Accepted,,,Accepted,
+4536,,Introducing Requirements Change Management Process into ISO/IEC 12207,10.1007/978-3-030-00623-5_13,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4537,,Teaching Software Processes and Standards: A Review of Serious Games Approaches,10.1007/978-3-030-00623-5_11,Accepted,,,Accepted,
+4538,,Characterizing DevOps Culture: A Systematic Literature Review,10.1007/978-3-030-00623-5_1,Accepted,,,Accepted,
+4539,,Software Reuse and Product Line Engineering,10.1007/978-3-030-00262-6_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4541,,Software Testing,10.1007/978-3-030-00262-6_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4542,,Requirements Engineering,10.1007/978-3-030-00262-6_2,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4543,,Software Engineering of Self-adaptive Systems,10.1007/978-3-030-00262-6_11,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4544,,Process and Workflow,10.1007/978-3-030-00262-6_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4545,,A Performance Measurement System for Software Testing Process,10.1007/978-3-030-00060-8_1,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4546,,The Challenges of Ethnic-Racial Diversity Within the IT Sector,10.1007/978-1-4842-9651-6_3,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4547,,Economical Accommodations for Neurodivergent Students in Software Engineering Education: Experiences from an Intervention in Four Undergraduate Courses,10.1007/978-1-4842-9651-6_24,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4548,,Rethinking Gender Diversity and Inclusion Initiatives for CS and SE in a University Setting,10.1007/978-1-4842-9651-6_23,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4549,,"Mentorship of Women in OSS Projects: A Cross-Disciplinary, Integrative Review",10.1007/978-1-4842-9651-6_20,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4550,,Data Fabric and Data Mesh for the AI Lifecycle,10.1007/978-1-4842-9253-2_9,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4551,,Developing on and with Kubernetes,10.1007/978-1-4842-7942-7_3,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4552,,Factors That Influence Productivity: A Checklist,10.1007/978-1-4842-4221-6_8,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4553,,"Individual, Team, Organization, and Market: Four Lenses of Productivity",10.1007/978-1-4842-4221-6_6,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4554,,IoT Software Security Building Blocks,10.1007/978-1-4842-2896-8_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
+4555,,Summarizing and Going Further,10.1007/978-1-4842-2604-9_25,Rejected,Não é um estudo secundário,,Rejected,Não é uma estudo secundário
+4556,,Scenario-Based Reading Techniques,10.1007/978-1-4842-2346-8_4,Rejected,Não é um estudo secundário,,Rejected,Não é um estudo secundário
