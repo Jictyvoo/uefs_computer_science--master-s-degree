@@ -2,7 +2,9 @@
 
 - `dados`: dados do mapeamento organizados por etapa, cada uma com `fontes/`
   (como recebido):
-  - `00-busca`: exportações BibTeX das bases (ACM, IEEE, Scopus e Springer).
+  - `00-busca`: exportações BibTeX das bases (ACM, IEEE, Scopus e Springer);
+  - `01-triagem`: decisões de triagem das sete duplas e a lista consolidada de
+    aceitos.
 - `triagem`: ferramentas em Go da triagem (tela de triagem, auditoria, comparação
   com a dupla e envio ao Parsifal). Veja `triagem/README.md`.
 - `coleta_springer` (local, fora do repositório): coletor Python dos metadados
