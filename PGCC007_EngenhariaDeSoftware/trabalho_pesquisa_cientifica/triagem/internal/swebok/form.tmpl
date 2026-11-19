@@ -1,0 +1,54 @@
+Classify ONE secondary study (spreadsheet row {{.Dossier.Row}}) of a tertiary review into
+the Knowledge Areas (KAs) of the SWEBOK Guide V4.0, deciding from the material below.
+
+## Task
+1. Decide whether the study belongs to software engineering at all.
+2. Choose the PRINCIPAL KA: the area whose body of knowledge the study mainly
+   contributes to, judged by its research questions and object of study, not by the
+   application domain or by the fact that it is a literature review.
+3. Optionally choose ONE SECONDARY KA when a second area is clearly and substantially
+   addressed. Leave it empty when no second area is evident. Never repeat the principal.
+
+## Boundary rules
+- The review method itself (systematic review, mapping study) is never evidence for
+  "18 - Engineering Foundations"; use 18 only when the study is ABOUT research methods,
+  empirical methods, experimentation, measurement theory, simulation or Industry 4.0.
+- AI/ML used as a technique for a software engineering activity: the principal KA is the
+  activity (e.g. testing, maintenance, requirements); "16 - Computing Foundations" fits as
+  secondary. Use 16 as principal when the study is about AI/ML, data, networks, HCI or
+  other computing topics themselves.
+- Agile, model-driven and formal methods spanning the life cycle belong to
+  "11 - Software Engineering Models and Methods"; process improvement, life cycle models
+  and process assessment belong to "10 - Software Engineering Process".
+- Education, ethics, human and social aspects, teams, diversity, communication and legal
+  issues belong to "14 - Software Engineering Professional Practice".
+- Technical debt, refactoring, evolution, comprehension and legacy migration belong to
+  "07 - Software Maintenance"; DevOps, deployment and monitoring to
+  "06 - Software Engineering Operations".
+
+## SWEBOK V4 Knowledge Areas
+{{range .Areas}}### {{.Label}}
+{{.Scope}}
+Topics: {{range $index, $topic := .Topics}}{{if $index}}; {{end}}{{$topic}}{{end}}
+
+{{end}}
+## Study
+- Title: {{.Dossier.Title}}
+- Year: {{or .Dossier.Year "-"}}
+- Venue: {{or .Dossier.Venue "-"}}
+- DOI: {{or .Dossier.DOI "-"}}
+- Keywords: {{or .Dossier.Keywords "-"}}
+
+### Abstract
+{{or .Dossier.Abstract "(no abstract available)"}}
+{{if .Dossier.Excerpt}}
+### Full-text excerpt (beginning of the PDF)
+{{.Dossier.Excerpt}}
+{{end}}{{if .Dossier.FullTextPath}}
+The complete extracted text is at {{.Dossier.FullTextPath}}; read it only if the abstract
+and excerpt are not enough.
+{{end}}
+## Keyword signals (regex heuristics, only a hint; they can be wrong)
+{{range .Dossier.Hints}}- {{.Area.Label}}: {{printf "%.1f" .Points}} points ({{range $index, $hit := .Hits}}{{if $index}}, {{end}}{{$hit.Field}}: "{{$hit.Term}}" x{{$hit.Count}}{{end}})
+{{else}}- no signal matched
+{{end}}
