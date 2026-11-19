@@ -1,0 +1,399 @@
+[
+  {
+    "number": 1,
+    "name": "Software Requirements",
+    "scope": "Expression of the needs and constraints on a software product or project, and the activities to develop and manage those requirements over the software service life: elicitation, analysis, specification, validation and management.",
+    "topics": [
+      "Software Requirements Fundamentals (functional, nonfunctional, quality of service constraints)",
+      "Requirements Elicitation",
+      "Requirements Analysis (formal analysis, conflict resolution)",
+      "Requirements Specification (natural language, acceptance criteria, user stories, model-based)",
+      "Requirements Validation (reviews, simulation, prototyping)",
+      "Requirements Management (change control, scope)",
+      "Practical Considerations (prioritization, tracing, volatility, measuring requirements)",
+      "Software Requirements Tools"
+    ],
+    "signals": [
+      {"pattern": "\\brequirements?\\s+(engineering|elicitation|specification|prioriti[sz]ation|traceability|management|validation|analysis|change|volatility)", "weight": 4},
+      {"pattern": "\\b(non-?functional|quality|security|privacy|safety|usability)\\s+requirements?\\b", "weight": 3},
+      {"pattern": "\\buser\\s+stor(y|ies)\\b", "weight": 3},
+      {"pattern": "\\buse\\s+cases?\\b", "weight": 2},
+      {"pattern": "\\bacceptance\\s+criteria\\b", "weight": 2},
+      {"pattern": "\\bgoal[- ]oriented\\b", "weight": 2},
+      {"pattern": "\\b(app\\s+(store\\s+)?reviews?|user\\s+feedback|crowd[- ]?based\\s+requirements|crowdre)\\b", "weight": 2},
+      {"pattern": "\\btraceability\\b", "weight": 2},
+      {"pattern": "\\brequirements?\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Software Architecture",
+    "scope": "Architecting and architectural design: fundamental concepts, architecture descriptions (views, patterns, styles, reference architectures, decisions), the architecture process and architecture evaluation.",
+    "topics": [
+      "Software Architecture Fundamentals (stakeholders, concerns, uses of architecture)",
+      "Software Architecture Description (views, viewpoints, patterns, styles, reference architectures, ADLs, architecture decisions)",
+      "Software Architecture Process (analysis, synthesis, evaluation, tactics, architecting in the large)",
+      "Software Architecture Evaluation (reviews, reasoning, architecture metrics)"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+architect(ure|ures|ural|ing)\\b", "weight": 4},
+      {"pattern": "\\barchitectur(e|al)\\s+(decisions?|patterns?|styles?|smells?|erosion|evaluation|description|views?|tactics?|knowledge|technical\\s+debt|recovery|reconstruction)\\b", "weight": 4},
+      {"pattern": "\\bmicro-?services?\\b", "weight": 3},
+      {"pattern": "\\breference\\s+architectures?\\b", "weight": 3},
+      {"pattern": "\\b(service[- ]oriented\\s+architecture|soa|serverless|event[- ]driven\\s+architecture)\\b", "weight": 3},
+      {"pattern": "\\b(architecture\\s+description\\s+languages?|adls?)\\b", "weight": 3},
+      {"pattern": "\\bself-?adaptive\\s+systems?\\b", "weight": 2},
+      {"pattern": "\\barchitect(ure|ures|ural)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Software Design",
+    "scope": "Definition of the components, interfaces and behavior of a system (high-level and detailed design), design qualities, recording designs, design strategies and methods, and design quality evaluation.",
+    "topics": [
+      "Software Design Fundamentals (design thinking, principles)",
+      "Software Design Processes (high-level and detailed design)",
+      "Software Design Qualities (concurrency, error handling, interoperability, variability)",
+      "Recording Software Designs (model-based, structural and behavioral descriptions, design patterns, DSLs, design rationale)",
+      "Software Design Strategies and Methods (object-oriented, user-centered, component-based, event-driven, aspect-oriented, domain-driven)",
+      "Software Design Quality Analysis and Evaluation"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+design\\b", "weight": 4},
+      {"pattern": "\\bdesign\\s+(patterns?|principles?|rationale|decisions?|smells?|quality)\\b", "weight": 3},
+      {"pattern": "\\b(object|aspect|component|feature)[- ]oriented\\s+(design|programming|software)\\b", "weight": 2},
+      {"pattern": "\\bcomponent[- ]based\\b", "weight": 2},
+      {"pattern": "\\bdomain[- ]driven\\s+design\\b", "weight": 3},
+      {"pattern": "\\b(user[- ]centered|human[- ]centered|interaction|ui|ux|user\\s+interface)\\s+design\\b", "weight": 3},
+      {"pattern": "\\b(software\\s+product\\s+lines?|variability|feature\\s+models?|configurable\\s+systems?)\\b", "weight": 3},
+      {"pattern": "\\binteroperability\\b", "weight": 2},
+      {"pattern": "\\bdesign\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 4,
+    "name": "Software Construction",
+    "scope": "Detailed creation and maintenance of software through coding, verification, unit and integration testing and debugging; construction languages, reuse, APIs, construction technologies and tools (IDEs, low-code, unit testing tools).",
+    "topics": [
+      "Software Construction Fundamentals (minimizing complexity, constructing for verification, reuse, standards)",
+      "Managing Construction (planning, measurement, managing dependencies)",
+      "Practical Considerations (construction languages, coding, construction testing, reuse, integration, cross-platform development)",
+      "Construction Technologies (API design and use, generics, design by contract, error handling, middleware, distributed and cloud construction, test-first programming)",
+      "Software Construction Tools (development environments, low-code/zero-code, unit testing tools, profiling)"
+    ],
+    "signals": [
+      {"pattern": "\\bsource\\s+code\\b", "weight": 2},
+      {"pattern": "\\b(coding|programming)\\s+(practices?|standards?|conventions?|styles?)\\b", "weight": 3},
+      {"pattern": "\\b(code\\s+generation|program\\s+synthesis|code\\s+completion|code\\s+search)\\b", "weight": 3},
+      {"pattern": "\\b(low|no|zero)[- ]code\\b", "weight": 4},
+      {"pattern": "\\bapis?\\s+(usage|design|misuse|documentation|evolution|migration)\\b", "weight": 3},
+      {"pattern": "\\b(software|code)\\s+reuse\\b", "weight": 3},
+      {"pattern": "\\b(pair|mob)\\s+programming\\b", "weight": 3},
+      {"pattern": "\\b(integrated\\s+development\\s+environments?|ides?)\\b", "weight": 2},
+      {"pattern": "\\b(test[- ]driven\\s+development|tdd|test[- ]first)\\b", "weight": 2},
+      {"pattern": "\\b(cross[- ]platform|mobile\\s+app(lication)?\\s+development)\\b", "weight": 2},
+      {"pattern": "\\b(programming|coding|construction)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Software Testing",
+    "scope": "Dynamic validation that a system under test provides expected behaviors on a finite set of selected test cases: test levels, objectives, techniques, test-related measures, test process, testing in application domains and emerging technologies, testing tools.",
+    "topics": [
+      "Software Testing Fundamentals (faults vs failures, oracle problem, testability, test automation)",
+      "Test Levels (unit, integration, system, acceptance; regression, security, usability, API testing)",
+      "Test Techniques (specification-based, structure-based, experience-based, fault-based and mutation, usage-based, model-based)",
+      "Test-Related Measures (coverage, mutation score, fault injection)",
+      "Test Process (planning, management, documentation, test team)",
+      "Software Testing in Development Processes and Application Domains",
+      "Testing of and Testing Through Emerging Technologies (AI/ML, blockchain, cloud, IoT)",
+      "Software Testing Tools"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+testing\\b", "weight": 4},
+      {"pattern": "\\btest\\s+(cases?|suites?|data)\\s+(generation|prioriti[sz]ation|selection|minimi[sz]ation|reduction)\\b", "weight": 4},
+      {"pattern": "\\b(mutation|regression|combinatorial|metamorphic|model[- ]based|search[- ]based|exploratory|gui|unit|integration|acceptance|performance|load|penetration)\\s+test(s|ing)?\\b", "weight": 3},
+      {"pattern": "\\b(fuzz(ing|ers?)?|test\\s+oracles?|flaky\\s+tests?|test\\s+smells?|test\\s+automation|automated\\s+testing|test\\s+coverage|code\\s+coverage)\\b", "weight": 3},
+      {"pattern": "\\bfault\\s+(localization|injection)\\b", "weight": 2},
+      {"pattern": "\\btest(s|ing)?\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Software Engineering Operations",
+    "scope": "Activities to deploy, operate and support software while preserving integrity and stability: operations planning, delivery (deployment/release engineering, rollback), control (incidents, monitoring), DevOps automation, containers, virtualization and telemetry.",
+    "topics": [
+      "Software Engineering Operations Fundamentals (installation, scripting and automating, performance, reliability, load balancing)",
+      "Operations Planning (supplier management, environments, availability, capacity, backup and disaster recovery)",
+      "Operations Delivery (operational testing, deployment/release engineering, rollback and data migration)",
+      "Operations Control (incident management, change management, monitoring, service reporting)",
+      "Practical Considerations (operational risk, automating operations)",
+      "Operations Tools (containers and virtualization, deployment, monitoring and telemetry)"
+    ],
+    "signals": [
+      {"pattern": "\\b(dev-?ops|mlops|aiops|dataops|gitops)\\b", "weight": 4},
+      {"pattern": "\\bcontinuous\\s+(deployment|delivery)\\b", "weight": 3},
+      {"pattern": "\\b(infrastructure\\s+as\\s+code|iac)\\b", "weight": 4},
+      {"pattern": "\\b(containers?|containeri[sz]ation|docker|kubernetes|virtuali[sz]ation)\\b", "weight": 3},
+      {"pattern": "\\b(monitoring|observability|telemetry|logging|incident\\s+management|site\\s+reliability|sre)\\b", "weight": 3},
+      {"pattern": "\\b(deployment|release\\s+engineering|operations)\\b", "weight": 2}
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Software Maintenance",
+    "scope": "Modification and evolution of software after delivery: maintenance categories, technical and management issues, maintenance cost (technical debt), processes, and techniques such as program comprehension, reengineering, reverse engineering, refactoring and migration.",
+    "topics": [
+      "Software Maintenance Fundamentals (nature, need, costs, evolution, categories)",
+      "Key Issues (limited understanding, impact analysis, maintainability, technical debt cost estimation, maintenance measurement)",
+      "Software Maintenance Processes and Activities",
+      "Software Maintenance Techniques (program comprehension, reengineering, reverse engineering, continuous integration/delivery, visualization)",
+      "Software Maintenance Tools"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+(maintenance|evolution|modernization|migration|aging)\\b", "weight": 4},
+      {"pattern": "\\btechnical\\s+debt\\b", "weight": 4},
+      {"pattern": "\\b(refactoring|code\\s+smells?|anti-?patterns?|code\\s+clones?|clone\\s+detection)\\b", "weight": 3},
+      {"pattern": "\\blegacy\\s+(systems?|software|code|applications?)\\b", "weight": 3},
+      {"pattern": "\\b(reverse\\s+engineering|re-?engineering|program\\s+comprehension|code\\s+comprehension|software\\s+visualization)\\b", "weight": 3},
+      {"pattern": "\\b(maintainability|change\\s+impact\\s+analysis|impact\\s+analysis)\\b", "weight": 3},
+      {"pattern": "\\b(automated\\s+)?program\\s+repair\\b", "weight": 3},
+      {"pattern": "\\b(bug|issue)\\s+(reports?|triage|tracking|fixing|localization|assignment)\\b", "weight": 2},
+      {"pattern": "\\bmaintenance\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 8,
+    "name": "Software Configuration Management",
+    "scope": "Applying configuration management throughout the life cycle: SCM process management and planning, configuration identification, change control, status accounting, auditing, software building and release management, SCM tools.",
+    "topics": [
+      "Management of the SCM Process",
+      "Software Configuration Identification (configuration items, baselines, software libraries)",
+      "Software Configuration Change Control",
+      "Software Configuration Status Accounting",
+      "Software Configuration Auditing",
+      "Software Release Management and Delivery (software building)",
+      "Software Configuration Management Tools"
+    ],
+    "signals": [
+      {"pattern": "\\b(software\\s+)?configuration\\s+management\\b", "weight": 4},
+      {"pattern": "\\b(version\\s+control|revision\\s+control|branching|merge\\s+conflicts?|merging)\\b", "weight": 3},
+      {"pattern": "\\b(build\\s+(systems?|failures?|automation)|continuous\\s+integration)\\b", "weight": 3},
+      {"pattern": "\\brelease\\s+(management|planning)\\b", "weight": 3},
+      {"pattern": "\\b(git|github|pull\\s+requests?|commits?)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 9,
+    "name": "Software Engineering Management",
+    "scope": "Planning, estimating, measuring, controlling, coordinating, leading and managing risk of software projects: initiation and scope, project planning, execution, review, closure and software engineering measurement.",
+    "topics": [
+      "Initiation and Scope Definition (feasibility)",
+      "Software Project Planning (effort, schedule and cost estimation, resource allocation, risk management, quality management)",
+      "Software Project Execution (acquisition and supplier contracts, monitoring, control, reporting)",
+      "Software Review and Evaluation",
+      "Closure",
+      "Software Engineering Measurement",
+      "Software Engineering Management Tools"
+    ],
+    "signals": [
+      {"pattern": "\\b(software\\s+)?project\\s+management\\b", "weight": 4},
+      {"pattern": "\\b(effort|cost|size|schedule|software)\\s+estimation\\b", "weight": 4},
+      {"pattern": "\\brisk\\s+management\\b", "weight": 3},
+      {"pattern": "\\b(global|distributed|offshore)\\s+software\\s+(development|engineering)\\b", "weight": 3},
+      {"pattern": "\\b(outsourcing|crowdsourcing|software\\s+acquisition|supplier\\s+management)\\b", "weight": 3},
+      {"pattern": "\\b(software\\s+(measurement|metrics)|metrics\\s+program|key\\s+performance\\s+indicators?|kpis?)\\b", "weight": 2},
+      {"pattern": "\\b(project\\s+(planning|success|failure|control)|team\\s+coordination|coordination)\\b", "weight": 2},
+      {"pattern": "\\b(management|planning)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Software Engineering Process",
+    "scope": "Software engineering process concepts, life cycles and life cycle models, process management and adaptation, and software process assessment and improvement (GQM, framework-based methods such as CMMI/ISO, improvement in agile).",
+    "topics": [
+      "Software Engineering Process Fundamentals and Definition",
+      "Life Cycles (life cycle models, paradigms, management of SLCPs, tailoring/adaptation, process infrastructure and tools)",
+      "Software Process Assessment and Improvement (GQM, framework-based methods, process improvement in agile)"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+process\\s+(improvement|assessment|models?|tailoring|simulation|lines?)\\b", "weight": 4},
+      {"pattern": "\\b(spi|cmmi|spice|iso/iec\\s+(15504|33000|29110|12207)|mps\\.br)\\b", "weight": 4},
+      {"pattern": "\\b(life\\s*cycle\\s+models?|sdlc|software\\s+development\\s+(life\\s*cycle|process(es)?|methodolog(y|ies)))\\b", "weight": 3},
+      {"pattern": "\\b(agile\\s+(transformation|adoption|scaling)|large[- ]scale\\s+agile|scaled\\s+agile|safe)\\b", "weight": 3},
+      {"pattern": "\\b(very\\s+small\\s+entities|small\\s+(and\\s+medium(-sized)?\\s+)?(companies|enterprises|organi[sz]ations)|smes?)\\b", "weight": 2},
+      {"pattern": "\\b(process(es)?)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 11,
+    "name": "Software Engineering Models and Methods",
+    "scope": "Models and methods that span multiple life cycle phases: modeling principles, types of models, analysis of models, and software engineering methods (heuristic, formal, prototyping and agile methods).",
+    "topics": [
+      "Modeling (principles, syntax, semantics, pragmatics, pre/postconditions, invariants)",
+      "Types of Models (structural and behavioral modeling)",
+      "Analysis of Models (completeness, consistency, correctness, traceability, interaction)",
+      "Software Engineering Methods (heuristic methods, formal methods, prototyping methods, agile methods)"
+    ],
+    "signals": [
+      {"pattern": "\\bmodel[- ]driven\\s+(engineering|development|architecture|software)\\b", "weight": 4},
+      {"pattern": "\\b(mde|mdd|mda|mdse)\\b", "weight": 3},
+      {"pattern": "\\bformal\\s+(methods?|specification|verification|models?)\\b", "weight": 4},
+      {"pattern": "\\b(model\\s+checking|theorem\\s+proving|model\\s+transformations?|metamodel(s|ing|ling)?)\\b", "weight": 3},
+      {"pattern": "\\b(agile\\s+(methods?|practices?|software\\s+development|development)|scrum|kanban|extreme\\s+programming|lean\\s+software)\\b", "weight": 3},
+      {"pattern": "\\b(uml|sysml|bpmn|domain[- ]specific\\s+(modeling\\s+)?languages?|dsls?)\\b", "weight": 3},
+      {"pattern": "\\b(modeling|modelling|prototyping|agile)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 12,
+    "name": "Software Quality",
+    "scope": "Software product and process quality: culture and ethics of quality, value and cost of quality, standards and models, dependability and integrity levels, quality management, quality assurance, V&V, static/dynamic/formal analysis, reviews and audits, quality tools.",
+    "topics": [
+      "Software Quality Fundamentals (culture, value and costs of quality, standards and models, dependability, integrity levels)",
+      "Software Quality Management Process (improvement, measurement, defect characterization)",
+      "Software Quality Assurance Process (process and product assurance)",
+      "V&V and Testing (static analysis, dynamic analysis, formal analysis, technical reviews and audits)",
+      "Software Quality Tools"
+    ],
+    "signals": [
+      {"pattern": "\\bsoftware\\s+quality\\b", "weight": 4},
+      {"pattern": "\\bquality\\s+(models?|attributes?|assurance|characteristics|management|evaluation)\\b", "weight": 3},
+      {"pattern": "\\b(sqa|iso/iec\\s+25010|iso\\s+9126|square)\\b", "weight": 3},
+      {"pattern": "\\b(code\\s+reviews?|code\\s+inspections?|technical\\s+reviews?|modern\\s+code\\s+review|inspections?)\\b", "weight": 3},
+      {"pattern": "\\b(static\\s+(code\\s+)?analysis|defect\\s+prediction|fault\\s+prediction|bug\\s+prediction)\\b", "weight": 3},
+      {"pattern": "\\b(reliability|dependability|safety[- ]critical|functional\\s+safety|certification)\\b", "weight": 2},
+      {"pattern": "\\b(verification\\s+and\\s+validation|v&v)\\b", "weight": 3},
+      {"pattern": "\\b(quality|defects?|faults?)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 13,
+    "name": "Software Security",
+    "scope": "Building security into software across the life cycle: security fundamentals, security management, secure development life cycle, security requirements, design, patterns, construction, testing, vulnerability management, security tools and domain-specific security (cloud, IoT, ML).",
+    "topics": [
+      "Software Security Fundamentals (software, information and cyber security)",
+      "Security Management and Organization",
+      "Software Security Engineering and Processes (secure SDLC, Common Criteria)",
+      "Security Engineering for Software Systems (security requirements, design, patterns, construction, testing, vulnerability management)",
+      "Software Security Tools (vulnerability checking, penetration testing)",
+      "Domain-Specific Software Security (container and cloud, IoT, machine learning applications)"
+    ],
+    "signals": [
+      {"pattern": "\\b(software|cyber|information|application)\\s*security\\b", "weight": 4},
+      {"pattern": "\\bvulnerabilit(y|ies)\\b", "weight": 3},
+      {"pattern": "\\b(threat\\s+model(l)?ing|secure\\s+(coding|development|software)|devsecops|security\\s+(patterns?|testing|requirements))\\b", "weight": 4},
+      {"pattern": "\\b(malware|attacks?|intrusion|exploits?|penetration\\s+testing|adversarial)\\b", "weight": 2},
+      {"pattern": "\\b(privacy|authentication|access\\s+control|cryptograph(y|ic)|encryption)\\b", "weight": 2},
+      {"pattern": "\\bsecur(e|ity)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Software Engineering Professional Practice",
+    "scope": "Knowledge, skills and attitudes to practice software engineering professionally and ethically: professionalism (accreditation, certification, ethics, standards, legal issues, documentation), group dynamics and psychology, and communication skills.",
+    "topics": [
+      "Professionalism (accreditation, certification, licensing, codes of ethics, professional societies, standards, economic impact, employment contracts, legal issues, data privacy, documentation, trade-off analysis)",
+      "Group Dynamics and Psychology (teams, individual cognition, problem complexity, stakeholders, uncertainty, equity, diversity and inclusivity)",
+      "Communication Skills (reading, writing, team communication, presentation)"
+    ],
+    "signals": [
+      {"pattern": "\\b(ethic(s|al)|code\\s+of\\s+conduct|professionalism|accreditation|licensing)\\b", "weight": 4},
+      {"pattern": "\\b(software\\s+engineering\\s+education|teaching|curricul(a|um)|students?|courses?|capstone|educational)\\b", "weight": 3},
+      {"pattern": "\\b(soft\\s+skills|communication\\s+skills|human\\s+aspects|human\\s+factors|behaviou?ral\\s+software\\s+engineering)\\b", "weight": 4},
+      {"pattern": "\\b(gender|diversity|inclusion|inclusivity|women|neurodiver\\w+)\\b", "weight": 4},
+      {"pattern": "\\b(motivation|personality|emotions?|sentiment|well-?being|happiness|burnout|stress|productivity\\s+of\\s+developers|developer\\s+(experience|productivity))\\b", "weight": 3},
+      {"pattern": "\\b(team(s|work)?\\s+(dynamics|communication|collaboration)|collaboration|onboarding|newcomers|career|hiring)\\b", "weight": 2},
+      {"pattern": "\\b(legal|licen[cs]es?|copyright|intellectual\\s+property|gdpr|regulations?|compliance)\\b", "weight": 2},
+      {"pattern": "\\b(open\\s+source\\s+(communit(y|ies)|contributors?)|knowledge\\s+sharing)\\b", "weight": 2}
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Software Engineering Economics",
+    "scope": "Making decisions about software in a business context: economics fundamentals (cash flow, business model, intangible assets), engineering decision making, for-profit and nonprofit decisions, multiple-attribute decisions, estimation and practical considerations such as business case and prioritization.",
+    "topics": [
+      "Software Engineering Economics Fundamentals (proposals, cash flow, time-value of money, intangible assets, business model)",
+      "The Engineering Decision-Making Process",
+      "For-Profit and Nonprofit Decision-Making (benefit-cost, cost-effectiveness)",
+      "Multiple-Attribute Decision-Making",
+      "Identifying and Characterizing Intangible Assets",
+      "Estimation (expert judgment, analogy, parametric)",
+      "Practical Considerations (business case, systems thinking) and Related Concepts (productivity, portfolio, pricing, prioritization)"
+    ],
+    "signals": [
+      {"pattern": "\\b(software\\s+(engineering\\s+)?economics|economic(s|al)?)\\b", "weight": 4},
+      {"pattern": "\\b(cost[- ]benefit|return\\s+on\\s+investment|roi|business\\s+(models?|value|cases?)|value[- ]based)\\b", "weight": 4},
+      {"pattern": "\\b(pricing|monetization|revenue|startups?|software\\s+ecosystems?|market)\\b", "weight": 3},
+      {"pattern": "\\b(decision[- ]making|multi[- ]criteria\\s+decision|intangible\\s+assets?)\\b", "weight": 2},
+      {"pattern": "\\b(cost|value|investment)\\b", "weight": 1}
+    ]
+  },
+  {
+    "number": 16,
+    "name": "Computing Foundations",
+    "scope": "Computer science concepts software engineers apply: systems, computer architecture, data structures and algorithms, programming languages, operating systems, databases, networks, user and developer human factors, and artificial intelligence and machine learning (including AI applied to software engineering).",
+    "topics": [
+      "Basic Concepts of a System or Solution",
+      "Computer Architecture and Organization",
+      "Data Structures and Algorithms",
+      "Programming Fundamentals and Languages (distributed and parallel programming, debugging)",
+      "Operating Systems",
+      "Database Management (data models, SQL, data mining and warehousing)",
+      "Computer Networks and Communications (wireless, mobile, IoT, security and vulnerabilities)",
+      "User and Developer Human Factors",
+      "Artificial Intelligence and Machine Learning (reasoning, learning, NLP, AI and software engineering)"
+    ],
+    "signals": [
+      {"pattern": "\\b(machine\\s+learning|deep\\s+learning|neural\\s+networks?|artificial\\s+intelligence|large\\s+language\\s+models?|llms?|generative\\s+ai|natural\\s+language\\s+processing|nlp)\\b", "weight": 4},
+      {"pattern": "\\b(ai|ml)\\b", "weight": 2},
+      {"pattern": "\\b(databases?|data\\s+(mining|warehous\\w*|models?)|big\\s+data|sql|nosql)\\b", "weight": 3},
+      {"pattern": "\\b(algorithms?|data\\s+structures?|operating\\s+systems?|compilers?|programming\\s+languages?)\\b", "weight": 2},
+      {"pattern": "\\b(internet\\s+of\\s+things|iot|computer\\s+networks?|wireless|distributed\\s+systems|parallel\\s+(programming|computing)|cloud\\s+computing|edge\\s+computing)\\b", "weight": 3},
+      {"pattern": "\\b(human[- ]computer\\s+interaction|hci|user\\s+experience|ux|usability|accessibility)\\b", "weight": 3},
+      {"pattern": "\\b(blockchain|smart\\s+contracts?|quantum\\s+(computing|software|programs?))\\b", "weight": 3},
+      {"pattern": "\\bdebugging\\b", "weight": 2}
+    ]
+  },
+  {
+    "number": 17,
+    "name": "Mathematical Foundations",
+    "scope": "Logic and reasoning underlying software: propositional and predicate logic, proof techniques, sets, relations and functions, graphs and trees, finite-state machines, grammars, number theory, counting, discrete probability, numerical precision, algebraic structures.",
+    "topics": [
+      "Basic Logic and Proof Techniques",
+      "Set, Relation, Function; Graph and Tree",
+      "Finite-State Machine and Grammar",
+      "Number Theory, Counting and Discrete Probability",
+      "Numerical Precision, Accuracy and Error; Algebraic Structures; Engineering Calculus"
+    ],
+    "signals": [
+      {"pattern": "\\b(propositional|predicate|temporal)\\s+logic\\b", "weight": 4},
+      {"pattern": "\\b(proofs?|set\\s+theory|graph\\s+theory|finite[- ]state\\s+machines?|automata|formal\\s+grammars?|number\\s+theory|discrete\\s+mathematics|probabilistic\\s+models?)\\b", "weight": 3},
+      {"pattern": "\\b(mathematic(s|al)|numerical\\s+(precision|methods?)|floating[- ]point)\\b", "weight": 2}
+    ]
+  },
+  {
+    "number": 18,
+    "name": "Engineering Foundations",
+    "scope": "Engineering knowledge shared with other disciplines: the engineering process and design, abstraction, empirical methods and experimental techniques, statistical analysis, modeling, simulation and prototyping, measurement theory, standards, root cause analysis and Industry 4.0.",
+    "topics": [
+      "The Engineering Process and Engineering Design",
+      "Abstraction and Encapsulation",
+      "Empirical Methods and Experimental Techniques (designed experiments, observational and retrospective studies)",
+      "Statistical Analysis (sampling, correlation, regression)",
+      "Modeling, Simulation and Prototyping",
+      "Measurement (scales, direct and derived measures, reliability and validity, GQM)",
+      "Standards",
+      "Root Cause Analysis",
+      "Industry 4.0 and Software Engineering"
+    ],
+    "signals": [
+      {"pattern": "\\b(empirical\\s+(software\\s+engineering|methods?|research|standards?)|evidence[- ]based\\s+software\\s+engineering|ebse)\\b", "weight": 4},
+      {"pattern": "\\b(research\\s+(methods?|methodolog(y|ies)|strategies)|controlled\\s+experiments?|replications?|grounded\\s+theory|case\\s+study\\s+research|survey\\s+research|action\\s+research|design\\s+science)\\b", "weight": 4},
+      {"pattern": "\\b(threats?\\s+to\\s+validity|validity\\s+threats?|meta-?analysis|statistical\\s+(analysis|methods?|tests?)|effect\\s+sizes?)\\b", "weight": 3},
+      {"pattern": "\\b(tertiary\\s+stud(y|ies)|secondary\\s+studies\\s+(quality|methodology|guidelines)|search\\s+strateg(y|ies)|study\\s+selection|quality\\s+assessment\\s+of\\s+(secondary|primary)\\s+studies|automation\\s+of\\s+systematic\\s+reviews?)\\b", "weight": 3},
+      {"pattern": "\\b(simulation|measurement\\s+theory|root\\s+cause\\s+analysis|industry\\s+4\\.0|cyber[- ]physical\\s+systems?|digital\\s+twins?)\\b", "weight": 3},
+      {"pattern": "\\b(empirical|experiments?|qualitative|quantitative)\\b", "weight": 1}
+    ]
+  }
+]
