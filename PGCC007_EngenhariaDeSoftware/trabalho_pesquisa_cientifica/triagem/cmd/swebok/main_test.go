@@ -19,6 +19,10 @@ const (
 	debtTitle       = "Technical debt in open source projects: a systematic mapping study"
 	mutationTitle   = "Mutation testing: a mapping study"
 	cropTitle       = "Crop yields"
+	debtAnswer      = `{"engenharia_de_software":true,"principal":"07 - Software Maintenance",` +
+		`"secundaria":"09 - Software Engineering Management","confianca":"alta","justificativa":"divida"}`
+	cropAnswer = `{"engenharia_de_software":false,"principal":"","secundaria":"","confianca":"alta",` +
+		`"justificativa":"agronomia"}`
 )
 
 var errWriterClosed = errors.New("writer closed")
@@ -82,6 +86,16 @@ func fakeConverter(tb testing.TB) string {
 	return writeScript(tb, "pdftotext", `printf 'Technical debt in open source projects\nBody about technical debt and refactoring.\nReferences\n' > "$4"`)
 }
 
+func fakeReviewer(tb testing.TB) string {
+	tb.Helper()
+	return writeScript(tb, "reviewer", `input=$(cat)
+case "$input" in
+  *"Title: Technical debt"*) echo 'thinking {"x":1}'; echo '`+debtAnswer+`' ;;
+  *"Title: Crop"*) echo '`+cropAnswer+`' ;;
+  *) echo 'boom' >&2; exit 4 ;;
+esac`)
+}
+
 func runCommand(tb testing.TB, args ...string) (string, error) {
 	tb.Helper()
 	return runWithInput(tb, "", args...)
@@ -94,6 +108,14 @@ func runWithInput(tb testing.TB, input string, args ...string) (string, error) {
 	return output.String(), err
 }
 
+func prepareFixture(tb testing.TB, setup fixture) {
+	tb.Helper()
+	if _, err := runCommand(tb, "prepare", "-xlsx", setup.sheet, "-pdfs", setup.pdfs, "-out", setup.out,
+		"-pdftotext", fakeConverter(tb)); err != nil {
+		tb.Fatalf("prepare = %v", err)
+	}
+}
+
 func TestRun(t *testing.T) {
 	t.Parallel()
 
@@ -104,6 +126,7 @@ func TestRun(t *testing.T) {
 	}{
 		{"no command", nil, ErrUnknownCommand},
 		{"unknown command", []string{"publish"}, ErrUnknownCommand},
+		{"known command with missing flags", []string{"collect"}, ErrMissingFlags},
 	}
 	for _, testCase := range testCases {
 		t.Run(testCase.name, func(t *testing.T) {

@@ -8,13 +8,14 @@ import (
 	"log/slog"
 	"os"
 	"os/signal"
+	"strings"
 	"syscall"
 
 	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/internal/swebok"
 )
 
 var ErrUnknownCommand = errors.New(
-	"unknown command, use prepare",
+	"unknown command, use prepare, run or collect",
 )
 
 type app struct {
@@ -50,6 +51,8 @@ func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) 
 	application := app{catalog: catalog, stdin: stdin, stdout: stdout}
 	handlers := map[string]func(context.Context, []string) error{
 		"prepare": application.prepare,
+		"run":     application.runReviews,
+		"collect": application.collect,
 	}
 	if len(args) == 0 {
 		return fmt.Errorf("dispatch: %w", ErrUnknownCommand)
@@ -59,6 +62,10 @@ func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) 
 		return fmt.Errorf("dispatch: %w", ErrUnknownCommand)
 	}
 	return handler(ctx, args[1:])
+}
+
+func oneLine(err error) string {
+	return strings.ReplaceAll(err.Error(), "\n", "; ")
 }
 
 func (application app) printf(format string, values ...any) error {

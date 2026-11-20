@@ -6,9 +6,22 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"slices"
+	"strconv"
+	"strings"
 )
 
+var ErrInvalidName = errors.New("name must be one plain path element other than an output name")
+
 type workspace string
+
+func checkName(name string) error {
+	reserved := []string{".", sourceHeuristic, "comparacao", "concordancia", "categorizacao"}
+	if strings.ContainsAny(name, `/\`) || strings.Contains(name, "..") || slices.Contains(reserved, name) {
+		return ErrInvalidName
+	}
+	return nil
+}
 
 func (dir workspace) textPath(row int) string {
 	return filepath.Join(string(dir), "texto", fmt.Sprintf("%04d.txt", row))
@@ -22,8 +35,42 @@ func (dir workspace) formPath(row int) string {
 	return filepath.Join(dir.formDir(), fmt.Sprintf("%04d.md", row))
 }
 
+func (dir workspace) answerPath(name string, row int) string {
+	return filepath.Join(string(dir), "respostas", name, fmt.Sprintf("%04d.txt", row))
+}
+
+func (dir workspace) readForm(row int) (string, error) {
+	text, err := os.ReadFile(dir.formPath(row))
+	if err != nil {
+		return "", fmt.Errorf("read form: %w", err)
+	}
+	return string(text), nil
+}
+
+func (dir workspace) writeAnswer(name string, row int, answer []byte) error {
+	if err := os.WriteFile(dir.answerPath(name, row), answer, 0o600); err != nil {
+		return fmt.Errorf("write answer: %w", err)
+	}
+	return nil
+}
+
 func (dir workspace) csvPath(name string) string {
 	return filepath.Join(string(dir), name+".csv")
+}
+
+func (dir workspace) formRows() ([]int, error) {
+	entries, err := os.ReadDir(dir.formDir())
+	if err != nil {
+		return nil, fmt.Errorf("list forms: %w", err)
+	}
+	var rows []int
+	for _, entry := range entries {
+		row, convErr := strconv.Atoi(strings.TrimSuffix(entry.Name(), ".md"))
+		if convErr == nil && !entry.IsDir() {
+			rows = append(rows, row)
+		}
+	}
+	return rows, nil
 }
 
 func writeCSV(path string, rows [][]string) error {
