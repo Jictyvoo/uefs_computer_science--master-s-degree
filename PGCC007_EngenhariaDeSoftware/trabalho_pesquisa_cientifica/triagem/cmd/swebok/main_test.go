@@ -33,6 +33,16 @@ func (closedWriter) Write([]byte) (int, error) {
 	return 0, errWriterClosed
 }
 
+type failAfterWriter struct{ allowed int }
+
+func (writer *failAfterWriter) Write(chunk []byte) (int, error) {
+	if writer.allowed == 0 {
+		return 0, errWriterClosed
+	}
+	writer.allowed--
+	return len(chunk), nil
+}
+
 type fixture struct {
 	dir   string
 	sheet string
@@ -127,6 +137,7 @@ func TestRun(t *testing.T) {
 		{"no command", nil, ErrUnknownCommand},
 		{"unknown command", []string{"publish"}, ErrUnknownCommand},
 		{"known command with missing flags", []string{"collect"}, ErrMissingFlags},
+		{"review with missing flags", []string{"review"}, ErrMissingFlags},
 	}
 	for _, testCase := range testCases {
 		t.Run(testCase.name, func(t *testing.T) {

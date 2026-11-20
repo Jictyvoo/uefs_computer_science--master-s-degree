@@ -124,6 +124,7 @@ func TestCommandsRejectUnsafeNames(t *testing.T) {
 	}{
 		{"collect", []string{"collect", "-xlsx", setup.sheet, "-out", setup.out, "-name", "../x"}},
 		{"run", []string{"run", "-out", setup.out, "-name", "a/b", "--", "true"}},
+		{"review", []string{"review", "-out", setup.out, "-name", ".."}},
 	}
 	for _, testCase := range testCases {
 		t.Run(testCase.name, func(t *testing.T) {

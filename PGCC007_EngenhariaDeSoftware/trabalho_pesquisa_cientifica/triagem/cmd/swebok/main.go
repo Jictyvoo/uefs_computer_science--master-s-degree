@@ -15,7 +15,7 @@ import (
 )
 
 var ErrUnknownCommand = errors.New(
-	"unknown command, use prepare, run or collect",
+	"unknown command, use prepare, run, review or collect",
 )
 
 type app struct {
@@ -52,6 +52,7 @@ func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) 
 	handlers := map[string]func(context.Context, []string) error{
 		"prepare": application.prepare,
 		"run":     application.runReviews,
+		"review":  application.review,
 		"collect": application.collect,
 	}
 	if len(args) == 0 {
