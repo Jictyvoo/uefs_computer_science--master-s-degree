@@ -91,3 +91,40 @@ func (application app) areaNumber(label string) (int, error) {
 	}
 	return area.Number, nil
 }
+
+func readStatuses(path string) (map[int]pdfStatus, error) {
+	table, err := readTable(path, "pdf")
+	if err != nil {
+		return nil, fmt.Errorf("read pdf status: %w", err)
+	}
+	statuses := make(map[int]pdfStatus, len(table))
+	for _, row := range table {
+		statuses[row.number] = pdfStatus(row.values[0])
+	}
+	return statuses, nil
+}
+
+func (application app) readOpinions(path string) (map[int]opinion, error) {
+	table, err := readTable(path, "ka_principal", "ka_secundaria", "observacao")
+	if err != nil {
+		return nil, fmt.Errorf("read opinions: %w", err)
+	}
+	opinions := make(map[int]opinion, len(table))
+	for _, row := range table {
+		area, catErr := application.categorization(row.values[0], row.values[1])
+		if catErr != nil {
+			return nil, catErr
+		}
+		opinions[row.number] = opinion{area: area, observation: row.values[2]}
+	}
+	return opinions, nil
+}
+
+func articleColumns() []string {
+	return []string{
+		"bibtex_key", "title", "author", "journal", "year", "source", "pages", "volume",
+		"abstract", "document_type", "doi", "url", "affiliation", "author_keywords", "keywords",
+		"publisher", "issn", "language", "note", "selection_criteria", "created_at",
+		"updated_at", "created_by", "updated_by", "status", "comments",
+	}
+}

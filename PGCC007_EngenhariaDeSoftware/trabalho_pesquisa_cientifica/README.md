@@ -6,6 +6,7 @@
   - `01-triagem`: decisões de triagem das sete duplas e a lista consolidada de
     aceitos.
 - `triagem`: ferramentas em Go da triagem (tela de triagem, auditoria, comparação
-  com a dupla e envio ao Parsifal). Veja `triagem/README.md`.
+  com a dupla e envio ao Parsifal) e da categorização SWEBOK v4. Veja
+  `triagem/README.md`.
 - `coleta_springer` (local, fora do repositório): coletor Python dos metadados
   Springer usado na busca.

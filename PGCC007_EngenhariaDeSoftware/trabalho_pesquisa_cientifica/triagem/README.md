@@ -172,10 +172,62 @@ export PARSIFAL_USERNAME="usuario-ou-email" PARSIFAL_PASSWORD="senha"
   resultado de cada linha (linha, id, título, antes, depois e erro) em CSV.
 - Cada linha custa uma ou duas requisições; 650 linhas levam cerca de dois minutos.
 
+## Categorização SWEBOK v4
+
+`cmd/swebok` classifica os artigos aceitos de uma planilha de consenso nas 18 áreas
+de conhecimento (KA) do SWEBOK v4, com uma KA principal e, quando houver, uma
+secundária. A planilha é a exportação do Parsifal acrescida das colunas
+`Categoria SWEBOK v4 (KA principal)`, `Categoria SWEBOK v4 (KA secundária)` e
+`Observação da categorização`.
+
+```bash
+go build -o bin/swebok ./cmd/swebok
+./bin/swebok prepare -xlsx consenso.xlsx -pdfs ../artigos_baixados -out saida/swebok
+./bin/swebok review -out saida/swebok -name revisor-a
+./bin/swebok run -out saida/swebok -name revisor-b -parallel 6 -- ./revisor-externo
+./bin/swebok collect -xlsx consenso.xlsx -out saida/swebok -name revisor-a
+./bin/swebok compare -xlsx consenso.xlsx -out saida/swebok -runs revisor-a,revisor-b
+./bin/swebok consolidate -xlsx consenso.xlsx -out saida/swebok -runs revisor-a,revisor-b \
+  -own João -partner Daniel
+```
+
+- `prepare` localiza o PDF de cada artigo pelo DOI ou pelo início do título no nome
+  do arquivo, extrai o texto com `pdftotext` (sem a seção de referências), pontua as
+  KAs com as expressões regulares de `internal/swebok/catalog.json` e grava uma
+  ficha por linha em `fichas/`. A ficha traz o escopo e os tópicos de cada KA, as
+  regras de fronteira entre áreas, título, resumo, um trecho do texto completo e as
+  KAs mais pontuadas como pista. `heuristica.csv` guarda as três primeiras. Fichas
+  preparadas por uma versão anterior precisam de um novo `prepare`.
+- `review` apresenta as fichas pendentes uma a uma no terminal e pergunta se o
+  artigo é de engenharia de software, a KA principal, a secundária, a confiança e
+  a justificativa. Resposta inconsistente (por exemplo, secundária igual à
+  principal) é explicada e a mesma ficha é perguntada de novo.
+- `run` envia cada ficha, com o formato da resposta, pela entrada padrão do comando
+  após `--` e grava a resposta em `respostas/<nome>/`. Respostas válidas não são
+  refeitas; rodar de novo repete só as que faltam ou falharam. `-timeout` limita
+  cada execução. Sob `nohup`, `SIGHUP` não interrompe a execução.
+- `collect` valida as respostas (JSON com a KA principal, secundária, confiança e
+  justificativa) e grava `<nome>.csv`. Artigo fora da engenharia de software recebe
+  a observação `Não é da Engenharia de software`.
+- `compare` alinha planilha, heurística e revisores em `comparacao.csv` e grava em
+  `concordancia.csv`, para cada par de fontes, a concordância da KA principal, quantas
+  principais caem entre as KAs da referência e o kappa de Cohen.
+- `consolidate` junta os dados completos de cada artigo, a situação do PDF e as
+  respostas dos dois revisores em `categorizacao.csv`. O artigo é aprovado quando
+  os dois concordam na KA principal com o artigo completo lido (a secundária entra
+  quando também concorda), rejeitado quando ambos dizem que não é da engenharia de
+  software (o resumo basta para rejeitar) e fica pendente quando divergem ou quando
+  só houve resumo. `-own` e `-partner` recebem os nomes de exibição: as colunas usam
+  o nome sem acento em minúsculas (`joao_*`, `comparacao_joao_daniel`) e os rótulos
+  mantêm o nome como foi escrito. A categorização da planilha é comparada com essa
+  decisão em `comparacao_<own>_<partner>`.
+
 ## Estrutura
 
 - `cmd/triagem`: CLI (comandos, configuração e a sessão da tela de triagem).
 - `cmd/parsifal`: envio de um CSV de decisões ao Parsifal.
+- `cmd/swebok`: categorização SWEBOK v4 (preparo, revisão, execução, coleta,
+  comparação e consolidação).
 - `internal/reviewer`: protocolo de revisão comum: ficha com perguntas, tela no
   terminal e comando externo (ficha pela entrada padrão, resposta em JSON).
 - `internal/parsifal`: cliente HTTP do Parsifal (login, artigos, formulário e
@@ -188,6 +240,9 @@ export PARSIFAL_USERNAME="usuario-ou-email" PARSIFAL_PASSWORD="senha"
 - `internal/audit`: sinais determinísticos (regex e metadados), índice de
   duplicados e conflitos com os veredictos.
 - `internal/decisionstore`: persistência das decisões em JSON e trava por linha.
+- `internal/swebok`: catálogo das KAs do SWEBOK v4 com sinais em regex, pontuação,
+  ficha, validação da resposta e concordância.
+- `internal/fulltext`: associação dos PDFs aos artigos e extração do texto.
 - `planilhas`: planilha completa e o recorte `João-articles.xlsx` (linhas 3253 a 3900).
 
 Planilhas, decisões e as saídas em `saida/` ficam fora do repositório; os dados

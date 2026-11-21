@@ -15,7 +15,7 @@ import (
 )
 
 var ErrUnknownCommand = errors.New(
-	"unknown command, use prepare, run, review, collect or compare",
+	"unknown command, use prepare, run, review, collect, compare or consolidate",
 )
 
 type app struct {
@@ -50,11 +50,12 @@ func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) 
 	}
 	application := app{catalog: catalog, stdin: stdin, stdout: stdout}
 	handlers := map[string]func(context.Context, []string) error{
-		"prepare": application.prepare,
-		"run":     application.runReviews,
-		"review":  application.review,
-		"collect": application.collect,
-		"compare": application.compare,
+		"prepare":     application.prepare,
+		"run":         application.runReviews,
+		"review":      application.review,
+		"collect":     application.collect,
+		"compare":     application.compare,
+		"consolidate": application.consolidate,
 	}
 	if len(args) == 0 {
 		return fmt.Errorf("dispatch: %w", ErrUnknownCommand)
