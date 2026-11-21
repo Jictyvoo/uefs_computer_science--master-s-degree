@@ -15,6 +15,11 @@ var ErrInvalidName = errors.New("name must be one plain path element other than 
 
 type workspace string
 
+type tableRow struct {
+	number int
+	values []string
+}
+
 func checkName(name string) error {
 	reserved := []string{".", sourceHeuristic, "comparacao", "concordancia", "categorizacao"}
 	if strings.ContainsAny(name, `/\`) || strings.Contains(name, "..") || slices.Contains(reserved, name) {
@@ -101,4 +106,35 @@ func readCSV(path string) (rows [][]string, err error) {
 		return nil, fmt.Errorf("read csv: %w", err)
 	}
 	return rows, nil
+}
+
+func readTable(path string, columns ...string) ([]tableRow, error) {
+	rows, err := readCSV(path)
+	if err != nil {
+		return nil, err
+	}
+	if len(rows) == 0 {
+		return nil, fmt.Errorf("read table header: %w", ErrMissingColumn)
+	}
+	indexes := make([]int, 0, len(columns)+1)
+	for _, column := range append([]string{"row"}, columns...) {
+		index := slices.Index(rows[0], column)
+		if index == -1 {
+			return nil, fmt.Errorf("find column: %w", ErrMissingColumn)
+		}
+		indexes = append(indexes, index)
+	}
+	table := make([]tableRow, 0, len(rows)-1)
+	for _, row := range rows[1:] {
+		number, convErr := strconv.Atoi(row[indexes[0]])
+		if convErr != nil {
+			return nil, fmt.Errorf("parse row number: %w", convErr)
+		}
+		values := make([]string, 0, len(columns))
+		for _, index := range indexes[1:] {
+			values = append(values, row[index])
+		}
+		table = append(table, tableRow{number: number, values: values})
+	}
+	return table, nil
 }

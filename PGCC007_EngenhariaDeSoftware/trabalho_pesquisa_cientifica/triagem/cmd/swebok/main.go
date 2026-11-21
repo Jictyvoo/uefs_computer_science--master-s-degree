@@ -15,7 +15,7 @@ import (
 )
 
 var ErrUnknownCommand = errors.New(
-	"unknown command, use prepare, run, review or collect",
+	"unknown command, use prepare, run, review, collect or compare",
 )
 
 type app struct {
@@ -54,6 +54,7 @@ func run(ctx context.Context, args []string, stdin io.Reader, stdout io.Writer) 
 		"run":     application.runReviews,
 		"review":  application.review,
 		"collect": application.collect,
+		"compare": application.compare,
 	}
 	if len(args) == 0 {
 		return fmt.Errorf("dispatch: %w", ErrUnknownCommand)
