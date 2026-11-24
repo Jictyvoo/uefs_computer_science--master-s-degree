@@ -37,6 +37,9 @@ func Analyze(root string) ([]table.Output, error) {
 		{"analise_4_anos.csv", publicationYears(articles)},
 		{"analise_5_concordancia.csv", concordance(articles)},
 		{"analise_6_situacao.csv", statuses(articles)},
+		{"evolucao_ka_ano.csv", evolutionCounts(areas, articles)},
+		{"evolucao_participacao.csv", evolutionShares(areas, articles)},
+		{"evolucao_tendencia.csv", evolutionTrends(areas, articles)},
 	}
 	outputs := make([]table.Output, 0, len(files))
 	for _, file := range files {

@@ -4,7 +4,18 @@ import (
 	"path/filepath"
 	"slices"
 	"testing"
+
+	"PGCC007_EngenhariaDeSoftware/trabalho_pesquisa_cientifica/triagem/cmd/dados/internal/table"
 )
+
+func outputRows(outputs []table.Output, name string) [][]string {
+	for _, output := range outputs {
+		if filepath.Base(output.Path) == name {
+			return output.Rows
+		}
+	}
+	return nil
+}
 
 func rowByKey(rows [][]string, key string) []string {
 	for _, row := range rows {
@@ -29,7 +40,7 @@ func TestAnalyzeFiles(t *testing.T) {
 	want := []string{
 		"resumo_ka.csv", "resumo_duplas.csv", "analise_1_indicadores.csv", "analise_2_tematica.csv",
 		"analise_3_duplas.csv", "analise_4_tipologia.csv", "analise_4_anos.csv", "analise_5_concordancia.csv",
-		"analise_6_situacao.csv",
+		"analise_6_situacao.csv", "evolucao_ka_ano.csv", "evolucao_participacao.csv", "evolucao_tendencia.csv",
 	}
 	if !slices.Equal(got, want) {
 		t.Fatalf("Analyze() files = %q, want %q", got, want)
