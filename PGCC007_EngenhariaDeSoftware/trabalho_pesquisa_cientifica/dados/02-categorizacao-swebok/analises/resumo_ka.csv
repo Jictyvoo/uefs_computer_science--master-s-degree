@@ -1,0 +1,22 @@
+ka,artigos_ka_principal,artigos_ka_secundaria,total
+01 - Software Requirements,172,10,182
+02 - Software Architecture,95,12,107
+03 - Software Design,46,27,73
+04 - Software Construction,39,16,55
+05 - Software Testing,74,12,86
+06 - Software Engineering Operations,45,16,61
+07 - Software Maintenance,80,21,101
+08 - Software Configuration Management,6,4,10
+09 - Software Engineering Management,88,25,113
+10 - Software Engineering Process,127,30,157
+11 - Software Engineering Models and Methods,113,28,141
+12 - Software Quality,102,43,145
+13 - Software Security,82,10,92
+14 - Software Engineering Professional Practice,177,30,207
+15 - Software Engineering Economics,19,12,31
+16 - Computing Foundations,68,70,138
+17 - Mathematical Foundations,0,1,1
+18 - Engineering Foundations,51,21,72
+Fora do escopo da Engenharia de Software,20,,20
+Sem KA principal (pendente / não classificado / sem dados),417,,417
+Total de artigos,1821,,

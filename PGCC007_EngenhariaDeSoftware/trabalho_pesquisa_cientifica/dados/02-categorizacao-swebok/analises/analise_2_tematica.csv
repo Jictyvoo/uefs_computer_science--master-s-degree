@@ -1,0 +1,21 @@
+ka,ka_principal,ka_secundaria,pct_entre_as_18_kas
+01 - Software Requirements,172,10,0.1242774566
+02 - Software Architecture,95,12,0.0686416185
+03 - Software Design,46,27,0.03323699422
+04 - Software Construction,39,16,0.02817919075
+05 - Software Testing,74,12,0.05346820809
+06 - Software Engineering Operations,45,16,0.03251445087
+07 - Software Maintenance,80,21,0.05780346821
+08 - Software Configuration Management,6,4,0.004335260116
+09 - Software Engineering Management,88,25,0.06358381503
+10 - Software Engineering Process,127,30,0.09176300578
+11 - Software Engineering Models and Methods,113,28,0.08164739884
+12 - Software Quality,102,43,0.07369942197
+13 - Software Security,82,10,0.05924855491
+14 - Software Engineering Professional Practice,177,30,0.1278901734
+15 - Software Engineering Economics,19,12,0.0137283237
+16 - Computing Foundations,68,70,0.04913294798
+17 - Mathematical Foundations,0,1,0
+18 - Engineering Foundations,51,21,0.03684971098
+Fora do escopo da Engenharia de Software,20,0,
+Total com KA principal (inclui fora do escopo),1404,388,1

@@ -1,0 +1,20 @@
+etapa,descricao,quantidade
+busca,Entradas em acm,509
+busca,Entradas em ieee,493
+busca,Entradas em scopus,1961
+busca,Entradas em springer,2327
+busca,Entradas nas quatro bases,5290
+busca,DOIs únicos,4293
+busca,Títulos únicos,4552
+triagem,Linhas triadas pela dupla Elienaide e Diones,649
+triagem,"Linhas triadas pela dupla Aidê, Matheus e Thiago",484
+triagem,Linhas triadas pela dupla Giovanna e Michelle,650
+triagem,Linhas triadas pela dupla Douglas e Thiago,650
+triagem,Linhas triadas pela dupla Daniel e João,650
+triagem,Linhas triadas pela dupla Eliseu e Jeanderson,650
+triagem,Linhas triadas pela dupla Jaime e Lucas,650
+triagem,Linhas triadas pelas sete duplas,4383
+triagem,Aceitos na triagem,1955
+triagem,Aceitos na lista consolidada,1603
+categorizacao,Artigos categorizados,1821
+categorizacao,Com KA principal,1404

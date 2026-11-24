@@ -1,0 +1,23 @@
+ka,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,total
+01 - Software Requirements,12,20,14,23,14,11,16,14,17,21,9,1,172
+02 - Software Architecture,4,4,5,8,17,11,9,11,6,10,9,1,95
+03 - Software Design,2,5,2,2,7,4,6,3,7,4,3,1,46
+04 - Software Construction,1,1,1,2,2,6,1,3,5,6,10,1,39
+05 - Software Testing,6,6,5,5,10,4,7,7,8,6,10,0,74
+06 - Software Engineering Operations,0,0,2,3,4,6,4,6,7,8,5,0,45
+07 - Software Maintenance,5,8,9,4,3,7,6,8,10,10,10,0,80
+08 - Software Configuration Management,0,1,0,0,0,0,2,0,1,0,2,0,6
+09 - Software Engineering Management,3,4,9,9,6,12,8,11,10,7,8,1,88
+10 - Software Engineering Process,13,10,19,20,7,14,11,4,14,8,7,0,127
+11 - Software Engineering Models and Methods,6,5,9,4,15,15,13,12,12,7,15,0,113
+12 - Software Quality,5,2,9,5,11,17,10,9,13,9,12,0,102
+13 - Software Security,2,1,6,3,7,7,5,10,9,13,18,1,82
+14 - Software Engineering Professional Practice,9,12,13,15,16,11,13,17,20,29,22,0,177
+15 - Software Engineering Economics,1,1,4,3,4,2,1,0,1,2,0,0,19
+16 - Computing Foundations,0,0,1,1,3,5,10,12,8,11,16,1,68
+17 - Mathematical Foundations,0,0,0,0,0,0,0,0,0,0,0,0,0
+18 - Engineering Foundations,6,4,4,4,4,9,2,7,2,1,8,0,51
+Fora do escopo da Engenharia de Software,0,0,1,2,0,1,0,0,1,6,9,0,20
+Total com KA principal,75,84,113,113,130,142,124,134,151,158,173,7,1404
+Total de artigos no ano (com e sem KA),100,112,139,150,168,189,162,166,197,210,221,7,1821
+% do ano com KA principal,0.75,0.75,0.8129496403,0.7533333333,0.7738095238,0.7513227513,0.7654320988,0.8072289157,0.7664974619,0.7523809524,0.7828054299,1,0.7710049423
