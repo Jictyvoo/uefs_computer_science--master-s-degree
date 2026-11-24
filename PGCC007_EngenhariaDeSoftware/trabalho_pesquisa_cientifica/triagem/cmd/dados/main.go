@@ -16,5 +16,5 @@ func main() {
 }
 
 func commands() []kit.Command {
-	return []kit.Command{extractCommand(), normalizeCommand()}
+	return []kit.Command{extractCommand(), normalizeCommand(), analyzeCommand()}
 }
