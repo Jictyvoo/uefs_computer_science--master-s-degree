@@ -222,12 +222,36 @@ go build -o bin/swebok ./cmd/swebok
   mantêm o nome como foi escrito. A categorização da planilha é comparada com essa
   decisão em `comparacao_<own>_<partner>`.
 
+## Organização dos dados
+
+`cmd/dados` monta a pasta `../dados`, organizada por etapa (`00-busca`,
+`01-triagem` e `02-categorizacao-swebok`), cada uma com `fontes/`, `normalizado/`,
+`analises/` e um `README.md`. Sem `--apply` os comandos só mostram o plano
+(arquivos, linhas e o que seria gravado); `--apply` grava. `--apply` junto com
+`--dry-run` é erro de uso.
+
+```bash
+go build -o bin/dados ./cmd/dados
+./bin/dados extrair -xlsx planilha.xlsx -sheets Consolidado -names Consolidado=consolidado -out ../dados/02-categorizacao-swebok/fontes
+./bin/dados normalizar -dados ../dados --apply
+./bin/dados analisar -dados ../dados --apply
+```
+
+- `extrair` grava cada aba pedida de uma planilha `.xlsx` como CSV.
+- `normalizar` lê as fontes de cada etapa (exportações BibTeX, decisões das duplas,
+  lista de aceitos e categorização consolidada) e grava uma tabela por etapa em
+  `normalizado/`, com as duplas na numeração oficial.
+- `analisar` gera as tabelas de `analises/`: contagens por base, ano e tipo; triagem
+  por dupla e critério; resumo, análises e evolução por ano da categorização
+  SWEBOK; e o funil da busca até a categorização.
+
 ## Estrutura
 
 - `cmd/triagem`: CLI (comandos, configuração e a sessão da tela de triagem).
 - `cmd/parsifal`: envio de um CSV de decisões ao Parsifal.
 - `cmd/swebok`: categorização SWEBOK v4 (preparo, revisão, execução, coleta,
   comparação e consolidação).
+- `cmd/dados`: extração, normalização e análises dos dados por etapa.
 - `internal/reviewer`: protocolo de revisão comum: ficha com perguntas, tela no
   terminal e comando externo (ficha pela entrada padrão, resposta em JSON).
 - `internal/parsifal`: cliente HTTP do Parsifal (login, artigos, formulário e
@@ -236,7 +260,8 @@ go build -o bin/swebok ./cmd/swebok
   amostragem e exportação.
 - `internal/screening/concordance`: pareamento com a planilha da dupla, kappa de
   Cohen e as tabelas de comparação e divergências.
-- `internal/spreadsheet`: leitura do `.xlsx` (zip + XML) como iterador de linhas.
+- `internal/spreadsheet`: leitura do `.xlsx` (zip + XML) como iterador de linhas ou
+  por nome de aba.
 - `internal/audit`: sinais determinísticos (regex e metadados), índice de
   duplicados e conflitos com os veredictos.
 - `internal/decisionstore`: persistência das decisões em JSON e trava por linha.
