@@ -27,8 +27,9 @@ func TestAnalyzeFiles(t *testing.T) {
 		got = append(got, filepath.Base(output.Path))
 	}
 	want := []string{
-		"resumo_ka.csv", "resumo_duplas.csv", "analise_1_indicadores.csv",
-		"analise_5_concordancia.csv", "analise_6_situacao.csv",
+		"resumo_ka.csv", "resumo_duplas.csv", "analise_1_indicadores.csv", "analise_2_tematica.csv",
+		"analise_3_duplas.csv", "analise_4_tipologia.csv", "analise_4_anos.csv", "analise_5_concordancia.csv",
+		"analise_6_situacao.csv",
 	}
 	if !slices.Equal(got, want) {
 		t.Fatalf("Analyze() files = %q, want %q", got, want)

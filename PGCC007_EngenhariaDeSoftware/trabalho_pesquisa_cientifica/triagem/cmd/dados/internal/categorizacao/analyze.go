@@ -31,6 +31,10 @@ func Analyze(root string) ([]table.Output, error) {
 		{"resumo_ka.csv", areaSummary(areas, articles)},
 		{"resumo_duplas.csv", pairSummary(articles)},
 		{"analise_1_indicadores.csv", indicators(articles)},
+		{"analise_2_tematica.csv", thematic(areas, articles)},
+		{"analise_3_duplas.csv", pairProgress(articles)},
+		{"analise_4_tipologia.csv", documentTypes(articles)},
+		{"analise_4_anos.csv", publicationYears(articles)},
 		{"analise_5_concordancia.csv", concordance(articles)},
 		{"analise_6_situacao.csv", statuses(articles)},
 	}
