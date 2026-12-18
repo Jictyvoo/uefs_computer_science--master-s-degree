@@ -1,0 +1,207 @@
+\ProvidesPackage{placa-componentes}
+\RequirePackage{placa-ci}
+
+\colorlet{placaSegmento}{placaAmbar}
+\definecolor{placaSegmentoApagado}{HTML}{3D4D57}
+\definecolor{placaModuloVerde}{HTML}{3F7230}
+\definecolor{placaModuloVerdeBorda}{HTML}{2A4F20}
+\definecolor{placaModuloVerdeTrilha}{HTML}{5C9149}
+\definecolor{placaModuloVermelho}{HTML}{A4373A}
+\definecolor{placaModuloVermelhoBorda}{HTML}{722326}
+\definecolor{placaModuloVermelhoTrilha}{HTML}{C65E60}
+
+\newcommand{\placaCorComponente}[1]{%
+  \expandafter\ifx\csname placaComp@#1\endcsname\relax
+    \PackageError{placa-componentes}{Cor desconhecida: #1}{}\fi
+  \csname placaComp@#1\endcsname}
+\newcommand{\placaDefinirCor}[8]{%
+  \expandafter\def\csname placaComp@#1\endcsname{%
+    \colorlet{placaModCorpo}{#2}\colorlet{placaModBorda}{#3}\colorlet{placaModTrilha}{#4}%
+    \colorlet{placaFio}{#5}\colorlet{placaLente}{#6}\colorlet{placaLenteBorda}{#7}\colorlet{placaLenteBrilho}{#8}}}
+\placaDefinirCor{azul}{placaMascara}{placaFuro}{placaAnel}{placaAzul}{placaAzulClaro}{placaAzul}{placaGelo}
+\placaDefinirCor{verde}{placaModuloVerde}{placaModuloVerdeBorda}{placaModuloVerdeTrilha}{placaVerde}{placaVerde}{placaVerdeEscuro}{placaModuloVerdeTrilha!50!white}
+\placaDefinirCor{vermelho}{placaModuloVermelho}{placaModuloVermelhoBorda}{placaModuloVermelhoTrilha}{placaVermelho}{placaVermelho}{placaVermelhoEscuro}{placaVermelhoClaro}
+\placaDefinirCor{ambar}{placaAmbar}{placaPapelEscuro}{placaAmbarClaro}{placaAmbar}{placaAmbar}{placaPapelEscuro!85!black}{placaAmbarClaro}
+\placaDefinirCor{cinza}{placaChipCinza}{placaIlha}{placaPino}{placaPino}{placaPino}{placaIlha}{placaGelo}
+\placaDefinirCor{apagado}{placaPapelEscuro}{placaIlha}{placaPapel}{placaIlha}{placaPapelClaro}{placaIlha}{white}
+\placaDefinirCor{serigrafia}{placaSerigrafia}{placaSerigrafia}{placaSerigrafia}{placaSerigrafia}{placaSerigrafia}{placaSerigrafia}{white}
+
+\newcommand{\termo}[1]{{\color{placaAmbarClaro}#1}}
+\newcommand{\realce}[1]{{\color{placaAmbarClaro}\bfseries #1}}
+\newcommand{\recuo}{\nobreakspace\nobreakspace}
+\newcommand{\espaco}{\\[1.5mm]}
+\newcommand{\seta}{$\to$}
+
+\newlength{\placaMargemModulo}
+\setlength{\placaMargemModulo}{2.3mm}
+\newlength{\placaLarguraFaixa}
+
+\NewDocumentCommand{\modulo}{s O{azul} r() r() m +m o}{%
+  \begingroup\placaCorComponente{#2}%
+  \IfBooleanT{#1}{\let\placaFonteTexto\placaFonteNotacao}%
+  \placaModuloDesenhar#3\relax#4\relax{#5}{#6}%
+  \IfValueT{#7}{\placaModuloRodape#3\relax#4\relax{#7}}\endgroup}
+\newcommand{\placaFonteNotacao}{\ttfamily\fontsize{8.6}{10.5}\selectfont}
+\def\placaModuloRodape#1,#2\relax#3,#4\relax#5{\etiqueta({#1+0.9},{#2+#4-3})({#3-1.8},2){#5}}
+\def\placaModuloDesenhar#1,#2\relax#3,#4\relax#5#6{%
+  \fill[placaModBorda,rounded corners=0.5mm] (#1,#2) rectangle ({#1+#3},{#2+#4});
+  \begin{scope}
+    \clip[rounded corners=0.3mm] ([shift={(0.3mm,-0.3mm)}]#1,#2) rectangle ([shift={(-0.3mm,0.3mm)}]{#1+#3},{#2+#4});
+    \fill[placaModCorpo] (#1,#2) rectangle ({#1+#3},{#2+#4});
+    \draw[placaModTrilha,line width=0.7pt] ([yshift=-5.4mm]#1,#2) -- ([yshift=-5.4mm]{#1+#3},#2);
+  \end{scope}
+  \begin{scope}
+    \clip (#1,#2) rectangle ({#1+#3},{#2+#4});
+    \pgfmathtruncatemacro{\placaPrimeiro}{ceil(#2+2)}
+    \pgfmathtruncatemacro{\placaUltimo}{floor(#2+#4-0.4)}
+    \foreach \r in {\placaPrimeiro,...,\placaUltimo} \foreach \c in {{#1},{#1+#3}} {
+      \fill[placaPapelEscuro] (\c,\r) circle[radius=0.75mm];
+      \fill[placaPinoFuro] (\c,\r) circle[radius=0.36mm];}
+  \end{scope}
+  \node[anchor=west,inner sep=0pt,text=placaCobre,text height=2.4mm,text depth=0.7mm,font=\placaFonteFaixa]
+    at ([shift={(\placaMargemModulo,-2.8mm)}]#1,#2) {#5};
+  \placaMedir{\placaLarguraFaixa}{\placaFonteFaixa #5}%
+  \ifdim\dimexpr#3\dimexpr3mm\relax-\placaLarguraFaixa-\placaMargemModulo\relax>4.5mm
+    \fill[placaPapelEscuro] ([shift={(-2.5mm,-2.8mm)}]{#1+#3},#2) circle[radius=0.95mm];
+    \fill[placaPinoFuro] ([shift={(-2.5mm,-2.8mm)}]{#1+#3},#2) circle[radius=0.56mm];
+  \fi
+  \ifdim\dimexpr#3\dimexpr3mm\relax-\placaLarguraFaixa-\placaMargemModulo\relax<1mm
+    \PackageWarning{placa-ci}{Titulo do modulo passa do corpo: #5}\fi
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=placaSerigrafia,
+    text width=#3*3mm-2\placaMargemModulo,font=\placaFonteTexto]
+    (placa-modulo) at ([shift={(\placaMargemModulo,-6.3mm)}]#1,#2) {\strut #6};
+  \path let \p1=(placa-modulo.south),\p2=(0,{#2+#4}) in
+    \pgfextra{\ifdim\dimexpr\y1-\y2\relax<0.2mm
+      \PackageWarning{placa-ci}{Texto do modulo passa do corpo: \the\dimexpr\y1-\y2\relax}\fi};}
+
+\NewDocumentCommand{\etiqueta}{r() r() m}{\placaEtiquetaDesenhar{\placaFonteFaixa}#1\relax#2\relax{#3}}
+\def\placaEtiquetaDesenhar#1#2,#3\relax#4,#5\relax#6{%
+  \draw[placaSerigrafia,line width=0.8pt,rounded corners=0.4mm] ({#2},{#3}) rectangle ({#2+#4},{#3+#5});
+  \node[inner sep=0pt,text=placaSerigrafia,text height=2.3mm,text depth=0.6mm,font=#1]
+    at ({#2+(#4)/2},{#3+(#5)/2}) {#6};}
+
+\NewDocumentCommand{\fio}{s O{azul} r() r()}{%
+  \begingroup\placaCorComponente{#2}%
+  \draw[placaFio,line width=1.2pt,line cap=round,line join=round]
+    \IfBooleanTF{#1}{(#3) -| ($(#3)!0.5!(#4)$) |- (#4)}{(#3) -- (#4)};
+  \placaIlhaDesenho{placaFio}{#3}\placaIlhaDesenho{placaFio}{#4}\endgroup}
+
+\NewDocumentCommand{\led}{m r()}{%
+  \node[anchor=south west,inner sep=0pt] at ([shift={(-0.6mm,-0.6mm)}]#2)
+    {\includesvg[width=4.2mm,height=6mm]{lib/imagens/componente-led-#1}};}
+
+\expandafter\def\csname placaSeg0\endcsname{1,1,1,1,1,1,0}
+\expandafter\def\csname placaSeg1\endcsname{0,1,1,0,0,0,0}
+\expandafter\def\csname placaSeg2\endcsname{1,1,0,1,1,0,1}
+\expandafter\def\csname placaSeg3\endcsname{1,1,1,1,0,0,1}
+\expandafter\def\csname placaSeg4\endcsname{0,1,1,0,0,1,1}
+\expandafter\def\csname placaSeg5\endcsname{1,0,1,1,0,1,1}
+\expandafter\def\csname placaSeg6\endcsname{1,0,1,1,1,1,1}
+\expandafter\def\csname placaSeg7\endcsname{1,1,1,0,0,0,0}
+\expandafter\def\csname placaSeg8\endcsname{1,1,1,1,1,1,1}
+\expandafter\def\csname placaSeg9\endcsname{1,1,1,1,0,1,1}
+\newcommand{\placaDigito}[2]{%
+  \edef\placaSegs{\csname placaSeg#2\endcsname}%
+  \foreach \s [count=\k] in \placaSegs {%
+    \ifnum\s=1 \def\placaCorSeg{placaSegmento}\else\def\placaCorSeg{placaSegmentoApagado}\fi
+    \draw[\placaCorSeg,line width=0.75mm,line cap=round]
+      \ifcase\k\or (#1+0.7mm,5.2mm) -- +(1.6mm,0mm)\or (#1+3mm,4.6mm) -- +(-0.1mm,-1.3mm)\or
+        (#1+2.8mm,2.1mm) -- +(-0.1mm,-1.3mm)\or (#1+0.4mm,0.2mm) -- +(1.6mm,0mm)\or
+        (#1+0mm,2.1mm) -- +(-0.1mm,-1.3mm)\or (#1+0.2mm,4.6mm) -- +(-0.1mm,-1.3mm)\or
+        (#1+0.6mm,2.7mm) -- +(1.6mm,0mm)\fi;}}
+
+\newcounter{placaCasa}
+\NewDocumentCommand{\visor}{r() m o m}{\placaVisorCompor#1\relax{#2}{#3}{#4}}
+\def\placaVisorCompor#1,#2\relax#3#4#5{%
+  \placaVisorDesenhar#1,#2\relax{#3}
+  \IfValueTF{#4}{%
+    \node[placaFrase,anchor=base] at ({#1+3},{#2+2.45}) {a};
+    \placaVisorDesenhar{#1+5},#2\relax{#4}
+    \node[placaFrase,anchor=base west] at ({#1+7.8},{#2+2.45}) {#5};}
+   {\node[placaFrase,anchor=base west] at ({#1+2.8},{#2+2.45}) {#5};}}
+\def\placaVisorDesenhar#1,#2\relax#3{%
+  \foreach \c in {{#1},{#1+1}} {\placaPinoCima{\c}{#2}\placaPinoBaixo{\c}{{#2+4}}}
+  \placaEncapsulamento{#1-1}{#2+0.5}{3}{3}
+  \begin{scope}[shift={({#1+0.5},{#2+2})},scale=0.88]
+    \begin{scope}[shift={(-3.75mm,-2.7mm)}]
+      \setcounter{placaCasa}{0}%
+      \@tfor\placaAlgarismo:=#3\do{\placaDigito{\value{placaCasa}*4.5mm}{\placaAlgarismo}\stepcounter{placaCasa}}
+    \end{scope}
+  \end{scope}}
+
+\NewDocumentCommand{\diodo}{r() m}{\placaDiodoDesenhar#1\relax{#2}}
+\def\placaDiodoDesenhar#1,#2\relax#3{%
+  \draw[placaPino,line width=0.95pt,line cap=round] (#1,#2) -- ({#1+#3},#2);
+  \placaIlhaDesenho{placaIlha}{{#1},{#2}}\placaIlhaDesenho{placaIlha}{{#1+#3},{#2}}
+  \node[inner sep=0pt] at ({#1+#3/2},#2)
+    {\includesvg[width=6.8mm,height=3mm]{lib/imagens/componente-diodo}};}
+
+\NewDocumentCommand{\tbj}{r()}{%
+  \node[inner sep=0pt] at (#1)
+    {\includesvg[width=19.2mm,height=19.2mm]{lib/imagens/componente-transistor}};}
+
+\newlength{\placaLegendaSoma}
+\newlength{\placaLegendaPasso}
+\newlength{\placaLegendaPosicao}
+\newlength{\placaLegendaItem}
+\newcounter{placaLegendaItens}
+\newcommand{\placaLegendaTexto}{\placaRotulo}
+\newcommand{\placaLegendaMedir}[2]{%
+  \placaMedir{\placaLegendaItem}{\placaFonteTexto #1}%
+  \pgfmathsetlength{\placaLegendaItem}{\placaLegendaItem+#2*3mm+1.1mm}}
+\newcommand{\placaLegendaDesenhar}[7]{%
+  \global\placaLegendaSoma=0pt\relax\setcounter{placaLegendaItens}{0}%
+  \foreach \placaValor/\placaCor/\placaRotulo in {#1} {%
+    \placaLegendaMedir{\placaLegendaTexto}{#6}%
+    \global\advance\placaLegendaSoma by \placaLegendaItem\stepcounter{placaLegendaItens}}%
+  \pgfmathsetlength{\placaLegendaPasso}{((#7)*3mm-\placaLegendaSoma)/(\value{placaLegendaItens}-1)}
+  \global\placaLegendaPosicao=0pt\relax
+  \foreach \placaValor/\placaCor/\placaRotulo in {#1} {%
+    \placaCorComponente{\placaCor}%
+    \fill[#2,rounded corners=0.2mm] ([xshift=\placaLegendaPosicao]{#4},{#5-0.9})
+      rectangle ([xshift=\placaLegendaPosicao]{#4+#6},{#5+0.2});
+    \node[placaTexto,text=#3,anchor=base west]
+      at ([xshift=\placaLegendaPosicao+1.1mm]{#4+#6},{#5}) {\placaLegendaTexto};
+    \placaLegendaMedir{\placaLegendaTexto}{#6}%
+    \global\advance\placaLegendaPosicao by \dimexpr\placaLegendaItem+\placaLegendaPasso\relax}}
+
+\newcounter{placaSegmentos}
+\newcounter{placaTrecho}
+\newlength{\placaRotuloLargura}
+\NewDocumentCommand{\barra}{s o r() m m}{\placaBarraDesenhar{#1}{#2}#3\relax{#4}{#5}}
+\def\placaBarraDesenhar#1#2#3,#4\relax#5#6{%
+  \setcounter{placaSegmentos}{0}%
+  \foreach \placaValor/\placaCor/\placaRotulo in {#6} {\addtocounter{placaSegmentos}{\numexpr\placaValor/5\relax}}%
+  \placaBarraTrilho{#3+10.4}{#4}{\value{placaSegmentos}}
+  \node[placaTexto,anchor=west,font=\placaFonteTexto\bfseries] at ({#3},{#4+1}) {#5};
+  \setcounter{placaTrecho}{0}%
+  \foreach \placaValor/\placaCor/\placaRotulo in {#6} {%
+    \placaCorComponente{\placaCor}%
+    \IfBooleanF{#1}{\placaBarraRotulo{#3+10}{#4+3.1}}
+    \foreach \placaPassoBarra in {1,...,\the\numexpr\placaValor/5\relax} {%
+      \fill[placaLente,rounded corners=0.2mm]
+        ({#3+10+\value{placaTrecho}},{#4+0.35}) rectangle ({#3+10.8+\value{placaTrecho}},{#4+1.65});
+      \stepcounter{placaTrecho}}}%
+  \IfValueT{#2}{\node[placaTexto,anchor=west,font=\placaFonteTexto\bfseries]
+    at ({#3+12.6+\value{placaSegmentos}},{#4+1}) {#2};}
+  \IfBooleanT{#1}{\renewcommand{\placaLegendaTexto}{\placaRotulo\ \placaValor}%
+    \placaLegendaDesenhar{#6}{placaLente}{placaTinta}{#3+0.4}{#4+4.3}{0.8}{45}}}
+\newcommand{\placaBarraTrilho}[3]{%
+  \draw[placaPino,line width=0.95pt] ({#1-2},{#2+1}) -- ({#1+#3+1},{#2+1});
+  \placaIlhaDesenho{placaIlha}{{#1-2},{#2+1}}\placaIlhaDesenho{placaIlha}{{#1+#3+1},{#2+1}}
+  \placaEncapsulamento{#1-0.8}{#2}{#3+0.6}{2}}
+\newcommand{\placaBarraRotulo}[2]{%
+  \placaMedir{\placaRotuloLargura}{\placaFonteTexto\placaRotulo\ \placaValor}%
+  \ifdim\dimexpr\value{placaTrecho}\dimexpr3mm\relax+\placaRotuloLargura\relax
+      >\dimexpr\value{placaSegmentos}\dimexpr3mm\relax+3mm\relax
+    \node[placaTexto,anchor=base east] at ({#1+\value{placaSegmentos}+1},{#2}) {\placaRotulo\ \placaValor};
+  \else
+    \node[placaTexto,anchor=base west] at ({#1+\value{placaTrecho}},{#2}) {\placaRotulo\ \placaValor};
+  \fi}
+
+\NewDocumentCommand{\ponto}{O{10} m r() m +m}{\placaPontoDesenhar{#1}{#2}#3\relax{#4}{#5}}
+\def\placaPontoDesenhar#1#2#3,#4\relax#5#6{%
+  \led{#2}({#3},{#4+2})
+  \node[placaTexto,anchor=north west,text=placaAzulEscuro,font=\placaFonteTexto\bfseries]
+    at ({#3+2.6},#4) {\strut #5};
+  \node[placaTexto,anchor=north west,text width=(46.5-#3-2.6-#1)*3mm] at ({#3+2.6+#1},#4) {\strut #6};}

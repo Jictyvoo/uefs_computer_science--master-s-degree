@@ -1,0 +1,21 @@
+\begin{frame}[t]
+\frametitle{A IA traduz, o estudante valida}
+\begin{diagrama}
+\modulo*(0.5,0.5)(18,14){Modelo de projeto OO}{\termo{Controlador} recebe comandos\\
+\recuo avançar: Tocador \seta{} Visao\\
+\termo{Tocador} tem Midia e Modo\\
+\recuo avançar: pergunta ao Modo\\
+\termo{Modo} decide a próxima\\
+\recuo EmOrdem, Repetir\\
+\termo{Midia} sabe se descrever\\
+\recuo Musica, Episodio\\
+\termo{Visao} mostra}
+\modulo[vermelho](19.7,5)(5.2,5){IA}{Traduz}
+\java(26.1,0.5)(20.4,14){avancar-composto}
+\fio(18.5,8)(19.7,8)
+\fio(24.9,8)(26.1,8)
+\modulo[verde](0.5,15.8)(46,4){O estudante valida contra o modelo e os conceitos}{\textbf{Lê e testa}\quad\textbf{Compara:} o Modo ficou composto (Strategy) ou virou if?\quad\textbf{Refatora}}
+\fio[verde](36,15.8)(36,15)
+\fio[verde](9,15.8)(9,14.5)
+\end{diagrama}
+\end{frame}

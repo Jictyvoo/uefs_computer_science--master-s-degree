@@ -1,0 +1,67 @@
+\ProvidesPackage{placa-ci}
+\RequirePackage{tikz}
+\usetikzlibrary{calc}
+
+\definecolor{placaChipBorda}{HTML}{1F2A30}
+\definecolor{placaChipCorpo}{HTML}{2D3C45}
+\definecolor{placaChipLinha}{HTML}{566973}
+\definecolor{placaChipCinza}{HTML}{B7C6CD}
+\definecolor{placaChipComum}{HTML}{2C5163}
+\definecolor{placaChipRealce}{HTML}{6A3A42}
+\definecolor{placaPinoFuro}{HTML}{2A3338}
+\definecolor{placaIlha}{HTML}{8A9AA2}
+
+\newcommand{\placaFonteTexto}{\fontsize{10}{12.2}\selectfont}
+\newcommand{\placaFonteFrase}{\bfseries\fontsize{11}{13.2}\selectfont}
+\newcommand{\placaFonteNota}{\fontsize{9}{10.8}\selectfont}
+\newcommand{\placaFonteFaixa}{\ttfamily\bfseries\fontsize{9.5}{12}\selectfont}
+
+\newsavebox{\placaCaixaMedida}
+\newcommand{\placaGuardar}[2]{%
+  \pgfinterruptpicture\global\setbox#1=\hbox{#2}\endpgfinterruptpicture}
+\newcommand{\placaMedir}[2]{\placaGuardar{\placaCaixaMedida}{#2}#1=\wd\placaCaixaMedida}
+
+\tikzset{
+  placaEscrita/.style={inner sep=0pt,align=flush left},
+  placaTexto/.style={placaEscrita,text=placaTinta,font=\placaFonteTexto},
+  placaFrase/.style={placaEscrita,text=placaAzulEscuro,font=\placaFonteFrase},
+  placaNota/.style={placaEscrita,text=placaCinza,font=\placaFonteNota}}
+
+\NewDocumentCommand{\placaEscrever}{m m m m +m}{%
+  \IfBooleanTF{#1}
+    {\node[#2,anchor=north,text width=#3*3mm,align=flush center] at (#4) {#5};}
+    {\node[#2,anchor=north west,text width=#3*3mm] at (#4) {#5};}}
+\NewDocumentCommand{\texto}{s O{45.4} r() +m}{\placaEscrever{#1}{placaTexto}{#2}{#3}{#4}}
+\NewDocumentCommand{\frase}{s O{45.4} r() +m}{\placaEscrever{#1}{placaFrase}{#2}{#3}{#4}}
+\NewDocumentCommand{\nota}{s O{45.4} r() +m}{\placaEscrever{#1}{placaNota}{#2}{#3}{#4}}
+
+\newenvironment{diagrama}
+  {\begin{tikzpicture}[remember picture,overlay,
+     shift={([shift={(0.95cm,-2.25cm)}]current page.north west)},x=0.3cm,y=-0.3cm]
+   \hyphenpenalty=10000\exhyphenpenalty=10000\relax}
+  {\end{tikzpicture}}
+
+\newcommand{\placaIlhaDesenho}[2]{%
+  \fill[#1] (#2) circle[radius=0.53mm];
+  \fill[placaPinoFuro] (#2) circle[radius=0.19mm];}
+
+\newcommand{\placaPinoCima}[2]{%
+  \fill[placaPino,rounded corners=0.2mm] ([shift={(-0.5mm,1.1mm)}]#1,#2) rectangle ([shift={(0.5mm,-1.6mm)}]#1,#2);
+  \fill[placaPinoFuro] ([yshift=0.3mm]#1,#2) circle[radius=0.18mm];}
+\newcommand{\placaPinoBaixo}[2]{%
+  \fill[placaPino,rounded corners=0.2mm] ([shift={(-0.5mm,1.6mm)}]#1,#2) rectangle ([shift={(0.5mm,-1.1mm)}]#1,#2);
+  \fill[placaPinoFuro] ([yshift=-0.3mm]#1,#2) circle[radius=0.18mm];}
+
+\newcommand{\placaEncapsulamento}[4]{%
+  \filldraw[fill=placaChipCorpo,draw=placaChipBorda,line width=0.85pt,rounded corners=0.5mm]
+    ({#1},{#2}) rectangle ({#1+#3},{#2+#4});}
+
+\NewDocumentCommand{\chip}{r() r()}{\placaChipDesenhar#1\relax#2\relax}
+\def\placaChipDesenhar#1,#2\relax#3,#4\relax{%
+  \pgfmathtruncatemacro{\placaPrimeiro}{ceil(#1+0.2)}
+  \pgfmathtruncatemacro{\placaUltimo}{floor(#1+#3-0.2)}
+  \foreach \c in {\placaPrimeiro,...,\placaUltimo} {
+    \placaPinoCima{\c}{{#2-0.5}}
+    \placaPinoBaixo{\c}{{#2+#4+0.5}}}
+  \placaEncapsulamento{#1}{#2}{#3}{#4}
+  \fill[placaChipBorda] (\placaPrimeiro,{#2+0.6}) circle[radius=0.55mm];}

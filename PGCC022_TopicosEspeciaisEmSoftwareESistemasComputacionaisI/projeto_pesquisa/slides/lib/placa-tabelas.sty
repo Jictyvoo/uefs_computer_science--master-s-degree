@@ -1,0 +1,37 @@
+\ProvidesPackage{placa-tabelas}
+\RequirePackage{tabularx}
+\RequirePackage{array}
+\RequirePackage{placa-ci}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}[1]{>{\raggedright\arraybackslash\hsize=#1\hsize}X}
+\newcommand{\placaNegrito}{\leavevmode\bfseries\color{placaCobre}\ignorespaces}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash\placaNegrito}p{#1}}
+
+\newcommand{\cab}[1]{\leavevmode\color{placaCobre}\placaFonteFaixa #1}
+\newcommand{\linha}{\hline}
+\newcommand{\linhaComum}{\hline\rowcolor{placaChipComum}}
+\newcommand{\celulaRealce}{\cellcolor{placaChipRealce}}
+
+\newsavebox{\placaCaixaTabela}
+\newcommand{\placaTabelaCompor}[4]{%
+  \placaGuardar{\placaCaixaTabela}{\begin{minipage}{#2}\color{placaSerigrafia}\raggedright
+    \hyphenpenalty=10000\exhyphenpenalty=10000\relax
+    \colorlet{placaCinza}{placaChipCinza}\placaFonteTexto
+    \setlength{\tabcolsep}{5.5pt}\renewcommand{\arraystretch}{#1}%
+    \setlength{\extrarowheight}{1.6pt}\setlength{\parskip}{0pt}\arrayrulecolor{placaChipLinha}%
+    \begin{tabularx}{\linewidth}{#3}#4\end{tabularx}\end{minipage}}}
+\newif\ifplacaTabelaCabe
+\NewDocumentCommand{\tabela}{r() r() m +m}{\placaTabelaDesenhar#1\relax#2\relax{#3}{#4}}
+\def\placaTabelaDesenhar#1,#2\relax#3,#4\relax#5#6{%
+  \chip(#1,#2)(#3,#4)
+  \placaTabelaCabefalse
+  \@for\placaEspacamento:=1.26,1.2,1.14,1.08,1.04,1,0.97,0.94\do{%
+    \ifplacaTabelaCabe\else
+      \placaTabelaCompor{\placaEspacamento}{\dimexpr#3\dimexpr3mm\relax-3mm\relax}{#5}{#6}%
+      \ifdim\dimexpr\ht\placaCaixaTabela+\dp\placaCaixaTabela\relax<\dimexpr#4\dimexpr3mm\relax-0.9mm\relax
+        \placaTabelaCabetrue\fi
+    \fi}%
+  \ifplacaTabelaCabe\else\PackageWarning{placa-ci}{Tabela passa do corpo}\fi
+  \node[inner sep=0pt] at ({#1+#3/2},{#2+#4/2+0.05}) {\usebox{\placaCaixaTabela}};}
